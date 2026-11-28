@@ -1,0 +1,63 @@
+team,name,status,p_play,note
+# Source: NBA official injury report 11/28/26 3:15 PM ET (read automatically). All listed teams submitted.
+# status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
+ORL,Paolo Banchero,OUT,0,Official: Out
+ORL,Anthony Black,Q,0.5,Official: Questionable (Injury/Illness - Back soreness)
+ORL,Colin Castleton,OUT,0,Official: Out (G League - Two-Way)
+ORL,Jonathan Isaac,OUT,0,Official: Out
+ORL,Izaiyah Nelson,OUT,0,Official: Out
+ORL,Noah Penda,OUT,0,Official: Out
+ORL,Kevin Porter Jr.,OUT,0,Official: Out
+WSH,Reece Beekman,OUT,0,Official: Out (G League - Two-Way)
+WSH,Justin Champagnie,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
+WSH,Anthony Davis,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+WSH,Felix Okpara,OUT,0,Official: Out (G League - Two-Way)
+WSH,Tristan Vukcevic,OUT,0,Official: Out (Injury/Illness - Left Hip Impingement)
+WSH,Jamir Watkins,OUT,0,Official: Out
+BKN,Tyler Bilodeau,OUT,0,Official: Out (G League - Two-Way)
+BKN,Joshua Jefferson,OUT,0,Official: Out (G League - On Assignment)
+BKN,Drake Powell,OUT,0,Official: Out (G League - On Assignment)
+BKN,Nolan Traore,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+BKN,Moritz Wagner,OUT,0,Official: Out
+CHA,Michael Ajayi,OUT,0,Official: Out (G League - Two-Way)
+CHA,Grayson Allen,Q,0.9,Official: Probable (Concussion Protocol)
+CHA,Kylan Boswell,OUT,0,Official: Out (G League - Two-Way)
+CHA,PJ Hall,OUT,0,Official: Out (G League - Two-Way)
+CHA,Ryan Kalkbrenner,AVAIL,1,Official: Available
+CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
+CHA,Dennis Schroder,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
+IND,Johnny Furphy,OUT,0,Official: Out
+IND,Tyrese Haliburton,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
+IND,Quenton Jackson,OUT,0,Official: Out (Personal Reasons)
+IND,T.J. McConnell,Q,0.5,Official: Questionable
+IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
+CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
+CHI,Noa Essengue,Q,0.9,Official: Probable (Injury/Illness - Right Thumb Sprain)
+CHI,Josh Giddey,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Soreness)
+CHI,Norman Powell,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+CHI,Jaylin Sellers,OUT,0,Official: Out (G League - Two-Way)
+CHI,Jalen Smith,Q,0.9,Official: Probable (Injury/Illness - Gastrointestinal Illness)
+CHI,Dailyn Swain,Q,0.5,Official: Questionable (G League - On Assignment)
+CHI,Caleb Wilson,OUT,0,Official: Out
+OKC,Chet Holmgren,OUT,0,Official: Out
+OKC,Aday Mara,OUT,0,Official: Out (Injury/Illness - Right Shin Contusion)
+OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
+OKC,Nikola Topic,OUT,0,Official: Out (Injury/Illness - Left Hip Strain)
+OKC,Cason Wallace,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
+OKC,Jalen Williams,OUT,0,Official: Out (Injury/Illness - Left Ankle Surgery)
+OKC,Jaylin Williams,OUT,0,Official: Out (Injury/Illness - Low Back Spasms)
+MIL,Tyler Herro,OUT,0,Official: Out
+MIL,Kasparas Jakucionis,OUT,0,Official: Out
+MIL,Jaime Jaquez Jr.,OUT,0,Official: Out (Injury/Illness - Right Ankle)
+MIL,Kyle Kuzma,OUT,0,Official: Out
+MIL,Bogoljub Markovic,OUT,0,Official: Out (G League - On Assignment)
+PHI,Dominick Barlow,OUT,0,Official: Out
+PHI,Jaylen Brown,OUT,0,Official: Out
+PHI,Kentavious Caldwell-Pope,Q,0.5,Official: Questionable (Injury/Illness - Left Hand Sprain)
+PHI,Joel Embiid,OUT,0,Official: Out
+PHI,Ariel Hukporti,OUT,0,Official: Out
+PHI,LeBron James,OUT,0,Official: Out
+PHI,Dean Wade,OUT,0,Official: Out
+HOU,Steven Adams,OUT,0,Official: Out
+HOU,Quadir Copeland,OUT,0,Official: Out (G League - Two-Way)
+HOU,Julian Phillips,OUT,0,Official: Out (G League - Two-Way)
