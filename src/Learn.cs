@@ -395,7 +395,7 @@ namespace NbaQuant
                 };
                 double keepW = S.TeamFormWeight, bestW = keepW;
                 var basePreds = Run(from, to, S.BacktestSims, log);
-                var baseMl = mlHalves(basePreds); var baseProp = halves(basePreds); var bestMl = baseMl;
+                var baseMl = mlHalves(basePreds); var baseProp = halves(basePreds); var bestMl = baseMl; var bestPreds = basePreds;
                 var formNotes = new List<string> { string.Format(U.IC, "{0}: {1:0.00000} / {2:0.00000}", keepW, baseMl.Item1, baseMl.Item2) };
                 foreach (double w in new[] { 0.0, 0.5, 1.0 })
                 {
@@ -404,10 +404,24 @@ namespace NbaQuant
                     log(string.Format(U.IC, "Backtest with team-form weight {0} ...", w));
                     var ps = Run(from, to, S.BacktestSims, log); var ml = mlHalves(ps); var pr = halves(ps);
                     formNotes.Add(string.Format(U.IC, "{0}: {1:0.00000} / {2:0.00000} (props {3:0.00000} / {4:0.00000})", w, ml.Item1, ml.Item2, pr.Item1, pr.Item2));
-                    if (ml.Item1 < bestMl.Item1 && ml.Item2 < bestMl.Item2 && pr.Item1 <= baseProp.Item1 + 0.0002 && pr.Item2 <= baseProp.Item2 + 0.0002) { bestW = w; bestMl = ml; }
+                    if (ml.Item1 < bestMl.Item1 && ml.Item2 < bestMl.Item2 && pr.Item1 <= baseProp.Item1 + 0.0002 && pr.Item2 <= baseProp.Item2 + 0.0002) { bestW = w; bestMl = ml; bestPreds = ps; }
                 }
                 S.TeamFormWeight = bestW;
                 slopeNote += "\nTeam form vs the model's own margins, moneyline Brier earlier / later half: " + string.Join("; ", formNotes) + string.Format(U.IC, ". Using {0}.", bestW);
+                // recent form (2026-11-28, the user asked for trends to count): the same surprise with the latest games weighted most,
+                // on top of season form. Offline it helped the later half only (0.19483 vs 0.19563, earlier 0.18444 vs 0.18334), so it
+                // starts off; adopted only if moneyline Brier improves on both halves without hurting player props
+                {
+                    double keepR = S.RecentFormWeight, altR = keepR > 0 ? 0 : 0.2;
+                    var refMl = bestMl; var refProp = halves(bestPreds);
+                    S.RecentFormWeight = altR;
+                    log(string.Format(U.IC, "Backtest with recent-form weight {0} ...", altR));
+                    var rps = Run(from, to, S.BacktestSims, log); var rml = mlHalves(rps); var rpr = halves(rps);
+                    bool useR = rml.Item1 < refMl.Item1 && rml.Item2 < refMl.Item2 && rpr.Item1 <= refProp.Item1 + 0.0002 && rpr.Item2 <= refProp.Item2 + 0.0002;
+                    if (!useR) S.RecentFormWeight = keepR;
+                    slopeNote += string.Format(U.IC, "\nRecent form (half-life {0} games) {1} vs {2}: moneyline Brier earlier half {3:0.00000} vs {4:0.00000}, later half {5:0.00000} vs {6:0.00000}. Using {7}.",
+                        S.RecentFormHalfLife, keepR, altR, refMl.Item1, rml.Item1, refMl.Item2, rml.Item2, S.RecentFormWeight);
+                }
                 // totals learning (2026-11-27): judged on over/under Brier; the alternative must win on both halves of the dates
                 Func<List<Pred>, Tuple<double, double>> totHalves = ps =>
                 {

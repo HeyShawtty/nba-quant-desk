@@ -55,6 +55,68 @@ namespace NbaQuant
                 "avg", R1(f.SeasonAvg), "mean", R1(Favorites.DistOf(f.Ps, f.Stat).Mean), "reach", f.Reach, "pReach", R3(f.PReach));
         }
 
+        static object N1(double v) { return double.IsNaN(v) || double.IsInfinity(v) ? null : (object)Math.Round(v, 1); }
+        static object N3(double v) { return double.IsNaN(v) || double.IsInfinity(v) ? null : (object)Math.Round(v, 3); }
+
+        // form check (2026-11-28, user asked for trends beside the win chance): a team's last 5 against the model's own pre-game
+        // margins, and its main players' last 5 against their season. It moves the win chance only through RecentFormWeight,
+        // which Recalibrate tests every morning.
+        static object FormJson(GameCtx g, bool home)
+        {
+            string team = home ? g.Def.Home : g.Def.Away;
+            var fg = Program.TeamFormGames(team);
+            var priced = fg.Where(x => !double.IsNaN(x.Resid)).ToList();
+            var last = fg.Skip(Math.Max(0, fg.Count - 5)).ToList();
+            var lastP = priced.Skip(Math.Max(0, priced.Count - 5)).ToList();
+            Func<List<BoxLine>, double> ts = xs => { double a = xs.Sum(b => b.Fga + 0.44 * b.Fta); return a > 0 ? xs.Sum(b => (double)b.Pts) / (2 * a) : double.NaN; };
+            Func<List<BoxLine>, double> inside = xs => { double pts = xs.Sum(b => (double)b.Pts); return pts > 0 ? xs.Sum(b => 2.0 * (b.Fgm - b.Tpm)) / pts : double.NaN; };
+            var pl = Analysis.Players.Where(p => p.G == g && p.Home == home && p.PPlays >= 0.5 && p.P.CsBox.Count(b => b.Played) >= 6)
+                .OrderByDescending(p => p.PPlays * p.MeanMin).Take(5).Select(p =>
+                {
+                    var all = p.P.CsBox.Where(b => b.Played).ToList(); var l5 = all.Skip(all.Count - 5).ToList();
+                    return (object)O("name", p.P.Name, "gp", all.Count, "min", R1(all.Average(b => b.Min)), "min5", R1(l5.Average(b => b.Min)),
+                        "pts", R1(all.Average(b => (double)b.Pts)), "pts5", R1(l5.Average(b => (double)b.Pts)), "proj", R1(p.Pts.Mean),
+                        "ts", N3(ts(all)), "ts5", N3(ts(l5)), "tpm", R1(all.Average(b => (double)b.Tpm)), "tpm5", R1(l5.Average(b => (double)b.Tpm)),
+                        "inside", N3(inside(all)), "inside5", N3(inside(l5)), "log5", l5.Select(b => (object)b.Pts).ToList());
+                }).ToList();
+            return O("team", team, "season", priced.Count > 0 ? N1(priced.Average(x => x.Resid)) : null, "seasonN", priced.Count,
+                "l5", lastP.Count > 0 ? N1(lastP.Average(x => x.Resid)) : null, "l5n", lastP.Count, "w5", last.Count(x => x.For > x.Against), "n5", last.Count,
+                "recent", R1(Program.RecentForm(team)),
+                "games", last.Select(x => (object)O("date", x.Date, "opp", x.Opp, "home", x.Home, "for", x.For, "against", x.Against, "resid", N1(x.Resid))).ToList(),
+                "players", pl);
+        }
+
+        // season record of the form flags, each game judged with earlier games only: the model's favorite (pre-game margin plus
+        // season form, as priced) against an underdog whose last 5 ran 8+ points better against the model ("against"), or worse ("with").
+        // Expected wins use a normal margin with SD 11.75, the value that best fits the model's margins this season (Nov 28 offline fit).
+        static object FormRecord()
+        {
+            const double sd = 11.75, gapCut = 8;
+            var hist = new Dictionary<string, List<double>>(); var pend = new List<Tuple<string, double>>(); string cur = null;
+            int[] n = new int[3], won = new int[3]; double[] exp = new double[3]; var strongMiss = new List<object>();
+            Func<string, List<double>> H = t => { List<double> l; if (!hist.TryGetValue(t, out l)) hist[t] = l = new List<double>(); return l; };
+            foreach (var g in Program.Completed)
+            {
+                if (g.Date != cur) { foreach (var t in pend) H(t.Item1).Add(t.Item2); pend.Clear(); cur = g.Date; }
+                double m; bool has; lock (Program.BaseMargins) has = Program.BaseMargins.TryGetValue(g.Id, out m);
+                if (!has) continue;
+                List<double> lh = H(g.Home), la = H(g.Away);
+                if (lh.Count >= 5 && la.Count >= 5)
+                {
+                    double seasonDiff = lh.Sum() / (lh.Count + Program.S.TeamFormPrior) - la.Sum() / (la.Count + Program.S.TeamFormPrior);
+                    double mm = m + Program.S.TeamFormWeight * seasonDiff; bool homeFav = mm >= 0;
+                    double gap = (homeFav ? 1 : -1) * (lh.Skip(lh.Count - 5).Average() - la.Skip(la.Count - 5).Average());
+                    double pf = Report.Phi(Math.Abs(mm) / sd); bool favWon = homeFav ? g.HomePts > g.AwayPts : g.AwayPts > g.HomePts;
+                    int k = gap <= -gapCut ? 0 : gap >= gapCut ? 1 : -1;
+                    if (k >= 0) { n[k]++; won[k] += favWon ? 1 : 0; exp[k] += pf; }
+                    if (k == 0 && pf >= 0.65) { n[2]++; won[2] += favWon ? 1 : 0; exp[2] += pf; if (!favWon) strongMiss.Add(g.Date + " " + g.Away + " @ " + g.Home); }
+                }
+                double res = g.HomePts - g.AwayPts - m; pend.Add(Tuple.Create(g.Home, res)); pend.Add(Tuple.Create(g.Away, -res));
+            }
+            Func<int, object> rec = k => O("n", n[k], "won", won[k], "exp", R1(exp[k]));
+            return O("gap", gapCut, "against", rec(0), "with", rec(1), "strongAgainst", rec(2), "strongLost", strongMiss, "through", cur ?? "");
+        }
+
         static object ComboJson(Combo c)
         {
             return O("legs", c.Legs.Select(l => l.Desc).ToList(), "legP", c.Legs.Select(l => R3(l.P)).ToList(), "joint", R3(c.Joint), "lift", Math.Round(c.Lift, 2), "fair", Math.Round(U.FairAmerican(c.Joint)));
@@ -115,6 +177,7 @@ namespace NbaQuant
                     "teamAway", O("pts", R1(r.SumPtsA / n), "ast", R1(r.SumAstA / n)), "teamHome", O("pts", R1(r.SumPtsH / n), "ast", R1(r.SumAstH / n)),
                     "outAway", outs(g.Def.Away), "outHome", outs(g.Def.Home), "qAway", qs(g.Def.Away), "qHome", qs(g.Def.Home),
                     "boost", Analysis.BoostSgp[g].Take(3).Select(ComboJson).ToList(),
+                    "form", O("away", FormJson(g, false), "home", FormJson(g, true), "shift", R1(g.FormShift)),
                     "four", O("safest", Analysis.Best4(g, 0.30, 1.0, 2).Select(ComboJson).ToList(), "boost", Analysis.Best4(g, 0.19, 0.26, 2).Select(ComboJson).ToList(), "bigger", Analysis.Best4(g, 0.09, 0.14, 2).Select(ComboJson).ToList())));
             }
             var best = Notes.BestSgp();
@@ -233,8 +296,8 @@ namespace NbaQuant
                 "bank", O("teams", bankTeams, "players", bankPlayers),
                 "record", O("tags", tagRec, "slates", slates, "mlBrier", mlLive.Count > 0 ? (object)R3(mlLive.Average(p => (p.P - p.Y) * (p.P - p.Y))) : null, "mlBrierMkt", mlLive.Count > 0 ? (object)R3(mlLive.Average(p => (p.PMarket - p.Y) * (p.PMarket - p.Y))) : null),
                 "audit", audit, "tiers", tiers, "safest", Safest.Json(), "banned", Ban.Json(),
-                "trends", trends, "review", review, "favRecord", favRecord,
-                "learn", O("minTrend", S.MinTrend, "ptsK", S.LearnPtsK, "astK", S.LearnAstK, "players", Learner.Count, "through", Learner.Through, "hotStart", S.HotStartWeight, "teamForm", S.TeamFormWeight, "totalShift", R1(TotalLearn.Shift), "totalGames", TotalLearn.N));
+                "trends", trends, "review", review, "favRecord", favRecord, "formRecord", FormRecord(),
+                "learn", O("minTrend", S.MinTrend, "ptsK", S.LearnPtsK, "astK", S.LearnAstK, "players", Learner.Count, "through", Learner.Through, "hotStart", S.HotStartWeight, "teamForm", S.TeamFormWeight, "recentForm", S.RecentFormWeight, "recentHalfLife", S.RecentFormHalfLife, "totalShift", R1(TotalLearn.Shift), "totalGames", TotalLearn.N));
             var ser = new JavaScriptSerializer { MaxJsonLength = int.MaxValue };
             Directory.CreateDirectory(Path.GetDirectoryName(path));
             File.WriteAllText(path, "window.NBA = " + ser.Serialize(data) + ";\n", new UTF8Encoding(false));

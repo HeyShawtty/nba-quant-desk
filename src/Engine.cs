@@ -623,9 +623,10 @@ namespace NbaQuant
             }
             lock (BaseMargins) BaseMargins[d.EspnId] = ctx.ModelPtsH - ctx.ModelPtsA;
             ctx.TotalShift = TotalLearn.Shift;   // prices overs/unders only; the simulated scores (margins, players) are unchanged
-            if (S.TeamFormWeight > 0)
-            {   // team form: shift the expected margin toward teams that keep beating what was expected of them (tested in Recalibrate)
-                ctx.FormShift = S.TeamFormWeight * (TeamForm(d.Home) - TeamForm(d.Away));
+            if (S.TeamFormWeight > 0 || S.RecentFormWeight > 0)
+            {   // team form: shift the expected margin toward teams that keep beating what was expected of them (tested in Recalibrate);
+                // recent form adds the same surprise with the latest games weighted most (off unless Recalibrate adopts it)
+                ctx.FormShift = S.TeamFormWeight * (TeamForm(d.Home) - TeamForm(d.Away)) + S.RecentFormWeight * (RecentForm(d.Home) - RecentForm(d.Away));
                 ctx.BlendPtsH += ctx.FormShift / 2; ctx.BlendPtsA -= ctx.FormShift / 2;
             }
             ctx.BlendPoss = ctx.ModelPoss * Math.Sqrt((ctx.BlendPtsH + ctx.BlendPtsA) / (ctx.ModelPtsH + ctx.ModelPtsA));
@@ -652,6 +653,32 @@ namespace NbaQuant
                 else if (g.Away == team) { sum -= resid; n++; }
             }
             return n == 0 ? 0 : sum / (n + S.TeamFormPrior);
+        }
+
+        // one finished game from a team's side: score, and how far it beat the model's own pre-game margin (NaN if never priced)
+        public class FormGame { public string Date, Opp; public bool Home; public int For, Against; public double Resid; }
+        public static List<FormGame> TeamFormGames(string team)
+        {
+            var l = new List<FormGame>();
+            foreach (var g in Completed)
+            {
+                if (g.Home != team && g.Away != team) continue;
+                double exp; bool has; lock (BaseMargins) has = BaseMargins.TryGetValue(g.Id, out exp);
+                bool h = g.Home == team;
+                l.Add(new FormGame { Date = g.Date, Opp = h ? g.Away : g.Home, Home = h, For = h ? g.HomePts : g.AwayPts, Against = h ? g.AwayPts : g.HomePts,
+                    Resid = has ? (h ? 1 : -1) * (g.HomePts - g.AwayPts - exp) : double.NaN });
+            }
+            return l;   // Completed is in date order, so oldest first
+        }
+
+        // recent form: the same surprise as TeamForm, but each game counts half as much per RecentFormHalfLife games back,
+        // shrunk with RecentFormPrior of zero. Offline on 262 games (Nov 28) it barely moved win accuracy, so it starts off.
+        public static double RecentForm(string team)
+        {
+            var r = TeamFormGames(team).Where(x => !double.IsNaN(x.Resid)).Select(x => x.Resid).ToList();
+            double s = 0, w = 0;
+            for (int i = r.Count - 1, k = 0; i >= 0; i--, k++) { double wt = Math.Pow(0.5, k / Math.Max(0.5, S.RecentFormHalfLife)); s += wt * r[i]; w += wt; }
+            return r.Count == 0 ? 0 : s / (w + S.RecentFormPrior);
         }
 
         // the model's own pre-game margin (home minus away, before any team-form shift) for every game it has priced:

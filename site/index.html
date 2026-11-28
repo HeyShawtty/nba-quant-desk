@@ -155,6 +155,8 @@ tr.tot td { border-top: 1px solid var(--line2); font-weight: 600 }
 .facts div { display: grid; min-width: 0 }
 .facts dt { font-size: 12px; color: var(--muted) }
 .facts dd { margin: 0; font-family: var(--mono); font-size: 14px; font-variant-numeric: tabular-nums }
+.fgames { list-style: none; margin: 0; padding: 0; display: grid; gap: 0 }
+.fgames li { display: flex; justify-content: space-between; gap: 8px; padding: 3px 0; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums }
 svg text { fill: var(--muted); font-family: var(--mono); font-size: 11px }
 .curve { width: 100%; height: auto; display: block }
 
@@ -510,6 +512,55 @@ table.legt td { padding: 6px 4px; border-bottom: 1px dashed var(--line) }
     return rows;
   }
 
+  // ---------- FORM CHECK ----------
+  // last 5 games against the model's own pre-game margin, favorite minus underdog (negative = the underdog has been playing better)
+  function formGap(g) {
+    const F = g && g.form; if (!F || !F.home || !F.away) return null;
+    const homeFav = g.winHome >= .5, fv = homeFav ? F.home : F.away, dg = homeFav ? F.away : F.home;
+    if (fv.l5 == null || dg.l5 == null || fv.l5n < 5 || dg.l5n < 5) return { fv, dg, gap: null };
+    return { fv, dg, gap: fv.l5 - dg.l5 };
+  }
+  function formRecLine(k) {
+    const R = D.formRecord; if (!R || !R[k] || !R[k].n) return "";
+    return `${R[k].won} of ${R[k].n} won (model expected ${f1(R[k].exp)})`;
+  }
+  function formChip(g) {
+    const f = formGap(g), cut = (D.formRecord && D.formRecord.gap) || 8; if (!f || f.gap == null) return "";
+    if (f.gap <= -cut) return `<span class="chip warn" title="${esc(f.dg.team)} has played ${f1(Math.abs(f.gap))} points a game better than ${esc(f.fv.team)} against the model over the last 5. Favorites like this this season: ${esc(formRecLine("against"))}">Form against</span>`;
+    if (f.gap >= cut) return `<span class="chip up" title="${esc(f.fv.team)} has played ${f1(f.gap)} points a game better than ${esc(f.dg.team)} against the model over the last 5. Favorites like this this season: ${esc(formRecLine("with"))}">Form agrees</span>`;
+    return "";
+  }
+  const sgnCls = (x, cut) => x == null ? "" : x >= cut ? "good" : x <= -cut ? "bad" : "";
+  function formTeam(t, g) {
+    if (!t) return "";
+    const head = `<div class="team-cap"><span class="ab">${esc(t.team)}</span><span class="muted small">${esc(t.team === g.home ? g.homeName : g.awayName)}</span></div>`;
+    const games5 = (t.games || []).slice().reverse().map(x => `<li><span>${x.home ? "vs" : "@"} ${esc(x.opp)} <b class="${x.for > x.against ? "good" : "bad"}">${x.for > x.against ? "W" : "L"} ${x.for}–${x.against}</b></span><span class="${sgnCls(x.resid, 5)}" title="Final margin against the model's pre-game margin">${x.resid == null ? "not priced" : sgn(x.resid) + " vs model"}</span></li>`).join("");
+    const rows = (t.players || []).map(p => {
+      const dPts = p.pts5 - p.pts, dTs = p.ts5 != null && p.ts != null ? 100 * (p.ts5 - p.ts) : null, dIn = p.inside5 != null && p.inside != null ? 100 * (p.inside5 - p.inside) : null;
+      const word = dTs != null && dTs <= -6 ? '<span class="chip warn">cold</span>' : dTs != null && dTs >= 6 ? '<span class="chip up">hot</span>' : "";
+      const shape = dIn != null && dIn >= 15 ? ' <span class="chip" title="Share of his points from two-point baskets, last 5 vs season">more inside</span>' : dIn != null && dIn <= -15 ? ' <span class="chip" title="Share of his points from two-point baskets, last 5 vs season">more threes</span>' : "";
+      return `<tr><td class="l"><b>${esc(p.name)}</b> ${word}${shape}</td><td><span class="${sgnCls(dPts, 4)}">${f1(p.pts5)}</span> <span class="muted small">/ ${f1(p.pts)}</span></td><td>${p.ts5 == null ? "–" : `<span class="${sgnCls(dTs, 6)}">${pct(p.ts5, 0)}</span> <span class="muted small">/ ${pct(p.ts, 0)}</span>`}</td><td>${f1(p.tpm5)} <span class="muted small">/ ${f1(p.tpm)}</span></td><td>${f1(p.min5)} <span class="muted small">/ ${f1(p.min)}</span></td><td><b>${f1(p.proj)}</b></td></tr>`;
+    }).join("");
+    return `<div class="stack">${head}
+      <p class="small" style="margin:0">Last ${t.n5}: <b>${t.w5}–${t.n5 - t.w5}</b> · against the model <b class="${sgnCls(t.l5, 3)}">${t.l5 == null ? "–" : sgn(t.l5) + " a game"}</b> <span class="muted">(season ${t.season == null ? "–" : sgn(t.season)} over ${t.seasonN})</span></p>
+      <ul class="fgames small">${games5}</ul>
+      ${rows ? `<div class="tscroll"><table><thead><tr><th class="l">Main players</th><th title="Last 5 / season">PTS</th><th title="True shooting, last 5 / season">TS%</th><th title="Last 5 / season">3PM</th><th title="Last 5 / season">MIN</th><th title="The model's points projection tonight">Proj</th></tr></thead><tbody>${rows}</tbody></table></div>` : ""}</div>`;
+  }
+  function formPanel(g) {
+    const f = formGap(g); if (!f) return "";
+    const R = D.formRecord || {}, cut = R.gap || 8, Lr = D.learn || {};
+    let verdict;
+    if (f.gap == null) verdict = `<p class="small muted">Not enough priced games yet to compare recent form.</p>`;
+    else if (f.gap <= -cut) verdict = `<p class="note warn"><b>Form is against the favorite.</b> Over the last 5, ${esc(f.dg.team)} has run ${sgn(f.dg.l5)} a game against what the model expected and ${esc(f.fv.team)} ${sgn(f.fv.l5)}. This season, favorites with form this far against them: ${formRecLine("against") || "no games yet"}${R.strongAgainst && R.strongAgainst.n ? `; at 65% or higher, ${formRecLine("strongAgainst")}` : ""}.</p>`;
+    else if (f.gap >= cut) verdict = `<p class="note"><b>Form agrees with the favorite.</b> Over the last 5, ${esc(f.fv.team)} has run ${sgn(f.fv.l5)} a game against the model and ${esc(f.dg.team)} ${sgn(f.dg.l5)}. This season, favorites like this: ${formRecLine("with") || "no games yet"}.</p>`;
+    else verdict = `<p class="small" style="margin:0">Recent form is close: ${esc(f.fv.team)} ${sgn(f.fv.l5)} and ${esc(f.dg.team)} ${sgn(f.dg.l5)} a game against the model over the last 5.</p>`;
+    const counts = Lr.recentForm > 0 ? `Recent form is counted in the win chance at ${Lr.recentForm} weight (half-life ${Lr.recentHalfLife} games); this game's form shift is ${sgn(g.form.shift)} points to ${esc(g.home)}.`
+      : `Recent form doesn't change the win chance yet, because it hasn't improved past predictions. The 11 AM learning run retests it every day and switches it on if it helps. Season form is already counted (${sgn(g.form.shift)} points to ${esc(g.home)} in this game).`;
+    return `<div class="panel stack"><div class="sec-h"><h3>Form check</h3><span class="muted small">Last 5 games against what the model expected, and the main players' last 5 against their season</span></div>
+      ${verdict}<p class="small muted" style="margin:0">${counts} Shooting slumps haven't carried over this season: through Nov 27, players shooting 6+ points below their season true shooting over 5 games scored about what the model projected the next game.</p>
+      <div class="two">${formTeam(g.form.away, g)}${formTeam(g.form.home, g)}</div></div>`;
+  }
+
   // ---------- TONIGHT ----------
   let sel = 0, msec = "overview", sortKey = "p", sortDir = -1, fWin = "all", fStatus = "all";
   function featCard(r, kind) {
@@ -517,7 +568,7 @@ table.legt td { padding: 6px 4px; border-bottom: 1px dashed var(--line) }
     return `<article class="fcard"><div class="fc-top"><span class="fc-mu">${esc(r.away)} @ ${esc(r.home)}</span><span class="muted small">${esc(r.tip)}</span></div>
       <div class="fc-main"><div><span class="lbl">${kind === "value" ? "Side" : "Model pick"}</span><span class="fc-team">${esc(r.team)}</span></div><div><span class="lbl">Win chance</span><span class="fc-pct">${pct(r.p)}</span></div><div><span class="lbl">Projected score</span><span class="fc-num">${r.score || NA}</span></div></div>
       <dl class="fc-facts"><div><dt>DraftKings</dt><dd>${r.ml ? am(r.ml) : NA}</dd></div><div><dt>Model fair odds</dt><dd>${fair(r.p)}</dd></div><div><dt>Expected return</dt><dd>${evCell(r.ev)}</dd></div><div><dt>Edge on DraftKings</dt><dd>${edgePts(r.p, r.mkt)}</dd></div></dl>
-      <div class="fc-foot"><span class="row">${kind === "value" ? "" : tierChip(r.p)}${kind === "value" ? '<span class="chip warn">Unproven value</span>' : unfav ? '<span class="chip down" title="The model agrees this team is likely to win, but the DraftKings price pays less than that chance is worth.">Likely winner, price unfavorable</span>' : r.ev != null ? '<span class="chip up">Price fair or better</span>' : ""}${statusChip(r.pk)}</span>
+      <div class="fc-foot"><span class="row">${kind === "value" ? "" : tierChip(r.p)}${kind !== "value" && r.i >= 0 ? formChip(games[r.i]) : ""}${kind === "value" ? '<span class="chip warn">Unproven value</span>' : unfav ? '<span class="chip down" title="The model agrees this team is likely to win, but the DraftKings price pays less than that chance is worth.">Likely winner, price unfavorable</span>' : r.ev != null ? '<span class="chip up">Price fair or better</span>' : ""}${statusChip(r.pk)}</span>
         ${r.i >= 0 ? `<button class="btn" type="button" data-view-game="${r.i}">View matchup</button>` : '<span class="muted small">Tipped</span>'}</div></article>`;
   }
   function featured(rows) {
@@ -536,7 +587,7 @@ table.legt td { padding: 6px 4px; border-bottom: 1px dashed var(--line) }
     let list = rows.filter(r => (fWin === "all" || (fWin === "early" ? tipMin(r.tip) < 1260 : tipMin(r.tip) >= 1260)) && (fStatus === "all" || r.status === fStatus));
     const f = val[sortKey] || val.p; list = list.slice().sort((a, b) => { const x = f(a), y = f(b); return (x < y ? -1 : x > y ? 1 : 0) * sortDir; });
     return `<table class="slate"><thead><tr>${COLS.map(c => c[0] ? `<th class="${c[2] || ""}" aria-sort="${sortKey === c[0] ? (sortDir > 0 ? "ascending" : "descending") : "none"}"><button class="sortb" type="button" data-sort="${c[0]}">${c[1]}${sortKey === c[0] ? (sortDir > 0 ? " ▲" : " ▼") : ""}</button></th>` : "<th></th>").join("")}</tr></thead><tbody>${list.map(r =>
-      `<tr class="${r.i === sel ? "on" : ""}"><td class="l">${esc(r.tip)}</td><td class="l">${esc(r.away)} @ ${esc(r.home)}</td><td class="l"><b>${esc(r.team)}</b> ${tierChip(r.p)}</td><td><b class="acc">${pct(r.p)}</b></td><td>${r.score || NA}</td><td>${r.ml ? am(r.ml) : NA}</td><td>${fair(r.p)}</td><td>${edgePts(r.p, r.mkt)}</td><td>${evCell(r.ev)}</td><td class="${r.blow >= .4 ? "warnc" : ""}">${r.blow == null ? NA : pct(r.blow, 0)}</td><td class="l">${statusChip(r.pk)}</td><td class="l">${r.i >= 0 ? `<button class="btn sm" type="button" data-view-game="${r.i}">View</button>` : ""}</td></tr>`).join("") || `<tr><td class="l muted" colspan="12">No game fits these filters.</td></tr>`}</tbody></table>`;
+      `<tr class="${r.i === sel ? "on" : ""}"><td class="l">${esc(r.tip)}</td><td class="l">${esc(r.away)} @ ${esc(r.home)}</td><td class="l"><b>${esc(r.team)}</b> ${tierChip(r.p)}${r.i >= 0 ? " " + formChip(games[r.i]) : ""}</td><td><b class="acc">${pct(r.p)}</b></td><td>${r.score || NA}</td><td>${r.ml ? am(r.ml) : NA}</td><td>${fair(r.p)}</td><td>${edgePts(r.p, r.mkt)}</td><td>${evCell(r.ev)}</td><td class="${r.blow >= .4 ? "warnc" : ""}">${r.blow == null ? NA : pct(r.blow, 0)}</td><td class="l">${statusChip(r.pk)}</td><td class="l">${r.i >= 0 ? `<button class="btn sm" type="button" data-view-game="${r.i}">View</button>` : ""}</td></tr>`).join("") || `<tr><td class="l muted" colspan="12">No game fits these filters.</td></tr>`}</tbody></table>`;
   }
 
   // the simulated margin as a curve (normal shape from the simulations' average margin and spread)
@@ -681,6 +732,7 @@ table.legt td { padding: 6px 4px; border-bottom: 1px dashed var(--line) }
           <div><dt>Model fair moneyline</dt><dd>${esc(g.away)} ${fair(wa)} · ${esc(g.home)} ${fair(g.winHome)}</dd></div><div><dt>Expected return at DraftKings</dt><dd>${esc(g.away)} ${evCell(g.evAway)} · ${esc(g.home)} ${evCell(g.evHome)}</dd></div>
           <div><dt>Total: model vs DraftKings</dt><dd>${f1(g.total)} vs ${g.dk.total}</dd></div><div><dt>Over ${g.dk.total}</dt><dd>${pct(g.pOver)}</dd></div><div><dt>Decided by 20+</dt><dd class="${blow >= .4 ? "warnc" : ""}">${pct(blow)}</dd></div><div><dt>Within 5 / overtime</dt><dd>${pct(g.pClose)} / ${pct(g.pOT)}</dd></div></dl>
         ${blowNote}</div>
+      ${formPanel(g)}
       <div class="two"><div class="panel stack"><h3>Four-leg tickets</h3><p class="small muted">Every leg is 85% or less, so DraftKings should list it at a usable price. Chances count all legs in the same simulated games. DraftKings parlay prices cannot be read, so offered odds and expected return stay unavailable until you compare the fair odds with the price you see.</p>
           ${ticket(g.four.safest[0], .40, "Safest")}${ticket(g.four.boost[0], .19, "Boost range")}${ticket(g.four.bigger[0], .09, "Bigger payout")}</div>
         <div class="panel stack"><h3>Three-leg boost parlay</h3><p class="small muted">With a 50% profit boost, a ticket priced +300 needs 18.2% to break even. Shorter than +300 does not qualify.</p>${ticket((g.boost || [])[0], .182, "Best boost candidate")}</div></div>`;
@@ -940,6 +992,7 @@ table.legt td { padding: 6px 4px; border-bottom: 1px dashed var(--line) }
       ["Scoring-rate learning", Lr.ptsK > 0 ? "on" : "off", Lr.ptsK > 0 ? Lr.ptsK + " points of 'as projected' are mixed in before his record counts" : "Tested at every recalibration"],
       ["Assist-rate learning", Lr.astK > 0 ? "on" : "off", Lr.astK > 0 ? Lr.astK + " assists of 'as projected' are mixed in before his record counts" : "Tested at every recalibration"],
       ["Team form", Lr.teamForm != null ? Lr.teamForm : "–", "Share of each team's season surprise against the model's margins that is carried forward"],
+      ["Recent form", Lr.recentForm > 0 ? Lr.recentForm : "off", "The same surprise with the latest games weighted most (half-life " + (Lr.recentHalfLife || 8) + " games). Tested at every recalibration"],
       ["Minutes uncertainty", s.sigmaMin, "Night-to-night spread in each player's minutes (log scale)"],
       ["Usage minutes slope", s.minUsageSlope, "Extra projected minutes for high-usage players, fitted out of sample"],
       ["Score effect", s.alpha, "How much a leading team's shot-making eases off as the lead grows"],
@@ -966,6 +1019,8 @@ table.legt td { padding: 6px 4px; border-bottom: 1px dashed var(--line) }
     ["Later fourth-quarter benching (starts at 16 points)", "no", "Rejected", "Player lines worse early (0.07704 vs 0.07670), better late and final; win accuracy worse on both halves"],
     ["Earlier fourth-quarter benching (starts at 8 points)", "no", "Rejected", "Win accuracy better late and final but player lines worse in all three periods (final 0.07405 vs 0.07353)"],
     ["Team form against the model's own margins", "yes", "Kept", "Win accuracy 0.1972 / 0.1553 with it, 0.1992 / 0.1653 without"],
+    ["Recent form on top of season form (Nov 28, 262 games)", "ctx", "Off, retested daily", "Weighting the last games more: win accuracy 0.18444 vs 0.18334 early (worse), 0.19483 vs 0.19563 late (better). Strong favorites whose last 5 trailed the underdog's by 8+ points won 14 of 16 (12.4 expected)"],
+    ["Player shooting slumps carry over (Nov 28)", "no", "Rejected", "Players 6+ points below their season true shooting over 5 games scored +0.1 points against the projection next game (228 cases); hot shooters −0.1 (233)"],
     ["Wider minutes uncertainty (0.20 → 0.36)", "yes", "Adopted", "Better on both halves; fixed overconfidence in the 80–90% band"],
     ["Recent games count more for season minutes", "no", "Rejected", "Worse on the earlier half every time it is retested"],
     ["Heavier pull toward position averages", "no", "Rejected", "Worse on both halves"],

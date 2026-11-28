@@ -30,6 +30,10 @@ namespace NbaQuant
         public double TeamFormWeight = 0;    // share of each team's season residual added to the expected margin (0 = off)
         public double TeamFormPrior = 6;     // games of zero residual mixed in before trusting a team's form
         public string TeamFormSource = "model"; // residual vs the model's own pre-game margins ("model") or vs DraftKings spreads ("market")
+        // recent form (2026-11-28, user asked for trends to count): residual vs the model with the latest games weighted most, added on top of season form
+        public double RecentFormWeight = 0;  // share of recent form added to the expected margin (0 = off; Recalibrate tests 0.2)
+        public double RecentFormHalfLife = 8; // games: a game this many back counts half as much as the latest
+        public double RecentFormPrior = 3;   // weight of zero residual mixed in before trusting a short run of games
         public double HotStartWeight = 1.0;  // extra multiplier on CsWeight for players outscoring last season's rate (1 = off)
         // trend learning (2026-11-12): what the model keeps missing on a player is carried into his next projection
         public double MinTrend = 0;          // share of the gap between his last-3-game minutes and his projection that is closed (0 = off)
