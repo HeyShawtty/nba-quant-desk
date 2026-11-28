@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 11/28/26 5:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 11/28/26 6:15 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 ORL,Paolo Banchero,OUT,0,Official: Out
 ORL,Anthony Black,OUT,0,Official: Out (Injury/Illness - Back soreness)
@@ -32,12 +32,12 @@ IND,Quenton Jackson,OUT,0,Official: Out (Personal Reasons)
 IND,T.J. McConnell,Q,0.5,Official: Questionable
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
-CHI,Noa Essengue,Q,0.9,Official: Probable (Injury/Illness - Right Thumb Sprain)
-CHI,Josh Giddey,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Soreness)
+CHI,Noa Essengue,AVAIL,1,Official: Available (-)
+CHI,Josh Giddey,OUT,0,Official: Out (Injury/Illness - Right Ankle Soreness)
 CHI,Norman Powell,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 CHI,Jaylin Sellers,OUT,0,Official: Out (G League - Two-Way)
-CHI,Jalen Smith,Q,0.9,Official: Probable (Injury/Illness - Gastrointestinal Illness)
-CHI,Dailyn Swain,Q,0.5,Official: Questionable (G League - On Assignment)
+CHI,Jalen Smith,AVAIL,1,Official: Available (-)
+CHI,Dailyn Swain,AVAIL,1,Official: Available (-)
 CHI,Caleb Wilson,OUT,0,Official: Out
 OKC,Chet Holmgren,OUT,0,Official: Out
 OKC,Aday Mara,OUT,0,Official: Out (Injury/Illness - Right Shin Contusion)
