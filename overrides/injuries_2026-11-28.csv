@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 11/28/26 4:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 11/28/26 5:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 ORL,Paolo Banchero,OUT,0,Official: Out
 ORL,Anthony Black,OUT,0,Official: Out (Injury/Illness - Back soreness)
@@ -20,7 +20,7 @@ BKN,Drake Powell,OUT,0,Official: Out (G League - On Assignment)
 BKN,Nolan Traore,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 BKN,Moritz Wagner,OUT,0,Official: Out
 CHA,Michael Ajayi,OUT,0,Official: Out (G League - Two-Way)
-CHA,Grayson Allen,Q,0.9,Official: Probable (Concussion Protocol)
+CHA,Grayson Allen,AVAIL,1,Official: Available (Concussion Protocol)
 CHA,Kylan Boswell,OUT,0,Official: Out (G League - Two-Way)
 CHA,PJ Hall,OUT,0,Official: Out (G League - Two-Way)
 CHA,Ryan Kalkbrenner,AVAIL,1,Official: Available
