@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 11/28/26 6:15 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 11/28/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 ORL,Paolo Banchero,OUT,0,Official: Out
 ORL,Anthony Black,OUT,0,Official: Out (Injury/Illness - Back soreness)
@@ -26,10 +26,11 @@ CHA,PJ Hall,OUT,0,Official: Out (G League - Two-Way)
 CHA,Ryan Kalkbrenner,AVAIL,1,Official: Available
 CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 CHA,Dennis Schroder,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
+IND,Kobe Brown,OUT,0,Official: Out (G League - Two-Way)
 IND,Johnny Furphy,OUT,0,Official: Out
 IND,Tyrese Haliburton,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 IND,Quenton Jackson,OUT,0,Official: Out (Personal Reasons)
-IND,T.J. McConnell,Q,0.5,Official: Questionable
+IND,T.J. McConnell,AVAIL,1,Official: Available
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
 CHI,Noa Essengue,AVAIL,1,Official: Available (-)
@@ -48,12 +49,12 @@ OKC,Jalen Williams,OUT,0,Official: Out (Injury/Illness - Left Ankle Surgery)
 OKC,Jaylin Williams,OUT,0,Official: Out (Injury/Illness - Low Back Spasms)
 MIL,Tyler Herro,OUT,0,Official: Out
 MIL,Kasparas Jakucionis,OUT,0,Official: Out
-MIL,Jaime Jaquez Jr.,OUT,0,Official: Out (Injury/Illness - Right Ankle)
+MIL,Jaime Jaquez Jr.,OUT,0,Official: Out
 MIL,Kyle Kuzma,OUT,0,Official: Out
 MIL,Bogoljub Markovic,OUT,0,Official: Out (G League - On Assignment)
 PHI,Dominick Barlow,OUT,0,Official: Out
 PHI,Jaylen Brown,OUT,0,Official: Out
-PHI,Kentavious Caldwell-Pope,Q,0.5,Official: Questionable (Injury/Illness - Left Hand Sprain)
+PHI,Kentavious Caldwell-Pope,AVAIL,1,Official: Available (Injury/Illness - Left Hand Sprain)
 PHI,Joel Embiid,OUT,0,Official: Out
 PHI,Ariel Hukporti,OUT,0,Official: Out
 PHI,LeBron James,OUT,0,Official: Out
