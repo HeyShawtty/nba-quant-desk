@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/01/26 6:00 AM ET (read automatically). Not yet submitted: HOU.
+# Source: NBA official injury report 12/01/26 1:00 PM ET (read automatically). Not yet submitted: HOU.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 IND,Johnny Furphy,OUT,0,Official: Out
 IND,Tyrese Haliburton,Q,0.9,Official: Probable (Injury/Illness - Left Hamstring Strain)
@@ -23,6 +23,7 @@ PHI,Jaylen Brown,OUT,0,Official: Out
 PHI,Justin Edwards,OUT,0,Official: Out (G League - On Assignment)
 PHI,Ariel Hukporti,OUT,0,Official: Out
 PHI,Dean Wade,OUT,0,Official: Out
+ATL,Nickeil Alexander-Walker,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 ATL,Rafael Castro,Q,0.25,Official: Doubtful (G League - Two-Way)
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
 ATL,Jock Landale,OUT,0,Official: Out (Injury/Illness - Right Great Toe Sprain)
@@ -30,17 +31,17 @@ ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
 ATL,Jalen Wilson,Q,0.25,Official: Doubtful (G League - Two-Way)
-MIA,Giannis Antetokounmpo,Q,0.5,Official: Questionable
-MIA,Tre Donaldson,OUT,0,Official: Out (G League - Two-Way)
+MIA,Giannis Antetokounmpo,Q,0.9,Official: Probable
+MIA,Tre Donaldson,AVAIL,1,Official: Available (G League - Two-Way)
 MIA,Simone Fontecchio,AVAIL,1,Official: Available
-MIA,Vladislav Goldin,OUT,0,Official: Out (G League - Two-Way)
+MIA,Vladislav Goldin,AVAIL,1,Official: Available (G League - Two-Way)
 MIA,Pelle Larsson,Q,0.5,Official: Questionable (Injury/Illness - Left Hip Inflammation)
 MIA,Andrew Wiggins,AVAIL,1,Official: Available
 NY,Jordan Clarkson,Q,0.5,Official: Questionable (Injury/Illness - Right Plantar Fasciitis)
 NY,Andre Drummond,OUT,0,Official: Out (Injury/Illness - Concussion)
 NY,Josh Hart,Q,0.5,Official: Questionable (Injury/Illness - Left Calf Tightness)
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
-CHI,Josh Giddey,Q,0.9,Official: Probable (Injury/Illness - Right Ankle Soreness)
+CHI,Josh Giddey,AVAIL,1,Official: Available (-)
 CHI,Leonard Miller,Q,0.5,Official: Questionable
 CHI,Norman Powell,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 CHI,Jaylin Sellers,OUT,0,Official: Out (G League - Two-Way)
