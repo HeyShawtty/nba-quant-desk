@@ -1,0 +1,81 @@
+team,name,status,p_play,note
+# Source: NBA official injury report 12/01/26 6:00 AM ET (read automatically). Not yet submitted: HOU.
+# status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
+IND,Johnny Furphy,OUT,0,Official: Out
+IND,Tyrese Haliburton,Q,0.9,Official: Probable (Injury/Illness - Left Hamstring Strain)
+IND,T.J. McConnell,Q,0.5,Official: Questionable
+IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Right Meniscus Tear)
+CLE,Zack Austin,OUT,0,Official: Out (G League - Two-Way)
+CLE,Evan Mobley,OUT,0,Official: Out (Injury/Illness - Left Great Toe Sprain)
+CLE,Norchad Omier,OUT,0,Official: Out (G League - Two-Way)
+CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
+CLE,Ernest Udeh Jr.,OUT,0,Official: Out (G League - Two-Way)
+MEM,Cameron Boozer,OUT,0,Official: Out
+MEM,Zach Edey,OUT,0,Official: Out
+MEM,Jerami Grant,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
+MEM,GG Jackson,OUT,0,Official: Out
+MEM,Karim Lopez,OUT,0,Official: Out (G League - On Assignment)
+MEM,Scotty Pippen Jr.,OUT,0,Official: Out
+MEM,Richie Saunders,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
+MEM,Isaiah Stewart,Q,0.5,Official: Questionable
+PHI,Dominick Barlow,Q,0.9,Official: Probable
+PHI,Jaylen Brown,OUT,0,Official: Out
+PHI,Justin Edwards,OUT,0,Official: Out (G League - On Assignment)
+PHI,Ariel Hukporti,OUT,0,Official: Out
+PHI,Dean Wade,OUT,0,Official: Out
+ATL,Rafael Castro,Q,0.25,Official: Doubtful (G League - Two-Way)
+ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
+ATL,Jock Landale,OUT,0,Official: Out (Injury/Illness - Right Great Toe Sprain)
+ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
+ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
+ATL,Henri Veesaar,OUT,0,Official: Out
+ATL,Jalen Wilson,Q,0.25,Official: Doubtful (G League - Two-Way)
+MIA,Giannis Antetokounmpo,Q,0.5,Official: Questionable
+MIA,Tre Donaldson,OUT,0,Official: Out (G League - Two-Way)
+MIA,Simone Fontecchio,AVAIL,1,Official: Available
+MIA,Vladislav Goldin,OUT,0,Official: Out (G League - Two-Way)
+MIA,Pelle Larsson,Q,0.5,Official: Questionable (Injury/Illness - Left Hip Inflammation)
+MIA,Andrew Wiggins,AVAIL,1,Official: Available
+NY,Jordan Clarkson,Q,0.5,Official: Questionable (Injury/Illness - Right Plantar Fasciitis)
+NY,Andre Drummond,OUT,0,Official: Out (Injury/Illness - Concussion)
+NY,Josh Hart,Q,0.5,Official: Questionable (Injury/Illness - Left Calf Tightness)
+CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
+CHI,Josh Giddey,Q,0.9,Official: Probable (Injury/Illness - Right Ankle Soreness)
+CHI,Leonard Miller,Q,0.5,Official: Questionable
+CHI,Norman Powell,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+CHI,Jaylin Sellers,OUT,0,Official: Out (G League - Two-Way)
+CHI,Caleb Wilson,OUT,0,Official: Out
+TOR,RJ Barrett,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+TOR,Allen Graves,Q,0.5,Official: Questionable (Injury/Illness - Left Hip Pointer)
+TOR,Kawhi Leonard,OUT,0,Official: Out
+LAC,Bradley Beal,OUT,0,Official: Out
+LAC,Cam Christie,OUT,0,Official: Out (G League - Two-Way)
+LAC,Nick Martinelli,OUT,0,Official: Out (G League - Two-Way)
+LAC,Jordan Miller,OUT,0,Official: Out
+LAC,Yanic Konan Niederhauser,Q,0.5,Official: Questionable (Injury/Illness - Right Toe Soreness)
+PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
+UTAH,Jonas Aidoo,OUT,0,Official: Out (G League - Two-Way)
+UTAH,Kobe Bufkin,OUT,0,Official: Out (G League - Two-Way)
+UTAH,Harrison Ingram,OUT,0,Official: Out (G League - Two-Way)
+UTAH,Jaren Jackson Jr.,OUT,0,Official: Out (Injury/Illness - Right MCL Tear)
+UTAH,Lauri Markkanen,OUT,0,Official: Out (Injury/Illness - Right Hand Fracture)
+UTAH,Svi Mykhailiuk,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
+GS,Jimmy Butler III,OUT,0,Official: Out
+GS,Stephen Curry,OUT,0,Official: Out (Injury/Illness - Right Oblique Tear)
+GS,De'Anthony Melton,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Soreness)
+GS,Moses Moody,OUT,0,Official: Out
+GS,Brandin Podziemski,Q,0.5,Official: Questionable
+GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
+GS,Gui Santos,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Soreness)
+MIN,LaMelo Ball,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
+MIN,Joan Beringer,AVAIL,1,Official: Available (Injury/Illness - Face Mask)
+MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+MIN,Donte DiVincenzo,OUT,0,Official: Out
+MIN,Anthony Edwards,OUT,0,Official: Out
+POR,Deni Avdija,Q,0.5,Official: Questionable
+POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
+POR,Damian Lillard,OUT,0,Official: Out
+POR,Shaedon Sharpe,OUT,0,Official: Out
+POR,Robert Williams III,Q,0.5,Official: Questionable (Injury/Illness - Gastrointestinal Illness)
+POR,Hansen Yang,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
+POR,Chris Youngblood,Q,0.5,Official: Questionable
