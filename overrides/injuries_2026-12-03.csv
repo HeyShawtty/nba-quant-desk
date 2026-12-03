@@ -1,0 +1,34 @@
+team,name,status,p_play,note
+# Source: NBA official injury report 12/03/26 4:45 PM ET (read automatically). All listed teams submitted.
+# status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
+WSH,Reece Beekman,OUT,0,Official: Out (G League - Two-Way)
+WSH,Justin Champagnie,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
+WSH,Felix Okpara,OUT,0,Official: Out (G League - Two-Way)
+WSH,Tristan Vukcevic,OUT,0,Official: Out (Injury/Illness - Left Hip Impingement)
+WSH,Jamir Watkins,OUT,0,Official: Out
+MIA,Giannis Antetokounmpo,AVAIL,1,Official: Available
+MIA,Keshad Johnson,OUT,0,Official: Out (G League - Two-Way)
+MIA,Pelle Larsson,AVAIL,1,Official: Available (Injury/Illness - Left Hip Inflammation)
+CLE,James Harden,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+CLE,Evan Mobley,OUT,0,Official: Out (Injury/Illness - Left Great Toe Sprain)
+CLE,Norchad Omier,OUT,0,Official: Out (G League - Two-Way)
+CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
+CLE,Ernest Udeh Jr.,OUT,0,Official: Out (G League - Two-Way)
+CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
+CHI,Leonard Miller,AVAIL,1,Official: Available (-)
+CHI,Norman Powell,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+CHI,Jaylin Sellers,OUT,0,Official: Out (G League - Two-Way)
+CHI,Caleb Wilson,OUT,0,Official: Out
+UTAH,Jonas Aidoo,OUT,0,Official: Out (G League - Two-Way)
+UTAH,Kobe Bufkin,OUT,0,Official: Out (G League - Two-Way)
+UTAH,Josh Green,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
+UTAH,Harrison Ingram,OUT,0,Official: Out (G League - Two-Way)
+UTAH,Jaren Jackson Jr.,OUT,0,Official: Out (Injury/Illness - Right MCL Tear)
+UTAH,Lauri Markkanen,OUT,0,Official: Out (Injury/Illness - Right Hand Fracture)
+UTAH,Svi Mykhailiuk,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
+POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
+POR,Damian Lillard,OUT,0,Official: Out
+POR,Shaedon Sharpe,OUT,0,Official: Out
+POR,Robert Williams III,OUT,0,Official: Out (Injury/Illness - Gastrointestinal Illness)
+POR,Hansen Yang,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
+POR,Chris Youngblood,AVAIL,1,Official: Available
