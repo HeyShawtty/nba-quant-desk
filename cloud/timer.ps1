@@ -59,12 +59,19 @@ function Start-Slate([string]$date) {
   return ($LASTEXITCODE -eq 0)
 }
 
-# an older timer that is still running does the work; the one that handed over to this run does not count
+# An older timer that is really running does the work; the one that handed over to this run does not count. GitHub keeps
+# showing a finished run as in progress for a few minutes, and extra starts finish within seconds, so a run only counts
+# once it is 8 minutes old; younger ones are waited out. When in doubt this run stays: Test-Covered stops double pricing.
 if (-not $DryRun -and $env:GITHUB_RUN_ID) {
-  $json = gh run list -w timer.yml -L 25 --status in_progress --json databaseId
-  if ($LASTEXITCODE -eq 0 -and $json) {
-    $others = @(($json | ConvertFrom-Json) | ForEach-Object { [long]$_.databaseId } | Where-Object { $_ -lt [long]$env:GITHUB_RUN_ID -and "$_" -ne $HandoffFrom })
-    if ($others.Count -gt 0) { Write-Line "Timer run $($others[0]) is already covering today. Nothing to do."; exit 0 }
+  for ($i = 0; $i -lt 12; $i++) {
+    $json = gh run list -w timer.yml -L 25 --status in_progress --json databaseId,createdAt
+    if ($LASTEXITCODE -ne 0 -or -not $json) { break }
+    $others = @(($json | ConvertFrom-Json) | Where-Object { [long]$_.databaseId -lt [long]$env:GITHUB_RUN_ID -and "$($_.databaseId)" -ne $HandoffFrom })
+    if ($others.Count -eq 0) { break }
+    $old = @($others | Where-Object { ([DateTime]::UtcNow - ([DateTime]$_.createdAt).ToUniversalTime()).TotalMinutes -ge 8 })
+    if ($old.Count -gt 0) { Write-Line "Timer run $($old[0].databaseId) is already covering today. Nothing to do."; exit 0 }
+    Write-Line "Waiting for timer run $($others[0].databaseId) to finish or settle"
+    Start-Sleep -Seconds 45
   }
 }
 
