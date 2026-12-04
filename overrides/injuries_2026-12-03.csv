@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/03/26 7:15 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/03/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 WSH,Reece Beekman,OUT,0,Official: Out (G League - Two-Way)
 WSH,Justin Champagnie,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
@@ -9,7 +9,7 @@ WSH,Jamir Watkins,OUT,0,Official: Out
 MIA,Giannis Antetokounmpo,AVAIL,1,Official: Available
 MIA,Keshad Johnson,OUT,0,Official: Out (G League - Two-Way)
 MIA,Pelle Larsson,AVAIL,1,Official: Available (Injury/Illness - Left Hip Inflammation)
-CLE,James Harden,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+CLE,James Harden,AVAIL,1,Official: Available (Injury/Illness - Illness)
 CLE,Evan Mobley,OUT,0,Official: Out (Injury/Illness - Left Great Toe Sprain)
 CLE,Norchad Omier,OUT,0,Official: Out (G League - Two-Way)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
