@@ -1,15 +1,15 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/04/26 5:45 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/04/26 6:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 PHI,Jaylen Brown,OUT,0,Official: Out
 PHI,Ariel Hukporti,OUT,0,Official: Out
 PHI,Dean Wade,OUT,0,Official: Out
-ATL,Rafael Castro,Q,0.5,Official: Questionable (G League - Two-Way)
+ATL,Rafael Castro,OUT,0,Official: Out (G League - Two-Way)
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
 ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
-ATL,Jalen Wilson,Q,0.5,Official: Questionable (G League - Two-Way)
+ATL,Jalen Wilson,OUT,0,Official: Out (G League - Two-Way)
 SA,Tobias Harris,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 SA,Jayden Quaintance,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 DAL,Tarik Biberovic,OUT,0,Official: Out (Injury/Illness - Right Heel Bursitis)
