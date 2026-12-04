@@ -1,0 +1,68 @@
+SLATE 2026-12-03: 2 games | model favorite won 2/2 | 2 overs, 0 unders vs DK | total MAE model 6.3 vs DK 7.5 | margin MAE model 3.6 vs DK 4.0 | headline picks & parlays 29/74 | players projected 15+ min: 30 | pts MAE 4.9, within 5 pts 56.7% | causes: on track 18, minutes surplus 5, hot shooting 4, minutes short 2, cold shooting 1
+=== UTAH @ POR: UTAH 109-118 POR | fav POR 74.4% RIGHT | margin model +9.2 DK +10.5 actual +9 | total model 230.0 DK 226.5 actual 227 | Q1-3 76/86 | picks 14/44
+  RIGHT: POR won as the model's favorite (74.4%); total within 3 pts; margin within 5; 5 of 10 main players within 4 pts of projection; 14 of 44 picks/parlays hit
+  WRONG: Scoot Henderson 26 pts vs 13.0 (minutes surplus (33 vs 27)); Mo Bamba projected 18 min but did not play; Isaiah Collier projected 16 min but did not play
+  [best_sgp] Jrue Holiday 15+ pts + Jrue Holiday 3+ threes + Darryn Peterson 15+ pts (23.4%) MISS 1/3 legs; missed: Jrue Holiday 15+ pts, Jrue Holiday 3+ threes
+  [sgp4_bigger_payout] Darryn Peterson 15+ pts + Over 226.5 + Deni Avdija 25+ pts + Ace Bailey 2+ ast (13.8%) HIT 4/4 legs
+  [sgp4_bigger_payout] Darryn Peterson 15+ pts + Keyonte George 6+ ast + Darryn Peterson 4+ reb + Deni Avdija 25+ pts (13.9%) MISS 2/4 legs; missed: Keyonte George 6+ ast, Darryn Peterson 4+ reb
+  [sgp4_bigger_payout] Cam Thomas 15+ PRA + Keyonte George 6+ ast + Over 226.5 + Ace Bailey 2+ ast (13.8%) MISS 3/4 legs; missed: Keyonte George 6+ ast
+  [sgp4_boost_range] Toumani Camara 2+ threes + Toumani Camara 10+ pts + Keyonte George 2+ threes + Jusuf Nurkic 6+ ast (25.9%) MISS 2/4 legs; missed: Keyonte George 2+ threes, Jusuf Nurkic 6+ ast
+  [sgp4_boost_range] Toumani Camara 2+ threes + Donovan Clingan 2+ ast + Toumani Camara 10+ pts + Donovan Clingan 1+ threes (25.8%) MISS 2/4 legs; missed: Donovan Clingan 2+ ast, Donovan Clingan 1+ threes
+  [sgp4_boost_range] Jusuf Nurkic 6+ reb + Jusuf Nurkic 6+ ast + Donovan Clingan 10+ pts + Donovan Clingan 1+ threes (25.6%) MISS 1/4 legs; missed: Jusuf Nurkic 6+ reb, Jusuf Nurkic 6+ ast, Donovan Clingan 1+ threes
+  [sgp4_safest] Darryn Peterson 10+ pts + Darryn Peterson 1+ threes + Toumani Camara 2+ threes + Toumani Camara 10+ pts (45.5%) HIT 4/4 legs
+  [sgp4_safest] Darryn Peterson 10+ pts + Darryn Peterson 1+ threes + Jrue Holiday 10+ pts + Jrue Holiday 2+ threes (49.6%) HIT 4/4 legs
+  [sgp4_safest] Darryn Peterson 10+ pts + Darryn Peterson 1+ threes + Ace Bailey 1+ threes + Ace Bailey 10+ pts (48.8%) HIT 4/4 legs
+  [top3_ml] POR ML (74.4%) HIT 
+  [top3_q3] POR 100+ thru Q3 (22.0%) MISS 
+  [top3_q3] UTAH 100+ thru Q3 (6.5%) MISS 
+  [top5_25pts] Deni Avdija PTS 25+ (56.5%) HIT actual 27
+  [top5_25pts] Jrue Holiday PTS 25+ (11.7%) MISS actual 12
+  [top5_25pts] Ja Morant PTS 25+ (24.5%) MISS actual 14
+  [top5_25pts] Keyonte George PTS 25+ (29.3%) MISS actual 19
+  [top5_25pts] Darryn Peterson PTS 25+ (16.7%) MISS actual 22
+  [top5_3pm] Deni Avdija 3PM 3+ (39.5%) HIT actual 3
+  [top5_3pm] Toumani Camara 3PM 3+ (45.5%) HIT actual 4
+  [top5_3pm] Jrue Holiday 3PM 3+ (46.0%) MISS actual 2
+  [top5_3pm] Keyonte George 3PM 3+ (40.1%) MISS actual 1
+  [top5_3pm] Darryn Peterson 3PM 3+ (30.7%) MISS actual 1
+  [top5_dd] Deni Avdija DD (27.3%) HIT actual 2
+  [top5_dd] Donovan Clingan DD (44.8%) HIT actual 2
+  [top5_dd] Ja Morant DD (11.5%) MISS actual 1
+  [top5_dd] Keyonte George DD (12.4%) MISS actual 1
+  [top5_dd] Jusuf Nurkic DD (26.3%) MISS actual 0
+  [top5_ffg] Deni Avdija FFG (12.9%) MISS actual 0
+  [top5_ffg] Donovan Clingan FFG (7.4%) MISS actual 0
+  [top5_ffg] Ja Morant FFG (10.5%) MISS actual 0
+  [top5_ffg] Keyonte George FFG (8.8%) MISS actual 0
+  [top5_ffg] Darryn Peterson FFG (7.8%) MISS actual 0
+  [top5_q3all] Deni Avdija Q3ALL (46.9%) HIT actual 3
+  [top5_q3all] Jrue Holiday Q3ALL (14.4%) MISS actual 2
+  [top5_q3all] Ja Morant Q3ALL (22.6%) MISS actual 0
+  [top5_q3all] Keyonte George Q3ALL (28.3%) MISS actual 0
+  [top5_q3all] Darryn Peterson Q3ALL (19.0%) HIT actual 3
+=== WSH @ MIA: WSH 121-125 MIA | fav MIA 78.8% RIGHT | margin model +11.0 DK +10.5 actual +4 | total model 236.4 DK 231.5 actual 246 | Q1-3 88/83 | picks 15/30
+  RIGHT: MIA won as the model's favorite (78.8%); 15 of 30 picks/parlays hit
+  WRONG: 3 of 10 main players within 4 pts of projection; Tre Johnson 22 pts vs 8.0 (hot shooting (8-16 FG, 6-13 3PT)); Kyshawn George 28 pts vs 16.5 (hot shooting (11-20 FG, 5-10 3PT)); Pelle Larsson 0 pts vs 10.8 (minutes short (17 vs 27): fouls, injury or rotation); Will Riley played 21 min unprojected (7 pts)
+  [best_sgp] Anthony Davis 10+ reb + Anthony Davis double-double + AJ Dybantsa 15+ pts (23.4%) HIT 3/3 legs
+  [sgp4_bigger_payout] Trae Young 2+ threes + Alex Sarr 1+ threes + Trae Young 15+ pts + Giannis Antetokounmpo 45+ PRA (14.0%) MISS 3/4 legs; missed: Trae Young 15+ pts
+  [sgp4_bigger_payout] Trae Young 2+ threes + AJ Dybantsa 6+ reb + Trae Young 15+ pts + Davion Mitchell 25+ PRA (13.9%) MISS 3/4 legs; missed: Trae Young 15+ pts
+  [sgp4_bigger_payout] Over 231.5 + Trae Young 8+ ast + Trae Young 15+ pts + Pelle Larsson 10+ pts (13.9%) MISS 2/4 legs; missed: Trae Young 15+ pts, Pelle Larsson 10+ pts
+  [sgp4_boost_range] Klay Thompson 10+ pts + Ryan Conwell 1+ threes + Alex Sarr 15+ PRA + Klay Thompson 3+ threes (26.0%) MISS 3/4 legs; missed: Alex Sarr 15+ PRA
+  [sgp4_boost_range] Klay Thompson 10+ pts + Bam Adebayo 1+ threes + AJ Dybantsa 1+ threes + Klay Thompson 3+ threes (25.7%) HIT 4/4 legs
+  [sgp4_boost_range] Giannis Antetokounmpo double-double + Giannis Antetokounmpo 10+ reb + Bam Adebayo 15+ pts + Klay Thompson 3+ threes (25.3%) HIT 4/4 legs
+  [sgp4_safest] Trae Young 1+ threes + Giannis Antetokounmpo 20+ pts + Giannis Antetokounmpo double-double + Giannis Antetokounmpo 10+ reb (51.0%) HIT 4/4 legs
+  [sgp4_safest] AJ Dybantsa 4+ reb + AJ Dybantsa 10+ pts + Giannis Antetokounmpo double-double + Giannis Antetokounmpo 10+ reb (45.9%) HIT 4/4 legs
+  [sgp4_safest] Klay Thompson 2+ threes + Klay Thompson 10+ pts + Giannis Antetokounmpo double-double + Giannis Antetokounmpo 10+ reb (44.7%) HIT 4/4 legs
+  [top3_ml] MIA ML (78.8%) HIT 
+  [top3_q3] MIA 100+ thru Q3 (32.8%) MISS 
+  [top3_q3] WSH 100+ thru Q3 (9.0%) MISS 
+  [top5_25pts] Giannis Antetokounmpo PTS 25+ (65.7%) HIT actual 29
+  [top5_25pts] Anthony Davis PTS 25+ (51.0%) MISS actual 19
+  [top5_3pm] Klay Thompson 3PM 3+ (63.9%) HIT actual 3
+  [top5_dd] Giannis Antetokounmpo DD (67.7%) HIT actual 2
+  [top5_dd] Bam Adebayo DD (35.1%) HIT actual 2
+  [top5_dd] Anthony Davis DD (46.4%) HIT actual 2
+  [top5_ffg] Giannis Antetokounmpo FFG (15.0%) MISS actual 0
+  [top5_ffg] Anthony Davis FFG (12.5%) MISS actual 0
+  [top5_q3all] Giannis Antetokounmpo Q3ALL (54.4%) MISS actual 0
+  [top5_q3all] Anthony Davis Q3ALL (44.6%) HIT actual 4
