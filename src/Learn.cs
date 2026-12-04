@@ -14,7 +14,16 @@ namespace NbaQuant
         {
             var dir = Program.P("ledger");
             if (!Directory.Exists(dir)) return new List<Pred>();
-            return Directory.GetFiles(dir, "graded_*.csv").OrderBy(f => f).SelectMany(Pred.Load).ToList();
+            var all = Directory.GetFiles(dir, "graded_*.csv").OrderBy(f => f).SelectMany(Pred.Load).ToList();
+            // the safest three are one team per game and at most three a night, at the last price before tip. Early runs
+            // (Oct 28 to Nov 5) tagged extra picks, sometimes both sides of a game, so the tag is rebuilt from the prices.
+            foreach (var day in all.Where(p => p.Kind == "ML").GroupBy(p => p.Date))
+            {
+                var top = day.GroupBy(p => p.GameId).Select(g => g.OrderByDescending(p => p.P).First()).OrderByDescending(p => p.P).Take(3).ToList();
+                foreach (var p in day) if (p.Tag == "top3_ml") p.Tag = "";
+                foreach (var p in top) p.Tag = "top3_ml";
+            }
+            return all;
         }
 
         public static string Summary()
