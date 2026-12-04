@@ -5,7 +5,7 @@
 #   test  : walk-forward backtest of the current settings plus each "--set Key=Value" variant passed in -Variants
 #   ban / unban : -Team "CLE: reason" adds or removes a team in overrides\banned_teams.csv. Banned teams' games are not
 #           simulated or priced anywhere (slates, tickets, stress tests, backtests); their data is still collected.
-param([string]$Task = 'slate', [string]$Date = '', [string]$Variants = '', [string]$Team = '')
+param([string]$Task = 'slate', [string]$Date = '', [string]$Variants = '', [string]$Team = '', [switch]$Scheduled)
 $ErrorActionPreference = 'Continue'
 Set-Location (Split-Path -Parent $PSScriptRoot)
 $cli = Join-Path (Get-Location) 'nbaquant-cli.exe'
@@ -24,6 +24,20 @@ function Step($label, [scriptblock]$body) {
 switch ($Task) {
   'learn' {
     Step "Grade $Date" { & $cli grade $Date }
+    # nights a late or lost learning run left ungraded
+    foreach ($i in 2..7) {
+      $old = $now.AddDays(-$i).ToString('yyyy-MM-dd')
+      if ($old -ne $Date -and (Test-Path "predictions\pred_$old.csv") -and -not (Test-Path "ledger\graded_$old.csv")) { Step "Grade $old (missed earlier)" { & $cli grade $old } }
+    }
+    # recalibrating takes up to two and a half hours and holds the queue, so a late scheduled run only grades when a pre-tip run is due
+    if ($Scheduled) {
+      $until = [DateTime]::UtcNow.AddMinutes(150 + 25)
+      try {
+        $sbNow = Invoke-RestMethod "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=$($now.ToString('yyyyMMdd'))"
+        $soon = @($sbNow.events | Where-Object { $_.status.type.state -eq 'pre' -and ([DateTime]$_.date).ToUniversalTime() -lt $until })
+        if ($soon.Count -gt 0) { Write-Host "::warning::Recalibration skipped: $($soon.Count) game(s) tip off within three hours. Tomorrow's run catches up."; break }
+      } catch { Write-Host "Could not read today's tip-offs: $($_.Exception.Message)" }
+    }
     Step 'Recalibrate (all completed games)' { & $cli recalibrate }
     Step 'Validate with parlays' { & $cli validate }
     Step 'Audit' { & $cli audit }

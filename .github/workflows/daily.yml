@@ -1,5 +1,8 @@
 name: NBA Quant Desk
 
+# the pre-tip timer reads this title to tell slate runs from learning runs
+run-name: ${{ inputs.task || (github.event.schedule == '0 15 * * *' && 'learn' || 'slate') }} ${{ inputs.date }}
+
 # GitHub's cron runs on UTC and can start a few minutes late. Times below are US Eastern during daylight time
 # (an hour earlier in standard time from November 1).
 on:
@@ -31,6 +34,7 @@ on:
         default: ''
 
 permissions:
+  actions: write    # to start the pre-tip timer
   contents: write
   pages: write
   id-token: write
@@ -49,6 +53,19 @@ jobs:
       TASK: ${{ github.event_name == 'workflow_dispatch' && inputs.task || (github.event.schedule == '0 15 * * *' && 'learn' || 'slate') }}
     steps:
       - uses: actions/checkout@v4
+
+      # any run that gets through brings the timer back, so one late or lost cron start cannot skip a night
+      - name: Make sure a pre-tip timer is running
+        if: env.TASK != 'test' && env.TASK != 'preview'
+        continue-on-error: true
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          $n = gh run list -w timer.yml -L 25 --status in_progress --json databaseId --jq length
+          if ($LASTEXITCODE -eq 0 -and "$n" -eq '0') { gh workflow run timer.yml --ref main; Write-Host 'No timer was running: started one' } else { Write-Host "Timers running: $n" }
+          exit 0
 
       - name: Use US Eastern time
         run: tzutil /s "Eastern Standard Time"
@@ -75,7 +92,7 @@ jobs:
         shell: pwsh
         env:
           TEAM_INPUT: ${{ inputs.team }}   # passed through the environment so free text is never spliced into the script
-        run: ./cloud/daily.ps1 -Task "${{ env.TASK }}" -Date "${{ inputs.date }}" -Variants "${{ inputs.variants }}" -Team "$env:TEAM_INPUT"
+        run: ./cloud/daily.ps1 -Task "${{ env.TASK }}" -Date "${{ inputs.date }}" -Variants "${{ inputs.variants }}" -Team "$env:TEAM_INPUT" -Scheduled:$${{ github.event_name == 'schedule' }}
 
       - name: Save data cache
         if: always()

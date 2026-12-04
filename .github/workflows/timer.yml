@@ -1,15 +1,30 @@
 name: Pre-tip timer
 
-# GitHub's cron starts runs 5-60 minutes late, which priced 7:00 PM games on a 5:30 PM injury report. This job starts
-# early, reads today's tip-off times from ESPN, sleeps, and dispatches the NBA Quant Desk slate run 25 minutes before
-# each tip-off, so every game is priced on the newest official injury report. Two starts split the evening because a
-# job can run at most six hours: the first dispatches before 00:45 UTC, the second from 00:45 UTC on.
+# Starts a slate run 25 minutes before each tip-off, so every game is priced on the newest official injury report.
+# GitHub's cron can start hours late (12 to 23 hours from Nov 30 to Dec 2, 2026), so there are several starts a day and any
+# one of them is enough: it covers all of today's remaining games and hands over to a fresh copy before the six-hour job
+# limit. Extra starts exit at once. Every NBA Quant Desk run also starts a timer if none is running. See cloud/timer.ps1.
+run-name: ${{ inputs.handoff_from && format('timer (handed over from {0})', inputs.handoff_from) || 'timer' }}
+
 on:
-  schedule:
-    - cron: '30 20 * * *'   # early window (3:30 PM ET standard time)
-    # GitHub started the late window 70 minutes late on Nov 4 and 5, so it is scheduled early enough to land before 8:05 PM
-    - cron: '30 23 * * *'   # late window (6:30 PM ET standard time)
+  schedule:   # UTC, off the hour because GitHub's queue is busiest on it
+    - cron: '7 15 * * *'
+    - cron: '23 17 * * *'
+    - cron: '37 19 * * *'
+    - cron: '11 21 * * *'
+    - cron: '43 22 * * *'
+    - cron: '19 0 * * *'
+    - cron: '47 1 * * *'
   workflow_dispatch:
+    inputs:
+      handoff_from:
+        description: 'Run id of the timer handing over (set by the timer itself)'
+        required: false
+        default: ''
+      lifetime:
+        description: 'Minutes before handing over'
+        required: false
+        default: '330'
 
 permissions:
   actions: write
@@ -20,29 +35,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 355
     steps:
+      - uses: actions/checkout@v4
+
       - name: Dispatch a slate run before each tip-off
         shell: pwsh
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPO: ${{ github.repository }}
-          WINDOW: ${{ github.event.schedule == '30 20 * * *' && 'early' || (github.event.schedule == '30 23 * * *' && 'late' || 'all') }}
-        run: |
-          $now = [DateTime]::UtcNow
-          $et = [TimeZoneInfo]::ConvertTimeBySystemTimeZoneId($now, 'America/New_York')
-          $date = $et.ToString('yyyy-MM-dd')
-          $cut = if ($now.Hour -ge 12) { $now.Date.AddDays(1).AddMinutes(45) } else { $now.Date.AddMinutes(45) }
-          $sb = Invoke-RestMethod "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=$($et.ToString('yyyyMMdd'))"
-          $tips = @($sb.events | Where-Object { $_.status.type.state -eq 'pre' } | ForEach-Object { [DateTimeOffset]::Parse($_.date).UtcDateTime } | Sort-Object -Unique)
-          $plan = foreach ($t in $tips) {
-            $at = $t.AddMinutes(-25)
-            $mine = switch ($env:WINDOW) { 'early' { $at -lt $cut } 'late' { $at -ge $cut } default { $true } }
-            if ($mine -and $t -gt [DateTime]::UtcNow) { [pscustomobject]@{ Tip = $t; At = $at } }
-          }
-          Write-Host "Slate $date, window $($env:WINDOW): $(@($plan).Count) tip-off time(s) to cover"
-          foreach ($p in $plan) {
-            $wait = ($p.At - [DateTime]::UtcNow).TotalSeconds
-            if ($wait -gt 0) { Write-Host ("Sleeping until {0:HH:mm} UTC (tip {1:HH:mm} UTC)" -f $p.At, $p.Tip); Start-Sleep -Seconds ([int]$wait) }
-            if ($p.Tip -le [DateTime]::UtcNow) { continue }
-            gh workflow run daily.yml --ref main -f task=slate -f date=$date
-            Write-Host ("Dispatched slate run at {0:HH:mm} UTC for the {1:HH:mm} UTC tip-off" -f [DateTime]::UtcNow, $p.Tip)
-          }
+          HANDOFF: ${{ inputs.handoff_from }}   # through the environment so input text is never spliced into the script
+          LIFETIME: ${{ inputs.lifetime || '330' }}
+        run: ./cloud/timer.ps1 -HandoffFrom "$env:HANDOFF" -LifetimeMinutes ([int]$env:LIFETIME)
