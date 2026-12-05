@@ -1,0 +1,72 @@
+SLATE 2026-12-04: 2 games | model favorite won 2/2 | 1 overs, 1 unders vs DK | total MAE model 24.9 vs DK 23.5 | margin MAE model 4.2 vs DK 6.0 | headline picks & parlays 24/79 | players projected 15+ min: 31 | pts MAE 5.9, within 5 pts 54.8% | causes: on track 15, minutes surplus 8, minutes short 4, hot shooting 2, cold shooting 2
+=== SA @ DAL: SA 129-122 DAL | fav SA 70.6% RIGHT | margin model -7.6 DK -8.5 actual -7 | total model 224.5 DK 225.5 actual 251 | Q1-3 100/86 | picks 15/45
+  RIGHT: SA won as the model's favorite (70.6%); margin within 5; 15 of 45 picks/parlays hit
+  WRONG: total 251 vs 225 projected (+26); 4 of 10 main players within 4 pts of projection; Daniel Gafford 32 pts vs 7.6 (minutes surplus (33 vs 22)); Cooper Flagg 38 pts vs 23.4 (minutes surplus (41 vs 34)); Dylan Harper 31 pts vs 16.8 (minutes surplus (36 vs 29))
+  [best_sgp] Dylan Harper 4+ reb + Devin Vassell 10+ pts + Devin Vassell 2+ threes (23.4%) MISS 0/3 legs; missed: Dylan Harper 4+ reb, Devin Vassell 10+ pts, Devin Vassell 2+ threes
+  [sgp4_bigger_payout] De'Aaron Fox 1+ threes + Dylan Harper 4+ ast + De'Aaron Fox 10+ pts + Daniel Gafford 2+ ast (13.8%) HIT 4/4 legs
+  [sgp4_bigger_payout] Dylan Harper 4+ reb + Dylan Harper 15+ pts + Dylan Harper 4+ ast + Stephon Castle 15+ pts (14.0%) MISS 2/4 legs; missed: Dylan Harper 4+ reb, Stephon Castle 15+ pts
+  [sgp4_bigger_payout] De'Aaron Fox 1+ threes + Cooper Flagg 35+ PRA + De'Aaron Fox 10+ pts + Stephon Castle 15+ pts (13.4%) MISS 3/4 legs; missed: Stephon Castle 15+ pts
+  [sgp4_boost_range] Victor Wembanyama 10+ reb + Victor Wembanyama double-double + Zaccharie Risacher 1+ threes + Morez Johnson Jr. 4+ reb (25.7%) MISS 0/4 legs; missed: Victor Wembanyama 10+ reb, Victor Wembanyama double-double, Zaccharie Risacher 1+ threes, Morez Johnson Jr. 4+ reb
+  [sgp4_boost_range] Victor Wembanyama 10+ reb + Victor Wembanyama double-double + Cooper Flagg 20+ pts + Kyrie Irving 25+ PRA (25.9%) MISS 2/4 legs; missed: Victor Wembanyama 10+ reb, Victor Wembanyama double-double
+  [sgp4_boost_range] Victor Wembanyama 10+ reb + Victor Wembanyama double-double + Cooper Flagg 6+ ast + Julian Champagnie 2+ threes (25.9%) MISS 2/4 legs; missed: Victor Wembanyama 10+ reb, Victor Wembanyama double-double
+  [sgp4_safest] Cooper Flagg 15+ pts + Cooper Flagg 4+ reb + Victor Wembanyama 10+ reb + Victor Wembanyama double-double (48.8%) MISS 2/4 legs; missed: Victor Wembanyama 10+ reb, Victor Wembanyama double-double
+  [sgp4_safest] Stephon Castle 1+ threes + Stephon Castle 10+ pts + Victor Wembanyama 10+ reb + Victor Wembanyama double-double (47.4%) MISS 2/4 legs; missed: Victor Wembanyama 10+ reb, Victor Wembanyama double-double
+  [sgp4_safest] P.J. Washington 4+ reb + Victor Wembanyama 25+ pts + Victor Wembanyama 10+ reb + Victor Wembanyama double-double (45.7%) MISS 2/4 legs; missed: Victor Wembanyama 10+ reb, Victor Wembanyama double-double
+  [top3_ml] SA ML (70.6%) HIT 
+  [top3_q3] DAL 100+ thru Q3 (5.0%) MISS 
+  [top3_q3] SA 100+ thru Q3 (14.0%) HIT 
+  [top5_25pts] Cooper Flagg PTS 25+ (43.1%) HIT actual 38
+  [top5_25pts] Kyrie Irving PTS 25+ (24.1%) MISS actual 16
+  [top5_25pts] Victor Wembanyama PTS 25+ (72.0%) HIT actual 40
+  [top5_25pts] Stephon Castle PTS 25+ (12.8%) MISS actual 14
+  [top5_25pts] Dylan Harper PTS 25+ (15.7%) HIT actual 31
+  [top5_3pm] Kyrie Irving 3PM 3+ (45.8%) MISS actual 2
+  [top5_3pm] P.J. Washington 3PM 3+ (23.3%) HIT actual 4
+  [top5_3pm] Victor Wembanyama 3PM 3+ (38.7%) HIT actual 3
+  [top5_3pm] Stephon Castle 3PM 3+ (28.4%) HIT actual 3
+  [top5_3pm] Julian Champagnie 3PM 3+ (36.7%) MISS actual 2
+  [top5_dd] Cooper Flagg DD (26.8%) MISS actual 1
+  [top5_dd] P.J. Washington DD (13.6%) MISS actual 1
+  [top5_dd] Daniel Gafford DD (6.6%) HIT actual 2
+  [top5_dd] Victor Wembanyama DD (67.0%) MISS actual 1
+  [top5_dd] Stephon Castle DD (16.2%) MISS actual 1
+  [top5_ffg] Cooper Flagg FFG (10.1%) MISS actual 0
+  [top5_ffg] Kyrie Irving FFG (8.5%) MISS actual 0
+  [top5_ffg] Victor Wembanyama FFG (17.2%) MISS actual 0
+  [top5_ffg] Stephon Castle FFG (8.7%) HIT actual 1
+  [top5_ffg] Dylan Harper FFG (10.1%) MISS actual 0
+  [top5_q3all] Cooper Flagg Q3ALL (38.2%) HIT actual 8
+  [top5_q3all] Kyrie Irving Q3ALL (24.0%) MISS actual 0
+  [top5_q3all] Victor Wembanyama Q3ALL (59.8%) HIT actual 4
+  [top5_q3all] Stephon Castle Q3ALL (16.0%) MISS actual 1
+  [top5_q3all] Dylan Harper Q3ALL (17.6%) MISS actual 2
+=== PHI @ ATL: PHI 98-107 ATL | fav ATL 53.2% RIGHT | margin model +1.2 DK -1.5 actual +9 | total model 228.4 DK 226.5 actual 205 | Q1-3 82/77 | picks 9/34
+  RIGHT: ATL won as the model's favorite (53.2%); 5 of 10 main players within 4 pts of projection; 9 of 34 picks/parlays hit
+  WRONG: total 205 vs 228 projected (-23); LeBron James 28 pts vs 17.5 (hot shooting (10-16 FG, 5-7 3PT)); Anfernee Simons 0 pts vs 10.5 (cold shooting (0-4 FG, 0-4 3PT)); Tyrese Maxey 15 pts vs 24.2 (cold shooting (5-21 FG, 0-6 3PT))
+  [best_sgp] Jalen Johnson 6+ ast + Luguentz Dort 10+ pts + Luguentz Dort 2+ threes (23.5%) MISS 1/3 legs; missed: Luguentz Dort 10+ pts, Luguentz Dort 2+ threes
+  [sgp4_bigger_payout] Joel Embiid 1+ threes + Joel Embiid 20+ pts + Jalen Johnson 6+ ast + Over 226.5 (13.7%) MISS 3/4 legs; missed: Over 226.5
+  [sgp4_bigger_payout] Nickeil Alexander-Walker 3+ threes + Jalen Johnson 6+ ast + Nickeil Alexander-Walker 20+ pts + Kingston Flemings 4+ ast (13.9%) HIT 4/4 legs
+  [sgp4_bigger_payout] Jalen Johnson 20+ pts + ATL +1.5 + Jalen Johnson 6+ ast + Over 226.5 (13.8%) MISS 3/4 legs; missed: Over 226.5
+  [sgp4_boost_range] Tyrese Maxey 20+ pts + Tyrese Maxey 2+ threes + Joel Embiid 4+ ast + Joel Embiid 8+ reb (25.7%) MISS 1/4 legs; missed: Tyrese Maxey 20+ pts, Tyrese Maxey 2+ threes, Joel Embiid 8+ reb
+  [sgp4_boost_range] LeBron James 1+ threes + Aaron Wiggins 2+ threes + LeBron James 6+ ast + LeBron James 15+ pts (25.9%) MISS 3/4 legs; missed: LeBron James 6+ ast
+  [sgp4_boost_range] LeBron James 1+ threes + Onyeka Okongwu 10+ pts + Onyeka Okongwu 2+ ast + LeBron James 15+ pts (25.8%) HIT 4/4 legs
+  [sgp4_safest] Nickeil Alexander-Walker 2+ threes + Nickeil Alexander-Walker 15+ pts + Aaron Wiggins 10+ pts + Aaron Wiggins 2+ threes (42.5%) HIT 4/4 legs
+  [sgp4_safest] Joel Embiid 6+ reb + Nickeil Alexander-Walker 2+ threes + Joel Embiid 15+ pts + Nickeil Alexander-Walker 15+ pts (47.0%) HIT 4/4 legs
+  [sgp4_safest] Nickeil Alexander-Walker 2+ threes + VJ Edgecombe 1+ threes + Nickeil Alexander-Walker 15+ pts + VJ Edgecombe 10+ pts (42.7%) HIT 4/4 legs
+  [top3_ml] ATL ML (53.2%) HIT 
+  [top3_q3] ATL 100+ thru Q3 (12.2%) MISS 
+  [top3_q3] PHI 100+ thru Q3 (10.2%) MISS 
+  [top5_25pts] Jalen Johnson PTS 25+ (35.8%) MISS actual 23
+  [top5_25pts] Nickeil Alexander-Walker PTS 25+ (32.4%) MISS actual 21
+  [top5_25pts] Tyrese Maxey PTS 25+ (47.0%) MISS actual 15
+  [top5_3pm] Nickeil Alexander-Walker 3PM 3+ (61.5%) HIT actual 3
+  [top5_3pm] Aaron Wiggins 3PM 3+ (45.4%) MISS actual 2
+  [top5_3pm] Tyrese Maxey 3PM 3+ (42.8%) MISS actual 0
+  [top5_dd] Jalen Johnson DD (51.6%) MISS actual 1
+  [top5_dd] Joel Embiid DD (41.3%) MISS actual 1
+  [top5_dd] LeBron James DD (27.5%) MISS actual 1
+  [top5_ffg] Jalen Johnson FFG (10.9%) MISS actual 0
+  [top5_ffg] Tyrese Maxey FFG (11.2%) MISS actual 0
+  [top5_q3all] Jalen Johnson Q3ALL (33.2%) HIT actual 4
+  [top5_q3all] Tyrese Maxey Q3ALL (41.0%) MISS actual 0
+  [top5_q3all] Joel Embiid Q3ALL (31.9%) MISS actual 0
