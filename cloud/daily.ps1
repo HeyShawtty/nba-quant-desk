@@ -29,16 +29,24 @@ switch ($Task) {
       $old = $now.AddDays(-$i).ToString('yyyy-MM-dd')
       if ($old -ne $Date -and (Test-Path "predictions\pred_$old.csv") -and -not (Test-Path "ledger\graded_$old.csv")) { Step "Grade $old (missed earlier)" { & $cli grade $old } }
     }
-    # recalibrating takes up to two and a half hours and holds the queue, so a late scheduled run only grades when a pre-tip run is due
+    # recalibrating takes up to two and a half hours and holds the queue, so a late scheduled run only grades when a pre-tip run
+    # is due. It leaves ledger\recal_pending.txt (first line: when, in UTC), and the pre-tip timer starts a learning run once
+    # the night's last game has tipped (cloud/timer.ps1).
     if ($Scheduled) {
       $until = [DateTime]::UtcNow.AddMinutes(150 + 25)
       try {
         $sbNow = Invoke-RestMethod "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=$($now.ToString('yyyyMMdd'))"
         $soon = @($sbNow.events | Where-Object { $_.status.type.state -eq 'pre' -and ([DateTime]$_.date).ToUniversalTime() -lt $until })
-        if ($soon.Count -gt 0) { Write-Host "::warning::Recalibration skipped: $($soon.Count) game(s) tip off within three hours. Tomorrow's run catches up."; break }
+        if ($soon.Count -gt 0) {
+          Set-Content -Path 'ledger\recal_pending.txt' -Encoding utf8 -Value @([DateTime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ssZ'), "Recalibration skipped by the scheduled learning run at $($now.ToString('yyyy-MM-dd HH:mm')) ET: $($soon.Count) game(s) tip off within three hours. The pre-tip timer starts a learning run after the last tip-off.")
+          Write-Host "::warning::Recalibration skipped: $($soon.Count) game(s) tip off within three hours. The pre-tip timer starts a learning run after the last tip-off."
+          break
+        }
       } catch { Write-Host "Could not read today's tip-offs: $($_.Exception.Message)" }
     }
     Step 'Recalibrate (all completed games)' { & $cli recalibrate }
+    # it finished (its report was rewritten during this run): clear the note a skipped one left for the timer
+    if ((Test-Path 'ledger\recal_pending.txt') -and (Test-Path 'ledger\recalibration.txt') -and (Get-Item 'ledger\recalibration.txt').LastWriteTime -gt $now) { Remove-Item 'ledger\recal_pending.txt'; Write-Host 'Cleared the skipped-recalibration note' }
     Step 'Validate with parlays' { & $cli validate }
     Step 'Audit' { & $cli audit }
     Step 'Data bank' { & $cli bank }

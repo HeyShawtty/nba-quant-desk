@@ -6,9 +6,12 @@
 #   - before its time runs out it dispatches a fresh copy of itself (manual dispatches do not wait in the cron queue)
 #   - a start that finds an older timer already running exits, so extra starts cost nothing
 #   - a tip-off counts as covered only when a slate run created in its window is running or succeeded; a failed one is retried
+#   - after the last tip-off it starts the learning run a late scheduled one skipped (see Start-SkippedLearn)
 #
 # -DryRun replays a night on a pretend clock without sleeping or dispatching: ./cloud/timer.ps1 -DryRun -StartUtc 2026-12-02T16:20Z
-param([int]$LifetimeMinutes = 330, [int]$LeadMinutes = 25, [string]$HandoffFrom = '', [switch]$DryRun, [string]$StartUtc = '', [int]$FailFirst = 0)
+# -LearnOnly runs only the skipped-learning check; with -DryRun and -FakePending <UTC time> it tests that check on a pretend note.
+param([int]$LifetimeMinutes = 330, [int]$LeadMinutes = 25, [string]$HandoffFrom = '', [switch]$DryRun, [string]$StartUtc = '', [int]$FailFirst = 0,
+      [switch]$LearnOnly, [string]$FakePending = '')
 $ErrorActionPreference = 'Continue'
 $script:offset = [TimeSpan]::Zero
 if ($StartUtc) { $script:offset = [DateTimeOffset]::Parse($StartUtc, [Globalization.CultureInfo]::InvariantCulture).UtcDateTime - [DateTime]::UtcNow }
@@ -59,6 +62,41 @@ function Start-Slate([string]$date) {
   return ($LASTEXITCODE -eq 0)
 }
 
+# A scheduled learning run that starts late skips recalibrating while pre-tip runs are due, because recalibrating holds the run
+# queue for up to two and a half hours, and leaves ledger/recal_pending.txt (cloud/daily.ps1). Once the night's last game has
+# tipped nothing else needs the queue, so the timer starts a learning run, which recalibrates and removes the note.
+# One try per skip: if any learning run was created after the skip, the next scheduled one is left to catch up.
+function Start-SkippedLearn {
+  if ($FakePending) { $note = $FakePending }
+  else {
+    git fetch -q --depth 1 origin main | Out-Host
+    if ($LASTEXITCODE -ne 0) { Write-Line 'Could not fetch the repository: a skipped recalibration waits for the next learning run.'; return }
+    git cat-file -e FETCH_HEAD:ledger/recal_pending.txt 2>$null
+    if ($LASTEXITCODE -ne 0) { Write-Line 'No recalibration is waiting.'; return }
+    $note = git show FETCH_HEAD:ledger/recal_pending.txt | Select-Object -First 1
+  }
+  try { $skipped = [DateTimeOffset]::Parse("$note".Trim().TrimStart([char]0xFEFF),[Globalization.CultureInfo]::InvariantCulture).UtcDateTime }
+  catch { Write-Line "Could not read the skipped-recalibration note ($note)."; return }
+  $busy = @()
+  for ($i = 0; $i -lt 30; $i++) {
+    $json = gh run list -w daily.yml -L 30 --json createdAt,displayTitle,status
+    if ($LASTEXITCODE -ne 0 -or -not $json) { Write-Line 'Could not list the desk runs: a skipped recalibration waits for the next learning run.'; return }
+    $runs = $json | ConvertFrom-Json
+    $later = @($runs | Where-Object { "$($_.displayTitle)" -like 'learn*' -and ([DateTime]$_.createdAt).ToUniversalTime() -gt $skipped })
+    if ($later.Count -gt 0) { Write-Line ("Recalibration skipped at {0:MM-dd HH:mm} UTC already has a learning run after it." -f $skipped); return }
+    # a run waiting in the queue is cancelled when another is queued behind it, so start once the desk runs are idle
+    $busy = @($runs | Where-Object { $_.status -ne 'completed' })
+    if ($busy.Count -eq 0 -or $DryRun) { break }
+    Write-Line 'Waiting for the desk run in progress to finish'
+    Start-Sleep -Seconds 60
+  }
+  if ($DryRun) { Write-Line ("Would start a learning run for the recalibration skipped at {0:MM-dd HH:mm} UTC ({1} desk run(s) in progress)." -f $skipped, $busy.Count); return }
+  gh workflow run daily.yml --ref main -f task=learn | Out-Host
+  if ($LASTEXITCODE -eq 0) { Write-Line ("Started a learning run for the recalibration skipped at {0:MM-dd HH:mm} UTC." -f $skipped) }
+  else { Write-Host '::warning::Could not start the skipped learning run; the next scheduled one catches up' }
+}
+if ($LearnOnly) { Start-SkippedLearn; exit 0 }
+
 # An older timer that is really running does the work; the one that handed over to this run does not count. GitHub keeps
 # showing a finished run as in progress for a few minutes, and extra starts finish within seconds, so a run only counts
 # once it is 8 minutes old; younger ones are waited out. When in doubt this run stays: Test-Covered stops double pricing.
@@ -87,7 +125,7 @@ while ($true) {
     $left = @()   # no answer all run long: hand over below
   } else {
     $left = @($tips | Where-Object { $_ -gt $now })
-    if ($left.Count -eq 0) { Write-Line "No tip-offs left on $date."; exit 0 }
+    if ($left.Count -eq 0) { Write-Line "No tip-offs left on $date."; Start-SkippedLearn; exit 0 }
   }
 
   $due = @($left | Where-Object { $_.AddMinutes(-$LeadMinutes) -le $now })
