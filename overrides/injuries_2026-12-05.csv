@@ -1,0 +1,21 @@
+team,name,status,p_play,note
+# Source: NBA official injury report 12/05/26 4:30 AM ET (read automatically). All listed teams submitted.
+# status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
+DET,Cade Cunningham,OUT,0,Official: Out
+DET,Jalen Duren,OUT,0,Official: Out
+DET,Isaac Jones,Q,0.5,Official: Questionable (G League - Two-Way)
+DET,Ebuka Okorie,Q,0.5,Official: Questionable (Injury/Illness - Left Oblique Strain)
+DET,Ugonna Onyenso,OUT,0,Official: Out (G League - Two-Way)
+DET,Taurean Prince,OUT,0,Official: Out
+MEM,Cameron Boozer,OUT,0,Official: Out
+MEM,Jerami Grant,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
+MEM,GG Jackson,OUT,0,Official: Out
+MEM,Karim Lopez,OUT,0,Official: Out (G League - On Assignment)
+MEM,Scotty Pippen Jr.,OUT,0,Official: Out
+MEM,Richie Saunders,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
+POR,Jrue Holiday,Q,0.5,Official: Questionable
+POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
+POR,Damian Lillard,OUT,0,Official: Out
+POR,Shaedon Sharpe,OUT,0,Official: Out
+POR,Robert Williams III,Q,0.5,Official: Questionable (Injury/Illness - Gastrointestinal Illness)
+POR,Hansen Yang,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
