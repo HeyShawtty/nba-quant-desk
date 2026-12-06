@@ -1,11 +1,13 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/06/26 4:15 AM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/06/26 3:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
-PHX,Dejounte Murray,Q,0.5,Official: Questionable
+PHX,Dejounte Murray,OUT,0,Official: Out
+PHX,Pat Spencer,OUT,0,Official: Out (G League - Two-Way)
+PHX,Drew Timme,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 HOU,Quadir Copeland,OUT,0,Official: Out (G League - Two-Way)
-HOU,Isaiah Crawford,Q,0.5,Official: Questionable
-HOU,Tari Eason,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+HOU,Isaiah Crawford,AVAIL,1,Official: Available
+HOU,Tari Eason,AVAIL,1,Official: Available (Injury/Illness - Illness)
 HOU,Julian Phillips,OUT,0,Official: Out (G League - Two-Way)
 MIL,Kasparas Jakucionis,Q,0.9,Official: Probable
 MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
@@ -28,8 +30,9 @@ ORL,Noah Penda,OUT,0,Official: Out
 CLE,Jarrett Allen,Q,0.5,Official: Questionable (Injury/Illness - Right Oblique Strain)
 CLE,Evan Mobley,OUT,0,Official: Out (Injury/Illness - Left Great Toe Sprain)
 CLE,Norchad Omier,OUT,0,Official: Out (G League - Two-Way)
+CLE,Meleek Thomas,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
-WSH,Deandre Ayton,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+WSH,Deandre Ayton,OUT,0,Official: Out (Injury/Illness - Illness)
 WSH,Reece Beekman,OUT,0,Official: Out (G League - Two-Way)
 WSH,Justin Champagnie,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
 WSH,Felix Okpara,OUT,0,Official: Out (G League - Two-Way)
@@ -46,14 +49,16 @@ MIN,LaMelo Ball,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MIN,Donte DiVincenzo,OUT,0,Official: Out
 MIN,Anthony Edwards,OUT,0,Official: Out
+MIN,Jaden McDaniels,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 LAL,Cameron Carr,OUT,0,Official: Out (G League - On Assignment)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Matisse Thybulle,AVAIL,1,Official: Available (Injury/Illness - Left Finger Splint)
 OKC,Brooks Barnhizer,Q,0.9,Official: Probable (G League - Two-Way)
-OKC,Nique Clifford,Q,0.9,Official: Probable (G League - On Assignment)
+OKC,Nique Clifford,AVAIL,1,Official: Available (G League - On Assignment)
 OKC,Josh Dix,Q,0.9,Official: Probable (G League - Two-Way)
 OKC,Chet Holmgren,OUT,0,Official: Out
 OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
+OKC,Nikola Topic,OUT,0,Official: Out (G League - On Assignment)
 OKC,Cason Wallace,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 OKC,Jalen Williams,OUT,0,Official: Out (Injury/Illness - Left Ankle Surgery)
 OKC,Jaylin Williams,OUT,0,Official: Out (Injury/Illness - Low Back Spasms)
