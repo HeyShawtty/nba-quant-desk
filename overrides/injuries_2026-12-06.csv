@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/06/26 3:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/06/26 4:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 PHX,Dejounte Murray,OUT,0,Official: Out
 PHX,Pat Spencer,OUT,0,Official: Out (G League - Two-Way)
@@ -9,7 +9,7 @@ HOU,Quadir Copeland,OUT,0,Official: Out (G League - Two-Way)
 HOU,Isaiah Crawford,AVAIL,1,Official: Available
 HOU,Tari Eason,AVAIL,1,Official: Available (Injury/Illness - Illness)
 HOU,Julian Phillips,OUT,0,Official: Out (G League - Two-Way)
-MIL,Kasparas Jakucionis,Q,0.9,Official: Probable
+MIL,Kasparas Jakucionis,AVAIL,1,Official: Available
 MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
 MIL,Bogoljub Markovic,OUT,0,Official: Out (G League - On Assignment)
 MIL,Cormac Ryan,OUT,0,Official: Out (G League - Two-Way)
@@ -38,7 +38,7 @@ WSH,Justin Champagnie,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
 WSH,Felix Okpara,OUT,0,Official: Out (G League - Two-Way)
 WSH,Tristan Vukcevic,OUT,0,Official: Out (Injury/Illness - Left Hip Impingement)
 WSH,Jamir Watkins,OUT,0,Official: Out
-NY,OG Anunoby,Q,0.5,Official: Questionable
+NY,OG Anunoby,OUT,0,Official: Out
 NY,Jordan Clarkson,OUT,0,Official: Out (Injury/Illness - Right Plantar Fasciitis)
 LAC,Bradley Beal,OUT,0,Official: Out
 LAC,Cam Christie,OUT,0,Official: Out (G League - Two-Way)
