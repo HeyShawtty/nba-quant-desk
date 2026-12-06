@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/06/26 5:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/06/26 6:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 PHX,Dejounte Murray,OUT,0,Official: Out
 PHX,Pat Spencer,OUT,0,Official: Out (G League - Two-Way)
@@ -53,9 +53,9 @@ MIN,Jaden McDaniels,OUT,0,Official: Out (Injury/Illness - Illness)
 LAL,Cameron Carr,OUT,0,Official: Out (G League - On Assignment)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Matisse Thybulle,AVAIL,1,Official: Available (Injury/Illness - Left Finger Splint)
-OKC,Brooks Barnhizer,Q,0.9,Official: Probable (G League - Two-Way)
+OKC,Brooks Barnhizer,AVAIL,1,Official: Available (G League - Two-Way)
 OKC,Nique Clifford,AVAIL,1,Official: Available (G League - On Assignment)
-OKC,Josh Dix,Q,0.9,Official: Probable (G League - Two-Way)
+OKC,Josh Dix,OUT,0,Official: Out (G League - Two-Way)
 OKC,Chet Holmgren,OUT,0,Official: Out
 OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 OKC,Nikola Topic,OUT,0,Official: Out (G League - On Assignment)
