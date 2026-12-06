@@ -1,0 +1,68 @@
+SLATE 2026-12-05: 2 games | model favorite won 1/2 | 1 overs, 1 unders vs DK | total MAE model 25.0 vs DK 23.5 | margin MAE model 12.6 vs DK 13.0 | headline picks & parlays 12/75 | players projected 15+ min: 32 | pts MAE 4.6, within 5 pts 56.3% | causes: on track 18, minutes surplus 6, cold shooting 4, minutes short 4
+=== MEM @ POR: MEM 102-88 POR | fav POR 52.7% WRONG | margin model +1.1 DK +3.5 actual -14 | total model 227.3 DK 222.5 actual 190 | Q1-3 74/60 | picks 6/45
+  RIGHT: 6 of 45 picks/parlays hit
+  WRONG: POR lost at 52.7%; total 190 vs 227 projected (-37); margin -14 vs +1.1 projected; 3 of 10 main players within 4 pts of projection; Cam Spencer 24 pts vs 12.1 (minutes surplus (32 vs 25)); Toumani Camara 5 pts vs 13.2 (cold shooting (2-10 FG, 1-6 3PT)); Ty Jerome 15 pts vs 23.1 (cold shooting (7-17 FG, 1-5 3PT))
+  [best_sgp] Deni Avdija 6+ reb + Donovan Clingan 12+ reb + Donovan Clingan double-double (23.5%) MISS 1/3 legs; missed: Donovan Clingan 12+ reb, Donovan Clingan double-double
+  [sgp4_bigger_payout] Cedric Coward 2+ threes + Cedric Coward 15+ pts + Deni Avdija 40+ PRA + Cam Spencer 20+ PRA (13.9%) MISS 1/4 legs; missed: Cedric Coward 2+ threes, Cedric Coward 15+ pts, Deni Avdija 40+ PRA
+  [sgp4_bigger_payout] Cedric Coward 2+ threes + Cedric Coward 15+ pts + Donovan Clingan 25+ PRA + POR moneyline (13.9%) MISS 0/4 legs; missed: Cedric Coward 2+ threes, Cedric Coward 15+ pts, Donovan Clingan 25+ PRA, POR moneyline
+  [sgp4_bigger_payout] Cam Spencer 10+ pts + Jaylen Wells 10+ pts + Cam Spencer 2+ threes + Isaiah Stewart 1+ threes (13.9%) MISS 2/4 legs; missed: Jaylen Wells 10+ pts, Isaiah Stewart 1+ threes
+  [sgp4_boost_range] Deni Avdija 6+ reb + Deni Avdija 2+ threes + Deni Avdija 6+ ast + Deni Avdija 25+ pts (25.3%) MISS 2/4 legs; missed: Deni Avdija 6+ ast, Deni Avdija 25+ pts
+  [sgp4_boost_range] Toumani Camara 2+ threes + Toumani Camara 10+ pts + Cam Spencer 10+ pts + Over 222.5 (25.8%) MISS 1/4 legs; missed: Toumani Camara 2+ threes, Toumani Camara 10+ pts, Over 222.5
+  [sgp4_boost_range] Ty Jerome 2+ threes + Toumani Camara 10+ pts + Ty Jerome 20+ pts + Over 222.5 (25.9%) MISS 0/4 legs; missed: Ty Jerome 2+ threes, Toumani Camara 10+ pts, Ty Jerome 20+ pts, Over 222.5
+  [sgp4_safest] Ty Jerome 15+ pts + Ty Jerome 2+ threes + Toumani Camara 2+ threes + Toumani Camara 10+ pts (42.0%) MISS 1/4 legs; missed: Ty Jerome 2+ threes, Toumani Camara 2+ threes, Toumani Camara 10+ pts
+  [sgp4_safest] Scoot Henderson 1+ threes + Scoot Henderson 10+ pts + Toumani Camara 2+ threes + Toumani Camara 10+ pts (40.5%) MISS 2/4 legs; missed: Toumani Camara 2+ threes, Toumani Camara 10+ pts
+  [sgp4_safest] Ty Jerome 15+ pts + Scoot Henderson 1+ threes + Scoot Henderson 10+ pts + Ty Jerome 2+ threes (44.0%) MISS 3/4 legs; missed: Ty Jerome 2+ threes
+  [top3_ml] POR ML (52.7%) MISS 
+  [top3_q3] POR 100+ thru Q3 (11.2%) MISS 
+  [top3_q3] MEM 100+ thru Q3 (10.1%) MISS 
+  [top5_25pts] Deni Avdija PTS 25+ (60.0%) MISS actual 23
+  [top5_25pts] Scoot Henderson PTS 25+ (7.3%) MISS actual 15
+  [top5_25pts] Ja Morant PTS 25+ (24.8%) HIT actual 26
+  [top5_25pts] Ty Jerome PTS 25+ (41.6%) MISS actual 15
+  [top5_25pts] Cedric Coward PTS 25+ (14.7%) MISS actual 9
+  [top5_3pm] Deni Avdija 3PM 3+ (40.5%) HIT actual 4
+  [top5_3pm] Toumani Camara 3PM 3+ (47.8%) MISS actual 1
+  [top5_3pm] Ty Jerome 3PM 3+ (48.4%) MISS actual 1
+  [top5_3pm] Cedric Coward 3PM 3+ (35.9%) MISS actual 1
+  [top5_3pm] Cam Spencer 3PM 3+ (31.4%) HIT actual 5
+  [top5_dd] Deni Avdija DD (31.5%) MISS actual 1
+  [top5_dd] Donovan Clingan DD (50.1%) MISS actual 1
+  [top5_dd] Ja Morant DD (12.6%) MISS actual 1
+  [top5_dd] Cedric Coward DD (24.0%) MISS actual 0
+  [top5_dd] Zach Edey DD (15.7%) MISS actual 0
+  [top5_ffg] Deni Avdija FFG (11.9%) MISS actual 0
+  [top5_ffg] Donovan Clingan FFG (6.9%) MISS actual 0
+  [top5_ffg] Ja Morant FFG (9.9%) MISS actual 0
+  [top5_ffg] Ty Jerome FFG (12.0%) MISS actual 0
+  [top5_ffg] Cedric Coward FFG (8.6%) HIT actual 1
+  [top5_q3all] Deni Avdija Q3ALL (52.1%) HIT actual 5
+  [top5_q3all] Toumani Camara Q3ALL (11.2%) MISS actual 0
+  [top5_q3all] Ja Morant Q3ALL (24.4%) MISS actual 2
+  [top5_q3all] Ty Jerome Q3ALL (35.6%) MISS actual 2
+  [top5_q3all] Cedric Coward Q3ALL (17.3%) MISS actual 0
+=== BOS @ DET: BOS 117-103 DET | fav BOS 60.7% RIGHT | margin model -3.8 DK -5.5 actual -14 | total model 207.2 DK 205.5 actual 220 | Q1-3 89/82 | picks 6/30
+  RIGHT: BOS won as the model's favorite (60.7%); 5 of 9 main players within 4 pts of projection; 6 of 30 picks/parlays hit
+  WRONG: total 220 vs 207 projected (+13); Jordan Walsh 17 pts vs 3.5 (minutes surplus (19 vs 12)); Payton Pritchard 23 pts vs 11.5 (minutes surplus (33 vs 26)); Daniss Jenkins 22 pts vs 12.8 (minutes surplus (37 vs 30))
+  [best_sgp] Isaiah Joe 10+ pts + Jayson Tatum 25+ pts + Jayson Tatum 3+ threes (23.5%) HIT 3/3 legs
+  [sgp4_bigger_payout] Payton Pritchard 10+ pts + Payton Pritchard 2+ threes + Daniss Jenkins 4+ ast + Ronald Holland II 4+ reb (13.8%) MISS 1/4 legs; missed: Payton Pritchard 2+ threes, Daniss Jenkins 4+ ast, Ronald Holland II 4+ reb
+  [sgp4_bigger_payout] Payton Pritchard 10+ pts + Payton Pritchard 2+ threes + DET +5.5 + Paul Reed 10+ pts (13.6%) MISS 1/4 legs; missed: Payton Pritchard 2+ threes, DET +5.5, Paul Reed 10+ pts
+  [sgp4_bigger_payout] Daniss Jenkins 10+ pts + Duncan Robinson 2+ ast + DET +5.5 + Daniss Jenkins 4+ ast (14.0%) MISS 2/4 legs; missed: DET +5.5, Daniss Jenkins 4+ ast
+  [sgp4_boost_range] Paul George 2+ threes + Paul George 4+ reb + Paul George 15+ pts + Duncan Robinson 3+ threes (25.6%) MISS 2/4 legs; missed: Paul George 2+ threes, Duncan Robinson 3+ threes
+  [sgp4_boost_range] Paul George 2+ threes + Jayson Tatum 6+ ast + BOS moneyline + Paul George 15+ pts (24.2%) MISS 3/4 legs; missed: Paul George 2+ threes
+  [sgp4_boost_range] John Collins 4+ reb + John Collins 1+ threes + Paul George 15+ pts + John Collins 10+ pts (26.0%) MISS 3/4 legs; missed: John Collins 4+ reb
+  [sgp4_safest] Paul George 10+ pts + Duncan Robinson 2+ threes + Duncan Robinson 10+ pts + Paul George 2+ threes (49.3%) MISS 2/4 legs; missed: Duncan Robinson 2+ threes, Paul George 2+ threes
+  [sgp4_safest] Paul George 10+ pts + Paul George 2+ threes + Isaiah Joe 2+ threes + Isaiah Joe 10+ pts (44.3%) MISS 3/4 legs; missed: Paul George 2+ threes
+  [sgp4_safest] Duncan Robinson 2+ threes + Duncan Robinson 10+ pts + Isaiah Joe 2+ threes + Isaiah Joe 10+ pts (42.9%) MISS 3/4 legs; missed: Duncan Robinson 2+ threes
+  [top3_ml] BOS ML (60.7%) HIT 
+  [top3_q3] BOS 100+ thru Q3 (3.1%) MISS 
+  [top5_25pts] Jayson Tatum PTS 25+ (47.7%) HIT actual 27
+  [top5_25pts] Paul George PTS 25+ (17.7%) MISS actual 16
+  [top5_3pm] Duncan Robinson 3PM 3+ (58.7%) MISS actual 1
+  [top5_3pm] Isaiah Joe 3PM 3+ (50.3%) HIT actual 5
+  [top5_3pm] Paul George 3PM 3+ (50.4%) MISS actual 0
+  [top5_dd] Ausar Thompson DD (22.6%) HIT actual 3
+  [top5_dd] Jayson Tatum DD (36.6%) MISS actual 1
+  [top5_ffg] Jayson Tatum FFG (12.9%) MISS actual 0
+  [top5_ffg] Paul George FFG (9.9%) HIT actual 1
+  [top5_q3all] Jayson Tatum Q3ALL (42.0%) MISS actual 0
+  [top5_q3all] Paul George Q3ALL (20.1%) MISS actual 0
