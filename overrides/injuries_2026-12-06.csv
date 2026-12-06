@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/06/26 4:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/06/26 5:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 PHX,Dejounte Murray,OUT,0,Official: Out
 PHX,Pat Spencer,OUT,0,Official: Out (G League - Two-Way)
@@ -27,10 +27,10 @@ ORL,Jonathan Isaac,OUT,0,Official: Out
 ORL,Alex Morales,OUT,0,Official: Out (G League - Two-Way)
 ORL,Izaiyah Nelson,OUT,0,Official: Out
 ORL,Noah Penda,OUT,0,Official: Out
-CLE,Jarrett Allen,Q,0.5,Official: Questionable (Injury/Illness - Right Oblique Strain)
+CLE,Jarrett Allen,AVAIL,1,Official: Available (Injury/Illness - Right Oblique Strain)
 CLE,Evan Mobley,OUT,0,Official: Out (Injury/Illness - Left Great Toe Sprain)
 CLE,Norchad Omier,OUT,0,Official: Out (G League - Two-Way)
-CLE,Meleek Thomas,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+CLE,Meleek Thomas,OUT,0,Official: Out (Injury/Illness - Illness)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
 WSH,Deandre Ayton,OUT,0,Official: Out (Injury/Illness - Illness)
 WSH,Reece Beekman,OUT,0,Official: Out (G League - Two-Way)
@@ -49,7 +49,7 @@ MIN,LaMelo Ball,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MIN,Donte DiVincenzo,OUT,0,Official: Out
 MIN,Anthony Edwards,OUT,0,Official: Out
-MIN,Jaden McDaniels,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+MIN,Jaden McDaniels,OUT,0,Official: Out (Injury/Illness - Illness)
 LAL,Cameron Carr,OUT,0,Official: Out (G League - On Assignment)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Matisse Thybulle,AVAIL,1,Official: Available (Injury/Illness - Left Finger Splint)
