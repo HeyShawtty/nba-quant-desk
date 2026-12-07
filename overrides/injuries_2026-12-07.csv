@@ -1,0 +1,42 @@
+team,name,status,p_play,note
+# Source: NBA official injury report 12/07/26 5:15 AM ET (read automatically). All listed teams submitted.
+# status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
+MIA,Giannis Antetokounmpo,Q,0.5,Official: Questionable (Injury/Illness - Left Toe Soreness)
+MIA,Tre Donaldson,OUT,0,Official: Out (G League - Two-Way)
+MIA,Keshad Johnson,OUT,0,Official: Out (G League - Two-Way)
+MIA,Pelle Larsson,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Sprain)
+IND,Johnny Furphy,OUT,0,Official: Out
+IND,Quenton Jackson,OUT,0,Official: Out
+IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
+CHA,Michael Ajayi,OUT,0,Official: Out (G League - Two-Way)
+CHA,Kylan Boswell,OUT,0,Official: Out (G League - Two-Way)
+CHA,PJ Hall,OUT,0,Official: Out (G League - Two-Way)
+CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
+CHA,Liam McNeeley,OUT,0,Official: Out (G League - On Assignment)
+CHA,Hannes Steinbach,OUT,0,Official: Out (G League - On Assignment)
+CHA,Coby White,Q,0.5,Official: Questionable (Injury/Illness - Low Back Soreness)
+TOR,RJ Barrett,Q,0.5,Official: Questionable
+TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
+TOR,Kawhi Leonard,OUT,0,Official: Out
+BKN,Egor Demin,Q,0.9,Official: Probable (Injury/Illness - Back Stiffness)
+BKN,Joshua Jefferson,OUT,0,Official: Out (G League - On Assignment)
+BKN,Chaney Johnson,OUT,0,Official: Out (G League - Two-Way)
+BKN,Drake Powell,OUT,0,Official: Out (G League - On Assignment)
+BKN,Ben Saraf,OUT,0,Official: Out (G League - On Assignment)
+BKN,Nolan Traore,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+BKN,Moritz Wagner,OUT,0,Official: Out
+CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
+CHI,Norman Powell,Q,0.25,Official: Doubtful (Injury/Illness - Right Hamstring Strain)
+CHI,Jaylin Sellers,OUT,0,Official: Out (G League - Two-Way)
+CHI,Caleb Wilson,OUT,0,Official: Out
+GS,Jimmy Butler III,OUT,0,Official: Out
+GS,Stephen Curry,Q,0.5,Official: Questionable (Injury/Illness - Right Oblique Tear)
+GS,Moses Moody,OUT,0,Official: Out
+GS,Gary Payton II,OUT,0,Official: Out
+GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
+NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
+NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
+NO,Bennedict Mathurin,Q,0.5,Official: Questionable (Injury/Illness - Left Plantar Fasciitis)
+NO,Karlo Matkovic,Q,0.9,Official: Probable (Injury/Illness - Left Achilles Soreness)
+NO,Jaron Pierre Jr.,OUT,0,Official: Out (G League - Two-Way)
+NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
