@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/08/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/08/26 9:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 ATL,Rafael Castro,OUT,0,Official: Out (Coach's Decision)
 ATL,Luguentz Dort,OUT,0,Official: Out
@@ -11,10 +11,10 @@ SA,Tobias Harris,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 SA,Luke Kornet,OUT,0,Official: Out (Personal Reasons)
 SA,Jayden Quaintance,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 MEM,Cameron Boozer,OUT,0,Official: Out
-MEM,Cedric Coward,Q,0.5,Official: Questionable (Injury/Illness - Right Calf Soreness)
-MEM,Jerami Grant,Q,0.5,Official: Questionable (Injury/Illness - Left Calf Strain)
+MEM,Cedric Coward,AVAIL,1,Official: Available (Injury/Illness - Right Calf Soreness)
+MEM,Jerami Grant,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 MEM,GG Jackson,OUT,0,Official: Out
 MEM,Ty Jerome,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Karim Lopez,OUT,0,Official: Out (G League - On Assignment)
-MEM,Scotty Pippen Jr.,Q,0.5,Official: Questionable
+MEM,Scotty Pippen Jr.,AVAIL,1,Official: Available
 MEM,Richie Saunders,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
