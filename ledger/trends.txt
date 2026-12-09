@@ -1,9 +1,9 @@
-SEASON TRENDS through 2026-12-07: 340 games. Home teams 175-165. DraftKings favorites won 225 of 337 and covered 160. Overs 158, unders 179 (average total 225.3 vs DraftKings 226.6). 70 games decided by 20+, 80 by 5 or fewer, 38 comebacks from 15+ down. Back-to-backs 55-57.
+SEASON TRENDS through 2026-12-08: 341 games. Home teams 175-166. DraftKings favorites won 226 of 338 and covered 161. Overs 158, unders 180 (average total 225.3 vs DraftKings 226.5). 70 games decided by 20+, 80 by 5 or fewer, 38 comebacks from 15+ down. Back-to-backs 55-57.
 
 TEAMS (record | last 5 | margin season / last 5 / before | ATS | O-U | trajectory | notes)
-  ATL   14-8 | L5 3-2 | +3.4 / +4.2 / +3.1 | ATS 9-12 | O-U 10-11 | steady | 1st quarters -3.8 per game
+  ATL   14-9 | L5 2-3 | +2.6 / +1.2 / +3.0 | ATS 9-13 | O-U 10-12 | steady | 1st quarters -4.0 per game
   BKN   7-15 | L5 3-2 | -6.0 / +1.0 / -8.1 | ATS 13-9 | O-U 13-9 | steady | covered 4 straight
-  BOS   15-8 | L5 3-2 | +8.3 / +4.4 / +9.4 | ATS 11-12 | O-U 9-14 | steady | 1st quarters +4.8 per game
+  BOS   16-8 | L5 4-1 | +8.6 / +7.4 / +8.9 | ATS 12-12 | O-U 9-15 | steady | won 4 straight; 1st quarters +5.0 per game
   CHA   5-16 | L5 1-4 | -8.0 / -0.8 / -10.2 | ATS 9-12 | O-U 10-11 | steady | 4th quarters -5.4 per game
   CHI   8-14 | L5 3-2 | -6.5 / -6.0 / -6.6 | ATS 13-9 | O-U 8-14 | steady
   CLE   10-13 | L5 1-4 | -0.7 / -8.4 / +1.4 | ATS 8-15 | O-U 13-10 | steady [banned]
@@ -49,7 +49,6 @@ PLAYERS MOVING (last 5 vs the games before; z = how far outside his usual game-t
   Anthony Black            ORL   falling  pts 16.2 -> 9 (z -2.1), min 33.1 -> 28.8 minutes down
   Isaiah Joe               DET   rising   pts 11.7 -> 19.8 (z +2.1), min 18.7 -> 31.8 minutes up | 3+ threes in 7 straight
   Will Richard             GS    falling  pts 7.2 -> 1.6 (z -2.1), min 19.6 -> 13.8 minutes down
-  Jalen Johnson            ATL   rising   pts 19.1 -> 25.6 (z +2.1), min 34.1 -> 34  | 20+ pts in 5 straight
   Yves Missi               NO    falling  pts 6.4 -> 2.4 (z -2.1), min 22.7 -> 19 
   Derrick Jones Jr.        LAC   rising   pts 9.7 -> 15 (z +2.0), min 27.8 -> 29.2 
   Ty Jerome                MEM   falling  pts 24.5 -> 14.6 (z -2.0), min 29.9 -> 27.2 
@@ -71,6 +70,7 @@ PLAYERS MOVING (last 5 vs the games before; z = how far outside his usual game-t
   Davion Mitchell          MIA   falling  pts 17.2 -> 13.8 (z -1.6), min 35.7 -> 36.2  | 8+ ast in 6 straight
   Trey Lyles               MIN   steady   pts 6.5 -> 9.4 (z +1.6), min 19.1 -> 24.8 minutes up
   Evan Mobley              CLE   falling  pts 19.1 -> 13.8 (z -1.6), min 32.9 -> 31 
+  Paul George              BOS   falling  pts 20.4 -> 13.2 (z -1.6), min 30.3 -> 31.2 
   Dylan Harper             SA    rising   pts 18.3 -> 23.4 (z +1.6), min 31.4 -> 30.4 
   Kevin Durant             HOU   falling  pts 21.6 -> 17.8 (z -1.5), min 33.6 -> 31.8 
   Allen Graves             TOR   rising   pts 5.6 -> 10.6 (z +1.5), min 16.9 -> 28.4 minutes up
@@ -85,12 +85,12 @@ PLAYERS MOVING (last 5 vs the games before; z = how far outside his usual game-t
   Cam Spencer              MEM   steady   pts 12.1 -> 15.4 (z +1.1), min 22.9 -> 28.2 minutes up
 
 CARRY-OVER (share of a last-5 swing that showed up in the next game; 0 = noise, 1 = new normal)
-  PTS          0.13  (n=3315)
-  MIN          0.62  (n=3315)
-  REB          0.11  (n=3315)
-  AST          0.11  (n=3315)
-  3PM          0.07  (n=3315)
-  TEAM MARGIN  -0.03  (n=440)
+  PTS          0.13  (n=3329)
+  MIN          0.62  (n=3329)
+  REB          0.11  (n=3329)
+  AST          0.11  (n=3329)
+  3PM          0.07  (n=3329)
+  TEAM MARGIN  -0.03  (n=442)
 
 ABSENCES: with vs without a regular (t = size of the change against normal game-to-game swing)
   MIN Anthony Edwards (33.8 min, 33.2 pts): played 4, missed 20, out the last 20. Team 3-1 (+17.0) with, 15-5 (+7.8) without: noise so far.
@@ -191,6 +191,13 @@ ABSENCES: with vs without a regular (t = size of the change against normal game-
       Dominick Barlow          pts 7.5 -> 12 (+4.5), min 16 -> 21, shots 7.4 -> 7.9, ast 0 -> 0.8 | games 2/4 | t +1.5 | leaning
       VJ Edgecombe             pts 13.1 -> 16 (+2.9), min 33.5 -> 35.2, shots 12.2 -> 13.9, ast 4.1 -> 5.5 | games 15/8 | t +1.3 | leaning
       Anfernee Simons          pts 8.9 -> 12.2 (+3.4), min 20.3 -> 25.1, shots 8 -> 9.7, ast 1.1 -> 1.4 | games 16/8 | t +1.1 | noise so far
+  ATL CJ McCollum (26.4 min, 14.5 pts): played 14, missed 9, out the last 9. Team 8-6 (+1.7) with, 6-3 (+4.0) without: noise so far.
+      Nickeil Alexander-Walker pts 21.4 -> 18.8 (-2.6), min 31.8 -> 31.2, shots 18.9 -> 17.7, ast 2.7 -> 3.1 | games 14/9 | t -1.0 | noise so far
+      Luguentz Dort            pts 8.9 -> 11.4 (+2.4), min 24 -> 25.2, shots 9 -> 9.5, ast 1.6 -> 0.6 | games 14/8 | t +0.9 | noise so far
+      Jalen Johnson            pts 19.5 -> 21.8 (+2.3), min 34.4 -> 34.1, shots 18.7 -> 18, ast 7.3 -> 5.3 | games 11/9 | t +0.9 | noise so far
+      Kingston Flemings        pts 7.8 -> 5.4 (-2.3), min 21.5 -> 26.3, shots 6.6 -> 7.5, ast 4.1 -> 4.9 | games 12/7 | t -0.8 | noise so far
+      Corey Kispert            pts 8.6 -> 9.6 (+1.0), min 10.6 -> 17.2, shots 5.3 -> 7.7, ast 0.7 -> 1.2 | games 7/9 | t +0.4 | noise so far
+      Dyson Daniels            pts 9.5 -> 10.2 (+0.7), min 30.5 -> 35.8, shots 9.4 -> 8.9, ast 5.6 -> 5.7 | games 14/9 | t +0.3 | noise so far
   DET Cade Cunningham (34.9 min, 24.2 pts): played 15, missed 7, out the last 6. Team 9-6 (+4.3) with, 5-2 (+6.6) without: noise so far.
       Isaiah Joe               pts 10 -> 18.7 (+8.7), min 17 -> 29.3, shots 9.4 -> 13.6, ast 1.2 -> 2.9 | games 5/7 | t +2.2 | worth noticing
       Duncan Robinson          pts 17.4 -> 9.3 (-8.1), min 30.6 -> 26, shots 13.2 -> 9.5, ast 2.1 -> 2 | games 12/3 | t -2.1 | worth noticing
@@ -205,13 +212,6 @@ ABSENCES: with vs without a regular (t = size of the change against normal game-
       Dominick Barlow          pts 7.5 -> 12 (+4.5), min 16 -> 21, shots 7.4 -> 7.9, ast 0 -> 0.8 | games 2/4 | t +1.5 | leaning
       VJ Edgecombe             pts 13.6 -> 16.4 (+2.9), min 33.6 -> 35.1, shots 12.1 -> 14.4, ast 4.1 -> 6 | games 14/7 | t +1.3 | noise so far
       Jabari Walker            pts 7.8 -> 5.7 (-2.1), min 16.2 -> 17.9, shots 6.3 -> 6, ast 0.8 -> 1.1 | games 11/7 | t -1.2 | noise so far
-  ATL CJ McCollum (26.4 min, 14.5 pts): played 14, missed 8, out the last 8. Team 8-6 (+1.7) with, 6-2 (+6.2) without: noise so far.
-      Jalen Johnson            pts 19.5 -> 22.8 (+3.3), min 34.4 -> 33.8, shots 18.7 -> 18.4, ast 7.3 -> 5.5 | games 11/8 | t +1.2 | noise so far
-      Nickeil Alexander-Walker pts 21.4 -> 18.6 (-2.7), min 31.8 -> 30.6, shots 18.9 -> 17.4, ast 2.7 -> 3 | games 14/8 | t -1.0 | noise so far
-      Luguentz Dort            pts 8.9 -> 11.4 (+2.4), min 24 -> 25.2, shots 9 -> 9.5, ast 1.6 -> 0.6 | games 14/8 | t +0.9 | noise so far
-      Kingston Flemings        pts 7.8 -> 5.5 (-2.2), min 21.5 -> 26.5, shots 6.6 -> 7.7, ast 4.1 -> 5.2 | games 12/6 | t -0.8 | noise so far
-      Onyeka Okongwu           pts 14.1 -> 12.6 (-1.4), min 30.4 -> 31.5, shots 11.9 -> 11.6, ast 2.5 -> 2.1 | games 14/8 | t -0.5 | noise so far
-      Dyson Daniels            pts 9.5 -> 10.1 (+0.6), min 30.5 -> 35.8, shots 9.4 -> 8.6, ast 5.6 -> 5.9 | games 14/8 | t +0.3 | noise so far
   SAC Zach LaVine (32.9 min, 20.3 pts): played 16, missed 6, out the last 5. Team 2-14 (-11.9) with, 0-6 (-15.8) without: noise so far.
       Emanuel Sharp            pts 4.2 -> 8.3 (+4.1), min 16.2 -> 20.7, shots 4.6 -> 6.1, ast 0.7 -> 1.3 | games 16/6 | t +2.1 | worth noticing
       Malik Monk               pts 7.5 -> 11.3 (+3.8), min 15.4 -> 23, shots 7.3 -> 10.6, ast 3.1 -> 5 | games 15/3 | t +1.0 | noise so far
@@ -385,22 +385,22 @@ PERFECT SO FAR: lines reached in every game (8+ games)
   Tyrese Maxey             PHI   10+ pts in all 23 (average 24.7, lowest 14)
   Tyrese Maxey             PHI   4+ ast in all 23 (average 5.7, lowest 4)
   Giannis Antetokounmpo    MIA   6+ reb in all 20 (average 12.8, lowest 6)
+  Jalen Johnson            ATL   6+ reb in all 20 (average 9.2, lowest 6)
+  Aaron Wiggins            ATL   1+ threes in all 23 (average 2.8, lowest 1)
   Kevin Durant             HOU   10+ pts in all 23 (average 20.8, lowest 12)
   Jabari Smith Jr.         HOU   1+ threes in all 23 (average 2.3, lowest 1)
   Donovan Clingan          POR   4+ reb in all 23 (average 11.2, lowest 5)
+  Jayson Tatum             BOS   10+ pts in all 22 (average 26.3, lowest 13)
+  Jayson Tatum             BOS   4+ reb in all 22 (average 7.2, lowest 4)
   Victor Wembanyama        SA    10+ pts in all 22 (average 31.4, lowest 12)
   Davion Mitchell          MIA   10+ pts in all 22 (average 16.4, lowest 10)
   Rudy Gobert              MIN   4+ reb in all 22 (average 10.1, lowest 4)
-  Jalen Johnson            ATL   6+ reb in all 19 (average 9.4, lowest 6)
-  Aaron Wiggins            ATL   1+ threes in all 22 (average 2.7, lowest 1)
   Julius Randle            BKN   10+ pts in all 22 (average 22, lowest 10)
   Pascal Siakam            IND   10+ pts in all 22 (average 22.7, lowest 11)
   Darius Garland           LAC   1+ threes in all 22 (average 2.5, lowest 1)
   Darius Acuff Jr.         SAC   10+ pts in all 22 (average 24.9, lowest 12)
   Donovan Mitchell         CLE   10+ pts in all 22 (average 25.3, lowest 11)
   Donovan Mitchell         CLE   1+ threes in all 22 (average 2.5, lowest 1)
-  Jayson Tatum             BOS   10+ pts in all 21 (average 26, lowest 13)
-  Jayson Tatum             BOS   4+ reb in all 21 (average 7.1, lowest 4)
   Karl-Anthony Towns       NY    10+ pts in all 21 (average 21.4, lowest 11)
   Luka Doncic              LAL   4+ ast in all 21 (average 7.9, lowest 5)
   Luka Doncic              LAL   1+ threes in all 21 (average 4.6, lowest 1)
@@ -413,10 +413,10 @@ PERFECT SO FAR: lines reached in every game (8+ games)
   Giannis Antetokounmpo    MIA   10+ pts in all 20 (average 28.4, lowest 14)
   Austin Reaves            LAL   15+ pts in all 17 (average 23.9, lowest 16)
   Desmond Bane             ORL   1+ threes in all 20 (average 4.1, lowest 1)
+  Jalen Johnson            ATL   10+ pts in all 20 (average 20.5, lowest 12)
   Anthony Davis            WSH   4+ reb in all 20 (average 10.6, lowest 4)
   Josh Giddey              CHI   4+ ast in all 20 (average 9.2, lowest 4)
   Tristan da Silva         ORL   1+ threes in all 19 (average 3.6, lowest 1)
-  Jalen Johnson            ATL   10+ pts in all 19 (average 20.8, lowest 12)
   Ty Jerome                MEM   10+ pts in all 19 (average 21.9, lowest 10)
   Josh Hart                NY    4+ reb in all 18 (average 6.8, lowest 4)
   Moussa Diabate           CHA   4+ reb in all 18 (average 10.5, lowest 5)
@@ -429,7 +429,7 @@ PERFECT SO FAR: lines reached in every game (8+ games)
   Stephen Curry            GS    1+ threes in all 11 (average 4.7, lowest 1)
   Ja Morant                POR   10+ pts in all 8 (average 17.4, lowest 12)
   Ja Morant                POR   1+ threes in all 8 (average 1.9, lowest 1)
-How perfect lines did in the next game, all season: 3PM 238/267 (89.1%); AST 77/84 (91.7%); PTS 387/413 (93.7%); REB 254/278 (91.4%)
+How perfect lines did in the next game, all season: 3PM 239/268 (89.2%); AST 77/84 (91.7%); PTS 389/415 (93.7%); REB 256/280 (91.4%)
 
 PERFECT TEAM RECORDS
   DEN: under the DraftKings total in 6 straight
@@ -476,9 +476,9 @@ REFEREES (5+ games, most fouls first)
   Intae Hwang            10 games: 43.7 fouls, 48.6 FTA, total 230.4, O-U 6-4, home 6-4, techs 8, ejections 0
   Nate Green             13 games: 43.7 fouls, 51.2 FTA, total 221.6, O-U 4-9, home 4-9, techs 25, ejections 0
   Marc Davis             15 games: 43.7 fouls, 47.5 FTA, total 222.4, O-U 5-10, home 6-9, techs 18, ejections 1
-  Mitchell Ervin         18 games: 43.6 fouls, 47.8 FTA, total 226.4, O-U 8-10, home 12-6, techs 29, ejections 2
   John Goble             15 games: 43.6 fouls, 46.6 FTA, total 225.6, O-U 8-7, home 9-6, techs 11, ejections 0
   Josh Tiven             14 games: 43.6 fouls, 49.6 FTA, total 230.3, O-U 8-6, home 8-6, techs 15, ejections 0
+  Mitchell Ervin         19 games: 43.5 fouls, 47.7 FTA, total 225.5, O-U 8-11, home 12-7, techs 30, ejections 2
   Eric Lewis             13 games: 43.5 fouls, 46.8 FTA, total 228.2, O-U 7-6, home 8-5, techs 13, ejections 1
   Jason Goldenberg       16 games: 43.4 fouls, 50.3 FTA, total 223.6, O-U 5-10, home 6-10, techs 17, ejections 1
   J.B. DeRosa            17 games: 43.4 fouls, 50.8 FTA, total 235.4, O-U 12-5, home 8-9, techs 8, ejections 0
@@ -503,8 +503,8 @@ REFEREES (5+ games, most fouls first)
   Ashley Moyer-Gleich    14 games: 41.4 fouls, 44.8 FTA, total 219.5, O-U 5-9, home 7-7, techs 3, ejections 0
   Justin Van Duyne       18 games: 41.2 fouls, 45.3 FTA, total 218.1, O-U 6-12, home 7-11, techs 21, ejections 0
   Nick Buchert           18 games: 41.2 fouls, 45.3 FTA, total 226.9, O-U 9-9, home 13-5, techs 29, ejections 0
-  Ben Taylor             15 games: 41.2 fouls, 44.9 FTA, total 221.3, O-U 6-9, home 5-10, techs 24, ejections 0
   Ed Malloy              16 games: 41.2 fouls, 44.9 FTA, total 223.6, O-U 7-9, home 8-8, techs 7, ejections 0
+  Ben Taylor             16 games: 41.2 fouls, 45.1 FTA, total 220.4, O-U 6-10, home 5-11, techs 25, ejections 0
   Brian Forte            17 games: 41.1 fouls, 45.2 FTA, total 231.5, O-U 11-6, home 9-8, techs 31, ejections 1
   James Williams         15 games: 40.9 fouls, 45.5 FTA, total 224, O-U 6-9, home 6-9, techs 17, ejections 1
   Simone Jelks           11 games: 40.7 fouls, 46.5 FTA, total 221.1, O-U 4-7, home 8-3, techs 10, ejections 0
@@ -514,7 +514,7 @@ REFEREES (5+ games, most fouls first)
   Brandon Adair          11 games: 40.5 fouls, 45.5 FTA, total 226.6, O-U 5-6, home 5-6, techs 3, ejections 1
   Karl Lane              17 games: 40.4 fouls, 45.4 FTA, total 219.2, O-U 5-11, home 9-8, techs 15, ejections 0
   Dedric Taylor          13 games: 40.2 fouls, 42.8 FTA, total 219, O-U 3-10, home 7-6, techs 13, ejections 0
-  Marat Kogut            16 games: 40 fouls, 41.9 FTA, total 228.4, O-U 11-5, home 6-10, techs 27, ejections 1
+  Marat Kogut            17 games: 40.1 fouls, 42.2 FTA, total 227.2, O-U 11-6, home 6-11, techs 28, ejections 1
   John Conley            8 games: 40 fouls, 48.1 FTA, total 227.1, O-U 4-4, home 5-3, techs 9, ejections 0
   Che Flores             13 games: 39.8 fouls, 43.5 FTA, total 216.5, O-U 4-9, home 4-9, techs 18, ejections 0
   Evan Scott             11 games: 39.5 fouls, 41.5 FTA, total 226.4, O-U 7-4, home 4-7, techs 5, ejections 1
