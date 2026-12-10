@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/10/26 5:45 AM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/10/26 10:45 AM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
 CHI,Josh Giddey,Q,0.9,Official: Probable
@@ -48,8 +48,9 @@ MIA,Vladislav Goldin,OUT,0,Official: Out (G League - Two-Way)
 MIA,Klay Thompson,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
+NO,DeAndre Jordan,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 NO,Bennedict Mathurin,Q,0.5,Official: Questionable (Injury/Illness - Left Plantar Fasciitis)
-NO,Karlo Matkovic,Q,0.9,Official: Probable (Injury/Illness - Left Achilles Soreness)
+NO,Karlo Matkovic,Q,0.5,Official: Questionable (Injury/Illness - Left Achilles Soreness)
 NO,Jaron Pierre Jr.,OUT,0,Official: Out (G League - Two-Way)
 NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
 BKN,Joshua Jefferson,OUT,0,Official: Out (G League - On Assignment)
@@ -113,4 +114,4 @@ LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Sp
 LAL,Adou Thiero,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 LAC,Bradley Beal,OUT,0,Official: Out
 LAC,Jordan Miller,OUT,0,Official: Out
-LAC,Yanic Konan Niederhauser,Q,0.5,Official: Questionable (Injury/Illness - Right Toe Injury)
+LAC,Yanic Konan Niederhauser,Q,0.5,Official: Questionable
