@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/10/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/10/26 8:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
 CHI,Josh Giddey,AVAIL,1,Official: Available (-)
@@ -88,7 +88,9 @@ OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 OKC,Cason Wallace,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 OKC,Jalen Williams,OUT,0,Official: Out (Injury/Illness - Left Ankle Surgery)
 OKC,Jaylin Williams,OUT,0,Official: Out (Injury/Illness - Low Back Spasms)
-PHX,Luke Kennard,Q,0.5,Official: Questionable
+PHX,Luke Kennard,OUT,0,Official: Out
+PHX,Duop Reath,OUT,0,Official: Out (G League - Two-Way)
+PHX,Drew Timme,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 DEN,DaRon Holmes II,OUT,0,Official: Out (G League - On Assignment)
 DEN,Bryce Hopkins,OUT,0,Official: Out (G League - Two-Way)
@@ -96,7 +98,7 @@ DEN,Spencer Jones,OUT,0,Official: Out (Injury/Illness - Left Thumb Sprain)
 DEN,Cam Whitmore,OUT,0,Official: Out (G League - Two-Way)
 GS,Jimmy Butler III,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out
-GS,Gary Payton II,Q,0.5,Official: Questionable
+GS,Gary Payton II,AVAIL,1,Official: Available
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
 MIN,LaMelo Ball,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Soreness)
