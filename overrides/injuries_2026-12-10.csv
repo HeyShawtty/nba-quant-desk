@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/10/26 8:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/10/26 9:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
 CHI,Josh Giddey,AVAIL,1,Official: Available (-)
@@ -97,6 +97,7 @@ DEN,Bryce Hopkins,OUT,0,Official: Out (G League - Two-Way)
 DEN,Spencer Jones,OUT,0,Official: Out (Injury/Illness - Left Thumb Sprain)
 DEN,Cam Whitmore,OUT,0,Official: Out (G League - Two-Way)
 GS,Jimmy Butler III,OUT,0,Official: Out
+GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out
 GS,Gary Payton II,AVAIL,1,Official: Available
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
@@ -116,11 +117,13 @@ UTAH,Kobe Bufkin,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Josh Green,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 UTAH,Harrison Ingram,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Jaren Jackson Jr.,OUT,0,Official: Out (Injury/Illness - Right MCL Tear)
-UTAH,Lauri Markkanen,Q,0.5,Official: Questionable (Injury/Illness - Right Hand Fracture)
+UTAH,Lauri Markkanen,AVAIL,1,Official: Available (Injury/Illness - Right Hand Fracture)
 UTAH,Svi Mykhailiuk,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 LAL,Luka Doncic,OUT,0,Official: Out (Injury/Illness - Right Calf Contusion)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Adou Thiero,AVAIL,1,Official: Available (Injury/Illness - Illness)
 LAC,Bradley Beal,OUT,0,Official: Out
+LAC,Cam Christie,OUT,0,Official: Out (G League - Two-Way)
+LAC,Nick Martinelli,OUT,0,Official: Out (G League - Two-Way)
 LAC,Jordan Miller,OUT,0,Official: Out
-LAC,Yanic Konan Niederhauser,Q,0.5,Official: Questionable
+LAC,Yanic Konan Niederhauser,OUT,0,Official: Out
