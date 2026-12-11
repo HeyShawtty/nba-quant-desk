@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/10/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/10/26 7:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
 CHI,Josh Giddey,AVAIL,1,Official: Available (-)
@@ -40,11 +40,12 @@ CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 CHA,Liam McNeeley,OUT,0,Official: Out (G League - On Assignment)
 CHA,Hannes Steinbach,OUT,0,Official: Out (G League - On Assignment)
 CLE,Khalifa Diop,OUT,0,Official: Out (G League - On Assignment)
-CLE,Evan Mobley,Q,0.9,Official: Probable (Injury/Illness - Left Great Toe Sprain)
+CLE,Evan Mobley,AVAIL,1,Official: Available (Injury/Illness - Left Great Toe Sprain)
 CLE,Craig Porter Jr.,OUT,0,Official: Out (Injury/Illness - Illness)
-CLE,Meleek Thomas,Q,0.25,Official: Doubtful (Injury/Illness - Illness)
+CLE,Meleek Thomas,OUT,0,Official: Out (Injury/Illness - Illness)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
-MIA,Giannis Antetokounmpo,Q,0.9,Official: Probable (Injury/Illness - Left Toe Soreness)
+CLE,Ernest Udeh Jr.,OUT,0,Official: Out (G League - Two-Way)
+MIA,Giannis Antetokounmpo,AVAIL,1,Official: Available (Injury/Illness - Left Toe Soreness)
 MIA,Tre Donaldson,OUT,0,Official: Out (G League - Two-Way)
 MIA,Vladislav Goldin,OUT,0,Official: Out (G League - Two-Way)
 MIA,Klay Thompson,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
@@ -64,15 +65,15 @@ BKN,Moritz Wagner,OUT,0,Official: Out
 POR,Jrue Holiday,OUT,0,Official: Out
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
 POR,Damian Lillard,OUT,0,Official: Out
-POR,Shaedon Sharpe,OUT,0,Official: Out (Injury/Illness - Right Meniscus)
+POR,Shaedon Sharpe,OUT,0,Official: Out
 POR,Hansen Yang,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 DAL,Tarik Biberovic,OUT,0,Official: Out (Injury/Illness - Right Heel Bursitis)
-DAL,Walter Clayton Jr.,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Sprain)
+DAL,Walter Clayton Jr.,AVAIL,1,Official: Available (Injury/Illness - Left Knee Sprain)
 DAL,Sergio de Larrea,OUT,0,Official: Out (Injury/Illness - Right Knee Sprain)
 DAL,Dereck Lively II,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
 DAL,Caleb Martin,AVAIL,1,Official: Available (Injury/Illness - Right Thumb Splint)
-DAL,P.J. Washington,Q,0.5,Official: Questionable (Injury/Illness - Illness)
-TOR,RJ Barrett,Q,0.5,Official: Questionable
+DAL,P.J. Washington,AVAIL,1,Official: Available (Injury/Illness - Illness)
+TOR,RJ Barrett,AVAIL,1,Official: Available
 TOR,Jaden Bradley,OUT,0,Official: Out (G League - On Assignment)
 TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Kawhi Leonard,OUT,0,Official: Out (G League - On Assignment)
@@ -98,7 +99,7 @@ GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
 MIN,LaMelo Ball,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Soreness)
 MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
-MIN,Donte DiVincenzo,OUT,0,Official: Out (Injury/Illness - Right Achilles Tendon)
+MIN,Donte DiVincenzo,OUT,0,Official: Out
 MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Terrence Shannon Jr,AVAIL,1,Official: Available
 MIN,Rocco Zikarsky,OUT,0,Official: Out (G League - Two-Way)
