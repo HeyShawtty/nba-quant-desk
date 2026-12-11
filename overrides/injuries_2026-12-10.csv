@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/10/26 7:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/10/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
 CHI,Josh Giddey,AVAIL,1,Official: Available (-)
@@ -79,6 +79,8 @@ TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain
 TOR,Kawhi Leonard,OUT,0,Official: Out (G League - On Assignment)
 TOR,Kevin McCullar Jr.,OUT,0,Official: Out (G League - Two-Way)
 TOR,Malachi Smith,OUT,0,Official: Out (G League - Two-Way)
+MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
+MIL,Cormac Ryan,OUT,0,Official: Out (G League - Two-Way)
 MIL,Gary Trent Jr.,OUT,0,Official: Out
 MIL,Myles Turner,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
 OKC,Chet Holmgren,OUT,0,Official: Out
