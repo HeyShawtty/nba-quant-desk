@@ -1,9 +1,9 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/11/26 12:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/11/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
-SA,Dylan Harper,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Sprain)
+SA,Dylan Harper,AVAIL,1,Official: Available (-)
 SA,Tobias Harris,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 SA,Keldon Johnson,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SA,Luke Kornet,OUT,0,Official: Out (Personal Reasons)
 SA,Jayden Quaintance,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
-SA,Victor Wembanyama,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Contusion)
+SA,Victor Wembanyama,AVAIL,1,Official: Available (-)
