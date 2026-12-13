@@ -1,7 +1,8 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/13/26 4:45 AM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/13/26 9:45 AM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 BOS,Paul George,Q,0.5,Official: Questionable (Rest)
+BOS,Payton Pritchard,OUT,0,Official: Out (Personal Reasons)
 BOS,Neemias Queta,Q,0.5,Official: Questionable (Rest)
 BKN,Joshua Jefferson,OUT,0,Official: Out (G League - On Assignment)
 BKN,Trey Murphy III,AVAIL,1,Official: Available (Trade Pending)
@@ -31,7 +32,7 @@ DET,Taurean Prince,OUT,0,Official: Out
 DET,Paul Reed,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 IND,Johnny Furphy,OUT,0,Official: Out
 IND,Tyrese Haliburton,Q,0.5,Official: Questionable
-IND,Quenton Jackson,OUT,0,Official: Out
+IND,Quenton Jackson,OUT,0,Official: Out (Injury/Illness - Left 5th Metatarsal)
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
 CHI,Leonard Miller,Q,0.5,Official: Questionable (Injury/Illness - Illness)
