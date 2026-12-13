@@ -1,9 +1,9 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/13/26 9:45 AM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/13/26 2:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
-BOS,Paul George,Q,0.5,Official: Questionable (Rest)
+BOS,Paul George,OUT,0,Official: Out (Rest)
 BOS,Payton Pritchard,OUT,0,Official: Out (Personal Reasons)
-BOS,Neemias Queta,Q,0.5,Official: Questionable (Rest)
+BOS,Neemias Queta,OUT,0,Official: Out (Rest)
 BKN,Joshua Jefferson,OUT,0,Official: Out (G League - On Assignment)
 BKN,Trey Murphy III,AVAIL,1,Official: Available (Trade Pending)
 BKN,Grant Nelson,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
@@ -16,9 +16,10 @@ TOR,Jaden Bradley,OUT,0,Official: Out (G League - On Assignment)
 TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Kawhi Leonard,OUT,0,Official: Out
 TOR,Kevin McCullar Jr.,OUT,0,Official: Out (G League - Two-Way)
-TOR,Collin Murray-Boyles,Q,0.5,Official: Questionable
+TOR,Collin Murray-Boyles,OUT,0,Official: Out
 TOR,Malachi Smith,OUT,0,Official: Out (G League - Two-Way)
 OKC,Josh Dix,OUT,0,Official: Out (G League - Two-Way)
+OKC,Isaiah Hartenstein,OUT,0,Official: Out (Injury/Illness - Low Back Spasms)
 OKC,Chet Holmgren,OUT,0,Official: Out
 OKC,Micah Peavy,OUT,0,Official: Out (G League - Two-Way)
 OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
@@ -32,10 +33,10 @@ DET,Taurean Prince,OUT,0,Official: Out
 DET,Paul Reed,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 IND,Johnny Furphy,OUT,0,Official: Out
 IND,Tyrese Haliburton,Q,0.5,Official: Questionable
-IND,Quenton Jackson,OUT,0,Official: Out (Injury/Illness - Left 5th Metatarsal)
+IND,Quenton Jackson,OUT,0,Official: Out
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
-CHI,Leonard Miller,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+CHI,Leonard Miller,OUT,0,Official: Out (Injury/Illness - Illness)
 CHI,Norman Powell,OUT,0,Official: Out
 CHI,Jaylin Sellers,OUT,0,Official: Out (G League - Two-Way)
 CHI,Caleb Wilson,OUT,0,Official: Out
