@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/12/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/12/26 8:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 MIL,Kasparas Jakucionis,OUT,0,Official: Out (G League - On Assignment)
 MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
@@ -50,13 +50,15 @@ MIA,Giannis Antetokounmpo,AVAIL,1,Official: Available (Injury/Illness - Left Toe
 MIA,Pelle Larsson,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MIA,Klay Thompson,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
 MIN,LaMelo Ball,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
-MIN,Joan Beringer,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Soreness)
+MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Soreness)
 MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MIN,Donte DiVincenzo,OUT,0,Official: Out
 MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Terrence Shannon Jr,OUT,0,Official: Out (Injury/Illness - Left Wrist Contusion)
 MIN,Rocco Zikarsky,OUT,0,Official: Out (G League - Two-Way)
-PHX,Luke Kennard,Q,0.25,Official: Doubtful
+PHX,Luke Kennard,OUT,0,Official: Out
+PHX,Duop Reath,OUT,0,Official: Out (G League - Two-Way)
+PHX,Drew Timme,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 DEN,DaRon Holmes II,OUT,0,Official: Out (G League - On Assignment)
 DEN,Bryce Hopkins,OUT,0,Official: Out (G League - Two-Way)
@@ -69,7 +71,7 @@ UTAH,Harrison Ingram,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Jaren Jackson Jr.,OUT,0,Official: Out (Injury/Illness - Right MCL Tear)
 UTAH,Svi Mykhailiuk,Q,0.5,Official: Questionable (Injury/Illness - Left Calf Strain)
 UTAH,Jusuf Nurkic,Q,0.5,Official: Questionable (Injury/Illness - Illness)
-ATL,Rafael Castro,Q,0.25,Official: Doubtful (G League - Two-Way)
+ATL,Rafael Castro,OUT,0,Official: Out (G League - Two-Way)
 ATL,Luguentz Dort,OUT,0,Official: Out
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
 ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
@@ -79,5 +81,5 @@ ATL,Jalen Wilson,AVAIL,1,Official: Available (G League - Two-Way)
 POR,Jrue Holiday,OUT,0,Official: Out (Injury/Illness - Left Shoulder Strain)
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
 POR,Damian Lillard,Q,0.25,Official: Doubtful
-POR,Shaedon Sharpe,OUT,0,Official: Out
+POR,Shaedon Sharpe,OUT,0,Official: Out (Injury/Illness - Right Meniscus)
 POR,Hansen Yang,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
