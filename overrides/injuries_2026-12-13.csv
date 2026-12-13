@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/13/26 3:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/13/26 4:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 BOS,Paul George,OUT,0,Official: Out (Rest)
 BOS,Payton Pritchard,OUT,0,Official: Out (Personal Reasons)
@@ -32,7 +32,7 @@ DET,Ugonna Onyenso,OUT,0,Official: Out (G League - Two-Way)
 DET,Taurean Prince,OUT,0,Official: Out
 DET,Paul Reed,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 IND,Johnny Furphy,OUT,0,Official: Out
-IND,Tyrese Haliburton,Q,0.5,Official: Questionable
+IND,Tyrese Haliburton,OUT,0,Official: Out
 IND,Quenton Jackson,OUT,0,Official: Out
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
@@ -54,10 +54,10 @@ SA,Victor Wembanyama,Q,0.5,Official: Questionable (Injury/Illness - Left Hip Con
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
 NO,Bennedict Mathurin,Q,0.5,Official: Questionable (Injury/Illness - Left Plantar Fasciitis)
-NO,Karlo Matkovic,Q,0.5,Official: Questionable (Injury/Illness - Left Achilles Tendinitis)
+NO,Karlo Matkovic,Q,0.9,Official: Probable (Injury/Illness - Left Achilles Tendinitis)
 NO,Jaron Pierre Jr.,OUT,0,Official: Out (G League - Two-Way)
 NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
 SAC,Jonathan Mogbo,OUT,0,Official: Out (G League - Two-Way)
-SAC,Keegan Murray,Q,0.5,Official: Questionable
+SAC,Keegan Murray,OUT,0,Official: Out
 SAC,Sean Pedulla,OUT,0,Official: Out (G League - Two-Way)
 SAC,Ben Simmons,OUT,0,Official: Out
