@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/12/26 8:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/12/26 8:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 MIL,Kasparas Jakucionis,OUT,0,Official: Out (G League - On Assignment)
 MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
@@ -69,8 +69,8 @@ UTAH,Kobe Bufkin,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Josh Green,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 UTAH,Harrison Ingram,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Jaren Jackson Jr.,OUT,0,Official: Out (Injury/Illness - Right MCL Tear)
-UTAH,Svi Mykhailiuk,Q,0.5,Official: Questionable (Injury/Illness - Left Calf Strain)
-UTAH,Jusuf Nurkic,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+UTAH,Svi Mykhailiuk,AVAIL,1,Official: Available (Injury/Illness - Left Calf Strain)
+UTAH,Jusuf Nurkic,AVAIL,1,Official: Available (Injury/Illness - Illness)
 ATL,Rafael Castro,OUT,0,Official: Out (G League - Two-Way)
 ATL,Luguentz Dort,OUT,0,Official: Out
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
@@ -80,6 +80,6 @@ ATL,Henri Veesaar,OUT,0,Official: Out
 ATL,Jalen Wilson,AVAIL,1,Official: Available (G League - Two-Way)
 POR,Jrue Holiday,OUT,0,Official: Out (Injury/Illness - Left Shoulder Strain)
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
-POR,Damian Lillard,Q,0.25,Official: Doubtful
+POR,Damian Lillard,OUT,0,Official: Out
 POR,Shaedon Sharpe,OUT,0,Official: Out (Injury/Illness - Right Meniscus)
-POR,Hansen Yang,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
+POR,Hansen Yang,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
