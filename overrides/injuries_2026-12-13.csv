@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/13/26 5:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/13/26 6:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 BOS,Paul George,OUT,0,Official: Out (Rest)
 BOS,Payton Pritchard,OUT,0,Official: Out (Personal Reasons)
@@ -45,12 +45,13 @@ LAC,Cam Christie,OUT,0,Official: Out (G League - Two-Way)
 LAC,Nick Martinelli,OUT,0,Official: Out (G League - Two-Way)
 LAC,Jordan Miller,OUT,0,Official: Out
 LAC,Yanic Konan Niederhauser,OUT,0,Official: Out (G League - On Assignment)
-SA,De'Aaron Fox,OUT,0,Official: Out
-SA,Dylan Harper,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Soreness)
-SA,Tobias Harris,Q,0.5,Official: Questionable (Injury/Illness - Left Calf Strain)
+SA,Maliq Brown,OUT,0,Official: Out (G League - Two-Way)
+SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+SA,Dylan Harper,OUT,0,Official: Out (Injury/Illness - Right Ankle Soreness)
+SA,Tobias Harris,AVAIL,1,Official: Available (-)
 SA,Keldon Johnson,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SA,Jayden Quaintance,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
-SA,Victor Wembanyama,Q,0.5,Official: Questionable (Injury/Illness - Left Hip Contusion)
+SA,Victor Wembanyama,AVAIL,1,Official: Available (-)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
 NO,Bennedict Mathurin,Q,0.5,Official: Questionable (Injury/Illness - Left Plantar Fasciitis)
