@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/12/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/12/26 7:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 MIL,Kasparas Jakucionis,OUT,0,Official: Out (G League - On Assignment)
 MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
@@ -35,7 +35,7 @@ PHI,Dean Wade,OUT,0,Official: Out
 GS,Charles Bassey,Q,0.5,Official: Questionable
 GS,Jimmy Butler III,OUT,0,Official: Out
 GS,Draymond Green,OUT,0,Official: Out
-GS,De'Anthony Melton,Q,0.9,Official: Probable
+GS,De'Anthony Melton,AVAIL,1,Official: Available
 GS,Moses Moody,OUT,0,Official: Out
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
 CLE,Khalifa Diop,OUT,0,Official: Out (G League - On Assignment)
@@ -43,7 +43,7 @@ CLE,Craig Porter Jr.,AVAIL,1,Official: Available (Injury/Illness - Illness)
 CLE,Meleek Thomas,AVAIL,1,Official: Available (Injury/Illness - Illness)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
 CLE,Ernest Udeh Jr.,OUT,0,Official: Out (G League - Two-Way)
-NY,OG Anunoby,Q,0.5,Official: Questionable (Injury/Illness - Right Hamstring Strain)
+NY,OG Anunoby,AVAIL,1,Official: Available (Injury/Illness - Right Hamstring Strain)
 NY,Jordan Clarkson,OUT,0,Official: Out (Injury/Illness - Right Plantar Fasciitis)
 NY,Miles McBride,OUT,0,Official: Out (Injury/Illness - Left Athletic Pubalgia)
 MIA,Giannis Antetokounmpo,AVAIL,1,Official: Available (Injury/Illness - Left Toe Soreness)
@@ -51,7 +51,7 @@ MIA,Pelle Larsson,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MIA,Klay Thompson,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
 MIN,LaMelo Ball,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MIN,Joan Beringer,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Soreness)
-MIN,Jaylen Clark,Q,0.5,Official: Questionable (Injury/Illness - Right Hamstring Strain)
+MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MIN,Donte DiVincenzo,OUT,0,Official: Out
 MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Terrence Shannon Jr,OUT,0,Official: Out (Injury/Illness - Left Wrist Contusion)
