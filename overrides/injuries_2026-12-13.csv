@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/13/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/13/26 8:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 BOS,Paul George,OUT,0,Official: Out (Rest)
 BOS,Payton Pritchard,OUT,0,Official: Out (Personal Reasons)
@@ -54,8 +54,8 @@ SA,Jayden Quaintance,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 SA,Victor Wembanyama,AVAIL,1,Official: Available (-)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
-NO,Bennedict Mathurin,Q,0.5,Official: Questionable (Injury/Illness - Left Plantar Fasciitis)
-NO,Karlo Matkovic,Q,0.9,Official: Probable (Injury/Illness - Left Achilles Tendinitis)
+NO,Bennedict Mathurin,OUT,0,Official: Out (Injury/Illness - Left Plantar Fasciitis)
+NO,Karlo Matkovic,OUT,0,Official: Out (Injury/Illness - Left Achilles Tendinitis)
 NO,Jaron Pierre Jr.,OUT,0,Official: Out (G League - Two-Way)
 NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
 SAC,Jonathan Mogbo,OUT,0,Official: Out (G League - Two-Way)
