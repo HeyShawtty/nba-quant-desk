@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/14/26 5:00 AM ET (read automatically). Not yet submitted: BKN, DET, TOR, BOS, CHI, HOU, NO.
+# Source: NBA official injury report 12/14/26 11:15 AM ET (read automatically). Not yet submitted: BKN, DET, TOR, BOS, CHI, HOU, NO.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 PHI,Dominick Barlow,Q,0.9,Official: Probable (Injury/Illness - Right Knee Sprain)
 PHI,Jaylen Brown,OUT,0,Official: Out
