@@ -1,0 +1,42 @@
+SLATE 2026-12-11: 1 games | model favorite won 1/1 | 0 overs, 1 unders vs DK | total MAE model 38.0 vs DK 35.5 | margin MAE model 8.8 vs DK 12.5 | headline picks & parlays 12/45 | players projected 15+ min: 15 | pts MAE 4.6, within 5 pts 66.7% | causes: on track 9, minutes surplus 5, minutes short 1
+=== SA @ BOS: SA 84-94 BOS | fav BOS 53.1% RIGHT | margin model +1.2 DK -2.5 actual +10 | total model 216.0 DK 213.5 actual 178 | Q1-3 59/71 | picks 12/45
+  RIGHT: BOS won as the model's favorite (53.1%); 12 of 45 picks/parlays hit
+  WRONG: total 178 vs 216 projected (-38); 4 of 10 main players within 4 pts of projection; Jayson Tatum 14 pts vs 24.8 (minutes surplus (41 vs 35)); Baylor Scheierman 14 pts vs 4.8 (minutes surplus (28 vs 15)); De'Aaron Fox 3 pts vs 11.9 (minutes short (20 vs 32): fouls, injury or rotation)
+  [best_sgp] Paul George 3+ threes + Julian Champagnie 10+ pts + Julian Champagnie 2+ threes (23.2%) MISS 1/3 legs; missed: Julian Champagnie 10+ pts, Julian Champagnie 2+ threes
+  [sgp4_bigger_payout] Victor Wembanyama 12+ reb + Stephon Castle 15+ pts + Over 213.5 + Stephon Castle 2+ threes (14.0%) MISS 3/4 legs; missed: Over 213.5
+  [sgp4_bigger_payout] Neemias Queta 6+ reb + Stephon Castle 15+ pts + Stephon Castle 2+ threes + Derrick White 2+ threes (13.7%) MISS 3/4 legs; missed: Neemias Queta 6+ reb
+  [sgp4_bigger_payout] Dylan Harper 20+ PRA + Stephon Castle 15+ pts + Stephon Castle 2+ threes + Paul George 4+ ast (13.8%) HIT 4/4 legs
+  [sgp4_boost_range] Victor Wembanyama 25+ pts + Victor Wembanyama 2+ threes + De'Aaron Fox 1+ threes + De'Aaron Fox 10+ pts (25.2%) MISS 3/4 legs; missed: De'Aaron Fox 10+ pts
+  [sgp4_boost_range] Paul George 2+ threes + Stephon Castle 6+ ast + Jayson Tatum 6+ ast + Paul George 15+ pts (25.9%) MISS 3/4 legs; missed: Stephon Castle 6+ ast
+  [sgp4_boost_range] Jayson Tatum 2+ threes + Derrick White 4+ ast + De'Aaron Fox 1+ threes + De'Aaron Fox 10+ pts (25.9%) MISS 1/4 legs; missed: Jayson Tatum 2+ threes, Derrick White 4+ ast, De'Aaron Fox 10+ pts
+  [sgp4_safest] Paul George 10+ pts + Victor Wembanyama 10+ reb + Victor Wembanyama double-double + Paul George 2+ threes (52.9%) HIT 4/4 legs
+  [sgp4_safest] Stephon Castle 1+ threes + Stephon Castle 10+ pts + Victor Wembanyama 10+ reb + Victor Wembanyama double-double (54.7%) HIT 4/4 legs
+  [sgp4_safest] Victor Wembanyama 2+ ast + Victor Wembanyama 10+ reb + Victor Wembanyama double-double + Victor Wembanyama 25+ pts (50.3%) MISS 3/4 legs; missed: Victor Wembanyama 2+ ast
+  [top3_ml] BOS ML (53.1%) HIT 
+  [top3_q3] BOS 100+ thru Q3 (5.3%) MISS 
+  [top3_q3] SA 100+ thru Q3 (4.0%) MISS 
+  [top5_25pts] Jayson Tatum PTS 25+ (49.8%) MISS actual 14
+  [top5_25pts] Paul George PTS 25+ (19.0%) MISS actual 22
+  [top5_25pts] Victor Wembanyama PTS 25+ (71.9%) HIT actual 30
+  [top5_25pts] Stephon Castle PTS 25+ (12.3%) MISS actual 15
+  [top5_25pts] Dylan Harper PTS 25+ (9.0%) MISS actual 11
+  [top5_3pm] Jayson Tatum 3PM 3+ (51.9%) MISS actual 0
+  [top5_3pm] Paul George 3PM 3+ (50.2%) HIT actual 4
+  [top5_3pm] Payton Pritchard 3PM 3+ (36.4%) MISS actual 1
+  [top5_3pm] Victor Wembanyama 3PM 3+ (38.3%) MISS actual 2
+  [top5_3pm] Julian Champagnie 3PM 3+ (39.5%) MISS actual 1
+  [top5_dd] Jayson Tatum DD (33.8%) HIT actual 2
+  [top5_dd] Neemias Queta DD (12.1%) MISS actual 0
+  [top5_dd] Victor Wembanyama DD (74.8%) HIT actual 2
+  [top5_dd] Stephon Castle DD (22.7%) MISS actual 1
+  [top5_dd] De'Aaron Fox DD (10.0%) MISS actual 0
+  [top5_ffg] Jayson Tatum FFG (11.0%) MISS actual 0
+  [top5_ffg] Paul George FFG (8.5%) MISS actual 0
+  [top5_ffg] Victor Wembanyama FFG (16.3%) MISS actual 0
+  [top5_ffg] Stephon Castle FFG (8.3%) MISS actual 0
+  [top5_ffg] Dylan Harper FFG (8.8%) MISS actual 0
+  [top5_q3all] Jayson Tatum Q3ALL (43.9%) MISS actual 0
+  [top5_q3all] Paul George Q3ALL (21.6%) MISS actual 0
+  [top5_q3all] Victor Wembanyama Q3ALL (62.0%) MISS actual 2
+  [top5_q3all] Stephon Castle Q3ALL (16.8%) MISS actual 1
+  [top5_q3all] Dylan Harper Q3ALL (12.3%) MISS actual 0

@@ -1,0 +1,75 @@
+SLATE 2026-12-08: 2 games | model favorite won 2/2 | 0 overs, 2 unders vs DK | total MAE model 15.9 vs DK 13.5 | margin MAE model 10.8 vs DK 8.5 | headline picks & parlays 22/83 | players projected 15+ min: 32 | pts MAE 3.6, within 5 pts 78.1% | causes: on track 24, minutes surplus 4, cold shooting 2, minutes short 1, hot shooting 1
+=== SA @ MEM: SA 109-91 MEM | fav SA 67.2% RIGHT | margin model -6.5 DK -9.5 actual -18 | total model 221.6 DK 217.5 actual 200 | Q1-3 88/70 | picks 13/45
+  RIGHT: SA won as the model's favorite (67.2%); 7 of 10 main players within 4 pts of projection; 13 of 45 picks/parlays hit
+  WRONG: total 200 vs 222 projected (-22); Dylan Harper 5 pts vs 16.8 (minutes short (8 vs 29): blowout)
+  [best_sgp] Cam Spencer 15+ pts + Cam Spencer 3+ threes + Jaylen Wells 10+ pts (23.5%) MISS 1/3 legs; missed: Cam Spencer 3+ threes, Jaylen Wells 10+ pts
+  [sgp4_bigger_payout] Stephon Castle 15+ pts + Isaiah Stewart 1+ threes + Carter Bryant 1+ threes + Stephon Castle 2+ threes (14.0%) MISS 2/4 legs; missed: Isaiah Stewart 1+ threes, Carter Bryant 1+ threes
+  [sgp4_bigger_payout] Stephon Castle 15+ pts + Keldon Johnson 4+ reb + Stephon Castle 2+ threes + Jaylen Wells 15+ PRA (13.8%) MISS 2/4 legs; missed: Keldon Johnson 4+ reb, Jaylen Wells 15+ PRA
+  [sgp4_bigger_payout] MEM +9.5 + Stephon Castle 15+ pts + Dylan Harper 4+ ast + Stephon Castle 2+ threes (14.0%) MISS 2/4 legs; missed: MEM +9.5, Dylan Harper 4+ ast
+  [sgp4_boost_range] Cedric Coward 6+ reb + Cedric Coward 2+ threes + Cedric Coward 15+ pts + De'Aaron Fox 10+ pts (25.8%) HIT 4/4 legs
+  [sgp4_boost_range] Victor Wembanyama 10+ reb + Victor Wembanyama 2+ threes + Cedric Coward 2+ threes + Victor Wembanyama 30+ pts (25.6%) HIT 4/4 legs
+  [sgp4_boost_range] Victor Wembanyama double-double + Victor Wembanyama 2+ threes + Zach Edey 6+ reb + Victor Wembanyama 30+ pts (25.9%) HIT 4/4 legs
+  [sgp4_safest] Stephon Castle 10+ pts + Stephon Castle 1+ threes + Victor Wembanyama double-double + Victor Wembanyama 10+ reb (54.7%) HIT 4/4 legs
+  [sgp4_safest] Victor Wembanyama 2+ ast + Victor Wembanyama 25+ pts + Victor Wembanyama double-double + Victor Wembanyama 10+ reb (52.7%) MISS 3/4 legs; missed: Victor Wembanyama 2+ ast
+  [sgp4_safest] Cam Spencer 10+ pts + Victor Wembanyama double-double + Victor Wembanyama 10+ reb + Cam Spencer 2+ threes (48.6%) MISS 3/4 legs; missed: Cam Spencer 2+ threes
+  [top3_ml] SA ML (67.2%) HIT 
+  [top3_q3] MEM 100+ thru Q3 (5.0%) MISS 
+  [top3_q3] SA 100+ thru Q3 (11.6%) MISS 
+  [top5_25pts] Cedric Coward PTS 25+ (16.4%) MISS actual 17
+  [top5_25pts] Cam Spencer PTS 25+ (11.1%) MISS actual 15
+  [top5_25pts] Victor Wembanyama PTS 25+ (78.4%) HIT actual 35
+  [top5_25pts] Stephon Castle PTS 25+ (12.5%) MISS actual 20
+  [top5_25pts] Dylan Harper PTS 25+ (14.6%) MISS actual 5
+  [top5_3pm] Cedric Coward 3PM 3+ (38.4%) HIT actual 3
+  [top5_3pm] Cam Spencer 3PM 3+ (45.2%) MISS actual 1
+  [top5_3pm] Victor Wembanyama 3PM 3+ (40.6%) HIT actual 4
+  [top5_3pm] Stephon Castle 3PM 3+ (30.5%) MISS actual 2
+  [top5_3pm] Julian Champagnie 3PM 3+ (34.9%) MISS actual 2
+  [top5_dd] Cedric Coward DD (27.3%) MISS actual 1
+  [top5_dd] Cam Spencer DD (11.7%) MISS actual 1
+  [top5_dd] Zach Edey DD (16.2%) MISS actual 1
+  [top5_dd] Victor Wembanyama DD (72.5%) HIT actual 2
+  [top5_dd] Stephon Castle DD (22.4%) MISS actual 1
+  [top5_ffg] Cedric Coward FFG (9.1%) MISS actual 0
+  [top5_ffg] Cam Spencer FFG (7.5%) MISS actual 0
+  [top5_ffg] Victor Wembanyama FFG (16.3%) MISS actual 0
+  [top5_ffg] Stephon Castle FFG (8.2%) HIT actual 1
+  [top5_ffg] Dylan Harper FFG (9.4%) MISS actual 0
+  [top5_q3all] Cedric Coward Q3ALL (18.9%) MISS actual 0
+  [top5_q3all] Cam Spencer Q3ALL (14.9%) MISS actual 0
+  [top5_q3all] Victor Wembanyama Q3ALL (63.4%) HIT actual 3
+  [top5_q3all] Stephon Castle Q3ALL (17.3%) MISS actual 2
+  [top5_q3all] Dylan Harper Q3ALL (17.8%) MISS actual 0
+=== BOS @ ATL: BOS 111-97 ATL | fav BOS 60.7% RIGHT | margin model -3.8 DK -5.5 actual -14 | total model 218.2 DK 217.5 actual 208 | Q1-3 89/83 | picks 9/38
+  RIGHT: BOS won as the model's favorite (60.7%); 5 of 10 main players within 4 pts of projection; 9 of 38 picks/parlays hit
+  WRONG: Paul George 9 pts vs 18.4 (cold shooting (3-15 FG, 1-8 3PT))
+  [sgp4_bigger_payout] Jalen Johnson 6+ ast + Jalen Johnson double-double + ATL +5.5 + Dyson Daniels 10+ pts (13.8%) MISS 1/4 legs; missed: Jalen Johnson 6+ ast, Jalen Johnson double-double, ATL +5.5
+  [sgp4_bigger_payout] Nickeil Alexander-Walker 3+ threes + Nickeil Alexander-Walker 20+ pts + Paul George 4+ ast + Jayson Tatum 40+ PRA (13.6%) MISS 2/4 legs; missed: Nickeil Alexander-Walker 3+ threes, Paul George 4+ ast
+  [sgp4_bigger_payout] Nickeil Alexander-Walker 3+ threes + Jayson Tatum 25+ pts + Nickeil Alexander-Walker 20+ pts + Dyson Daniels 10+ pts (13.9%) MISS 3/4 legs; missed: Nickeil Alexander-Walker 3+ threes
+  [sgp4_boost_range] Paul George 2+ threes + Paul George 15+ pts + Jayson Tatum 6+ ast + Jalen Johnson 35+ PRA (25.6%) MISS 0/4 legs; missed: Paul George 2+ threes, Paul George 15+ pts, Jayson Tatum 6+ ast, Jalen Johnson 35+ PRA
+  [sgp4_boost_range] Aaron Wiggins 10+ pts + Aaron Wiggins 2+ threes + Neemias Queta 15+ PRA + Kingston Flemings 15+ PRA (25.9%) MISS 3/4 legs; missed: Kingston Flemings 15+ PRA
+  [sgp4_boost_range] Aaron Wiggins 10+ pts + Aaron Wiggins 2+ threes + Derrick White 10+ pts + Jalen Johnson 35+ PRA (25.9%) MISS 3/4 legs; missed: Jalen Johnson 35+ PRA
+  [sgp4_safest] Nickeil Alexander-Walker 2+ threes + Nickeil Alexander-Walker 15+ pts + Aaron Wiggins 10+ pts + Aaron Wiggins 2+ threes (46.2%) MISS 3/4 legs; missed: Nickeil Alexander-Walker 2+ threes
+  [sgp4_safest] Nickeil Alexander-Walker 2+ threes + Jayson Tatum 20+ pts + Nickeil Alexander-Walker 15+ pts + Jayson Tatum 2+ threes (47.9%) MISS 3/4 legs; missed: Nickeil Alexander-Walker 2+ threes
+  [sgp4_safest] Jayson Tatum 20+ pts + Aaron Wiggins 10+ pts + Jayson Tatum 2+ threes + Aaron Wiggins 2+ threes (44.4%) HIT 4/4 legs
+  [top3_ml] BOS ML (60.7%) HIT 
+  [top3_q3] BOS 100+ thru Q3 (7.9%) MISS 
+  [top5_25pts] Jalen Johnson PTS 25+ (34.3%) MISS actual 14
+  [top5_25pts] Nickeil Alexander-Walker PTS 25+ (30.5%) MISS actual 20
+  [top5_25pts] Jayson Tatum PTS 25+ (56.2%) HIT actual 33
+  [top5_25pts] Paul George PTS 25+ (21.2%) MISS actual 9
+  [top5_3pm] Nickeil Alexander-Walker 3PM 3+ (59.9%) MISS actual 1
+  [top5_3pm] Aaron Wiggins 3PM 3+ (46.2%) HIT actual 4
+  [top5_3pm] Jayson Tatum 3PM 3+ (51.9%) HIT actual 7
+  [top5_3pm] Paul George 3PM 3+ (52.9%) MISS actual 1
+  [top5_dd] Jalen Johnson DD (55.2%) MISS actual 1
+  [top5_dd] Dyson Daniels DD (25.7%) HIT actual 2
+  [top5_dd] Onyeka Okongwu DD (25.9%) HIT actual 2
+  [top5_dd] Jayson Tatum DD (35.7%) HIT actual 2
+  [top5_ffg] Jalen Johnson FFG (10.8%) MISS actual 0
+  [top5_ffg] Jayson Tatum FFG (12.5%) MISS actual 0
+  [top5_ffg] Paul George FFG (10.0%) MISS actual 0
+  [top5_q3all] Jalen Johnson Q3ALL (33.5%) MISS actual 1
+  [top5_q3all] Nickeil Alexander-Walker Q3ALL (29.9%) MISS actual 2
+  [top5_q3all] Jayson Tatum Q3ALL (46.5%) MISS actual 0
+  [top5_q3all] Paul George Q3ALL (23.5%) MISS actual 0
