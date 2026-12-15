@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/14/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/14/26 7:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 BKN,Joshua Jefferson,OUT,0,Official: Out (G League - On Assignment)
 BKN,Trey Murphy III,OUT,0,Official: Out
@@ -45,7 +45,7 @@ BOS,Jayson Tatum,OUT,0,Official: Out (Rest)
 GS,Jimmy Butler III,OUT,0,Official: Out
 GS,Draymond Green,Q,0.5,Official: Questionable
 GS,Moses Moody,OUT,0,Official: Out
-GS,Gary Payton II,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Effusion /)
+GS,Gary Payton II,AVAIL,1,Official: Available (Injury/Illness - Left Knee Effusion /)
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
 MEM,Cameron Boozer,OUT,0,Official: Out
 MEM,GG Jackson,OUT,0,Official: Out
@@ -66,22 +66,22 @@ MIL,Bogoljub Markovic,OUT,0,Official: Out (G League - On Assignment)
 MIL,Gary Trent Jr.,AVAIL,1,Official: Available
 MIL,Myles Turner,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
 DAL,Tarik Biberovic,OUT,0,Official: Out (Injury/Illness - Right Heel Bursitis)
-DAL,Moussa Cisse,Q,0.9,Official: Probable (Injury/Illness - Right Shoulder Sprain)
+DAL,Moussa Cisse,AVAIL,1,Official: Available (Injury/Illness - Right Shoulder Sprain)
 DAL,Sergio de Larrea,OUT,0,Official: Out (Injury/Illness - Right Knee Sprain)
-DAL,Jett Howard,Q,0.25,Official: Doubtful (G League - Two-Way)
-DAL,Kyrie Irving,Q,0.25,Official: Doubtful (Injury/Illness - Left Thumb Splint)
-DAL,Tobi Lawal,Q,0.25,Official: Doubtful (G League - Two-Way)
+DAL,Jett Howard,OUT,0,Official: Out (G League - Two-Way)
+DAL,Kyrie Irving,OUT,0,Official: Out (Injury/Illness - Left Thumb Splint)
+DAL,Tobi Lawal,OUT,0,Official: Out (G League - Two-Way)
 DAL,Dereck Lively II,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
 DAL,Caleb Martin,AVAIL,1,Official: Available (Injury/Illness - Right Thumb Splint)
-NY,Jalen Brunson,Q,0.5,Official: Questionable (Injury/Illness - Left Wrist Soreness)
+NY,Jalen Brunson,AVAIL,1,Official: Available (Injury/Illness - Left Wrist Soreness)
 NY,Jordan Clarkson,OUT,0,Official: Out (Injury/Illness - Right Plantar Fasciitis)
-NY,Andre Drummond,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+NY,Andre Drummond,AVAIL,1,Official: Available (Injury/Illness - Illness)
 NY,Miles McBride,OUT,0,Official: Out (Injury/Illness - Left Athletic Pubalgia)
 HOU,Quadir Copeland,OUT,0,Official: Out (G League - Two-Way)
 HOU,Julian Phillips,OUT,0,Official: Out (G League - Two-Way)
 HOU,Alperen Sengun,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 HOU,Fred VanVleet,OUT,0,Official: Out
-ATL,Rafael Castro,Q,0.25,Official: Doubtful (G League - Two-Way)
+ATL,Rafael Castro,OUT,0,Official: Out (G League - Two-Way)
 ATL,Luguentz Dort,Q,0.5,Official: Questionable
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
 ATL,Jalen Johnson,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
@@ -90,6 +90,7 @@ ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
 PHX,Luke Kennard,OUT,0,Official: Out
 PHX,Khaman Maluach,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
+PHX,Koa Peat,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Soreness)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 MIN,LaMelo Ball,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
 MIN,Joan Beringer,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Sprain)
