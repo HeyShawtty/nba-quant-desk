@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/14/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/14/26 8:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 BKN,Joshua Jefferson,OUT,0,Official: Out (G League - On Assignment)
 BKN,Trey Murphy III,OUT,0,Official: Out
@@ -89,11 +89,13 @@ ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
 PHX,Luke Kennard,OUT,0,Official: Out
-PHX,Khaman Maluach,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
-PHX,Koa Peat,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Soreness)
+PHX,Khaman Maluach,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
+PHX,Koa Peat,OUT,0,Official: Out (Injury/Illness - Left Ankle Soreness)
+PHX,Duop Reath,OUT,0,Official: Out (G League - Two-Way)
+PHX,Pat Spencer,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
-MIN,LaMelo Ball,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
-MIN,Joan Beringer,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Sprain)
+MIN,LaMelo Ball,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
+MIN,Joan Beringer,AVAIL,1,Official: Available (Injury/Illness - Left Knee Sprain)
 MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MIN,Donte DiVincenzo,OUT,0,Official: Out
 MIN,Anthony Edwards,OUT,0,Official: Out
