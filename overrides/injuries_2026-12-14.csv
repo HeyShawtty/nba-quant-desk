@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/14/26 7:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/14/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 BKN,Joshua Jefferson,OUT,0,Official: Out (G League - On Assignment)
 BKN,Trey Murphy III,OUT,0,Official: Out
@@ -43,7 +43,7 @@ BOS,Payton Pritchard,OUT,0,Official: Out (Personal Reasons)
 BOS,Mitchell Robinson,OUT,0,Official: Out (Rest)
 BOS,Jayson Tatum,OUT,0,Official: Out (Rest)
 GS,Jimmy Butler III,OUT,0,Official: Out
-GS,Draymond Green,Q,0.5,Official: Questionable
+GS,Draymond Green,AVAIL,1,Official: Available
 GS,Moses Moody,OUT,0,Official: Out
 GS,Gary Payton II,AVAIL,1,Official: Available (Injury/Illness - Left Knee Effusion /)
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
@@ -79,10 +79,10 @@ NY,Andre Drummond,AVAIL,1,Official: Available (Injury/Illness - Illness)
 NY,Miles McBride,OUT,0,Official: Out (Injury/Illness - Left Athletic Pubalgia)
 HOU,Quadir Copeland,OUT,0,Official: Out (G League - Two-Way)
 HOU,Julian Phillips,OUT,0,Official: Out (G League - Two-Way)
-HOU,Alperen Sengun,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+HOU,Alperen Sengun,OUT,0,Official: Out (Injury/Illness - Illness)
 HOU,Fred VanVleet,OUT,0,Official: Out
 ATL,Rafael Castro,OUT,0,Official: Out (G League - Two-Way)
-ATL,Luguentz Dort,Q,0.5,Official: Questionable
+ATL,Luguentz Dort,AVAIL,1,Official: Available
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
 ATL,Jalen Johnson,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
