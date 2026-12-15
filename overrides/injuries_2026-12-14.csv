@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/14/26 8:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/14/26 8:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 BKN,Joshua Jefferson,OUT,0,Official: Out (G League - On Assignment)
 BKN,Trey Murphy III,OUT,0,Official: Out
@@ -105,7 +105,7 @@ UTAH,Jonas Aidoo,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Kobe Bufkin,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Josh Green,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 UTAH,Harrison Ingram,OUT,0,Official: Out (G League - Two-Way)
-UTAH,Jaren Jackson Jr.,Q,0.5,Official: Questionable (Injury/Illness - Right MCL Tear)
+UTAH,Jaren Jackson Jr.,AVAIL,1,Official: Available (Injury/Illness - Right MCL Tear)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
 NO,Bennedict Mathurin,OUT,0,Official: Out (Injury/Illness - Left Plantar Fasciitis)
