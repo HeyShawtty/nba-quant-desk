@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/15/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/15/26 10:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SA,Dylan Harper,OUT,0,Official: Out (Injury/Illness - Right Ankle Soreness)
@@ -8,16 +8,16 @@ SA,Luke Kornet,OUT,0,Official: Out (Personal Reasons)
 SA,Jayden Quaintance,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 CLE,Zack Austin,OUT,0,Official: Out (G League - Two-Way)
 CLE,Khalifa Diop,OUT,0,Official: Out (G League - On Assignment)
-CLE,Evan Mobley,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+CLE,Evan Mobley,AVAIL,1,Official: Available (Injury/Illness - Illness)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
 CLE,Ernest Udeh Jr.,OUT,0,Official: Out (G League - Two-Way)
 DEN,DaRon Holmes II,OUT,0,Official: Out (G League - On Assignment)
 DEN,Bryce Hopkins,OUT,0,Official: Out (G League - Two-Way)
 DEN,Spencer Jones,OUT,0,Official: Out (Injury/Illness - Left Thumb Sprain)
 DEN,Cam Whitmore,OUT,0,Official: Out (G League - Two-Way)
-POR,Toumani Camara,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+POR,Toumani Camara,AVAIL,1,Official: Available (Injury/Illness - Illness)
 POR,Jrue Holiday,OUT,0,Official: Out (Injury/Illness - Left Shoulder Strain)
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
-POR,Damian Lillard,Q,0.25,Official: Doubtful
+POR,Damian Lillard,OUT,0,Official: Out
 POR,Shaedon Sharpe,OUT,0,Official: Out
 POR,Hansen Yang,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
