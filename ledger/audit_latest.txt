@@ -1,276 +1,276 @@
-VERDICT: Walk-forward backtest: 345 games, 203,680 graded player-prop thresholds. Overall skill vs base rates 30.5% (predicted 15.8%, observed 15.8%).
-VERDICT: Strongest slices (highest skill): Projected minutes / Under 15 min 48.4% (n=29140); Role / Bench, under 15 projected min 48.4% (n=29140); Projected minutes / 32+ min 40.1% (n=33821); Stat / PRA 37.8% (n=45885); Projection vs season scoring (2+ games) / Projected 3+ pts BELOW season avg (fading a hot start) 37.3% (n=7254)
-VERDICT: Weakest slices (lowest skill): Usage (shot volume per minute) / Middle third 17.7% (n=58120); Stat / 3PM 20.5% (n=39330); Projected minutes / 24-32 min 22.5% (n=71781); Pre-game spread / Team underdog by 9+ 24.5% (n=26106); Role / Bench, 15+ projected min 25.6% (n=67508)
-VERDICT: Calibration gaps (observed minus predicted): Minutes outcome (hindsight) / Played 6+ more than projected +9.6 pts (n=27998); Minutes outcome (hindsight) / Played 6+ fewer than projected -8.9 pts (n=28605); Projection vs season scoring (2+ games) / Projected 3+ pts BELOW season avg (fading a hot start) +3.7 pts (n=7254)
-VERDICT: Confident props (80%+): 7,252 calls, hit 89.6%. 36.4% of the misses came with the player logging 6+ fewer minutes than projected, vs 8.2% of the hits: minutes are the main failure mode, not the shooting model.
-[Backtest] Moneyline Brier model 0.2011 vs DK no-vig 0.2067 (342 games)
-[Backtest] ML sides where model >= market + 2pp: n=256 model 55.7% market 49.4% won 56.6% profit +32.95u
-[Backtest] ML sides where model >= market + 4pp: n=180 model 55.9% market 48.1% won 59.4% profit +39.50u
-[Backtest] Spread sides model >= 53%: n=236 model 57.9% hit 58.1% profit +25.55u
-[Backtest] Spread sides model >= 56%: n=145 model 60.1% hit 55.9% profit +9.64u
-[Backtest] Total sides model >= 53%: n=278 model 59.3% hit 49.3% profit -16.45u
-[Backtest] Total sides model >= 56%: n=199 model 61.2% hit 50.8% profit -6.18u
-[Backtest] Margin MAE model 10.8 vs DK 10.8; total MAE model 15.1 vs DK 14.5; total bias model +1.0 DK +1.3; 20+ blowouts 20.6%
-[Backtest] Q1-Q3 90+: n=690 pred 35.7% obs 32.5% skill 0.065
-[Backtest] Q1-Q3 95+: n=690 pred 21.0% obs 17.5% skill 0.037
-[Backtest] Q1-Q3 100+: n=690 pred 10.7% obs 9.9% skill 0.034
-[Backtest] Q1-Q3 105+: n=690 pred 4.7% obs 3.0% skill 0.031
-[Live] Moneyline Brier model 0.2056 vs DK no-vig 0.2084 (295 games)
-[Live] ML sides where model >= market + 2pp: n=202 model 57.9% market 51.7% won 55.4% profit +7.30u
-[Live] ML sides where model >= market + 4pp: n=124 model 60.0% market 51.8% won 59.7% profit +20.23u
-[Live] Spread sides model >= 53%: n=182 model 57.8% hit 50.5% profit -6.76u
-[Live] Spread sides model >= 56%: n=107 model 60.2% hit 55.1% profit +5.53u
-[Live] Total sides model >= 53%: n=181 model 58.6% hit 50.3% profit -7.36u
-[Live] Total sides model >= 56%: n=119 model 60.8% hit 47.9% profit -10.24u
-[Live] Margin MAE model 10.9 vs DK 10.8; total MAE model 15.0 vs DK 14.5; total bias model +2.8 DK +1.0; 20+ blowouts 20.3%
-[Live] Q1-Q3 90+: n=590 pred 36.2% obs 30.8% skill 0.072
-[Live] Q1-Q3 95+: n=590 pred 21.1% obs 15.6% skill -0.003
-[Live] Q1-Q3 100+: n=590 pred 10.6% obs 8.8% skill 0.029
-[Live] Q1-Q3 105+: n=590 pred 4.5% obs 3.4% skill 0.054
-[Backtest] seg Overall / All player thresholds (pts/reb/ast/3pm/pra): n=203680 pred 15.8% obs 15.8% Brier 0.0745 skill 0.305
-[Backtest] seg Stat / PTS: n=46360 pred 16.3% obs 16.3% Brier 0.0713 skill 0.327
-[Backtest] seg Stat / REB: n=32775 pred 13.9% obs 13.7% Brier 0.0703 skill 0.290
-[Backtest] seg Stat / AST: n=39330 pred 11.8% obs 11.7% Brier 0.0626 skill 0.330
-[Backtest] seg Stat / 3PM: n=39330 pred 21.7% obs 22.2% Brier 0.1025 skill 0.205
-[Backtest] seg Stat / PRA: n=45885 pred 14.9% obs 14.9% Brier 0.0670 skill 0.378
-[Backtest] seg Projected minutes / 32+ min: n=33821 pred 33.7% obs 32.8% Brier 0.1170 skill 0.401
-[Backtest] seg Projected minutes / 24-32 min: n=71781 pred 19.4% obs 20.0% Brier 0.0947 skill 0.225
-[Backtest] seg Projected minutes / 15-24 min: n=68938 pred 8.4% obs 8.1% Brier 0.0517 skill 0.259
-[Backtest] seg Projected minutes / Under 15 min: n=29140 pred 3.6% obs 4.0% Brier 0.0294 skill 0.484
-[Backtest] seg Role / Projected starter (top 5 minutes): n=107032 pred 23.6% obs 23.9% Brier 0.1011 skill 0.301
-[Backtest] seg Role / Bench, 15+ projected min: n=67508 pred 8.7% obs 8.1% Brier 0.0518 skill 0.256
-[Backtest] seg Role / Bench, under 15 projected min: n=29140 pred 3.6% obs 4.0% Brier 0.0294 skill 0.484
-[Backtest] seg Projection vs season scoring (2+ games) / Projected 3+ pts BELOW season avg (fading a hot start): n=7254 pred 22.7% obs 26.4% Brier 0.1012 skill 0.373
-[Backtest] seg Projection vs season scoring (2+ games) / Within 3 pts of season avg: n=160892 pred 15.1% obs 15.3% Brier 0.0724 skill 0.308
-[Backtest] seg Projection vs season scoring (2+ games) / Projected 3+ pts ABOVE season avg (expecting a jump): n=15942 pred 20.0% obs 18.8% Brier 0.0884 skill 0.269
-[Backtest] seg Usage (shot volume per minute) / Top third: primary scorers: n=58752 pred 28.4% obs 28.8% Brier 0.1102 skill 0.360
-[Backtest] seg Usage (shot volume per minute) / Middle third: n=58120 pred 15.4% obs 15.1% Brier 0.0802 skill 0.177
-[Backtest] seg Usage (shot volume per minute) / Bottom third: role players: n=57668 pred 9.5% obs 9.3% Brier 0.0552 skill 0.276
-[Backtest] seg Final margin (hindsight) / Blowout: 20+ pts: n=43729 pred 15.5% obs 14.0% Brier 0.0716 skill 0.256
-[Backtest] seg Final margin (hindsight) / 10-19 pts: n=64361 pred 15.9% obs 15.6% Brier 0.0740 skill 0.302
-[Backtest] seg Final margin (hindsight) / Close: under 10: n=95590 pred 15.8% obs 16.8% Brier 0.0762 skill 0.326
-[Backtest] seg Pre-game spread / Team favored by 9+: n=25271 pred 17.4% obs 17.7% Brier 0.0750 skill 0.373
-[Backtest] seg Pre-game spread / Team underdog by 9+: n=26106 pred 13.9% obs 14.2% Brier 0.0741 skill 0.245
-[Backtest] seg Pre-game spread / Within 8.5: n=152303 pred 15.8% obs 15.8% Brier 0.0745 skill 0.302
-[Backtest] seg Teammates / A 24+ mpg teammate was out: n=105238 pred 16.1% obs 16.0% Brier 0.0762 skill 0.295
-[Backtest] seg Teammates / Full rotation available: n=98442 pred 15.4% obs 15.6% Brier 0.0727 skill 0.316
-[Backtest] seg Rest / Team on a back-to-back: n=29843 pred 16.4% obs 16.3% Brier 0.0796 skill 0.263
-[Backtest] seg Rest / Team rested: n=173837 pred 15.7% obs 15.7% Brier 0.0737 skill 0.312
-[Backtest] seg Venue / Home: n=101989 pred 15.8% obs 15.8% Brier 0.0755 skill 0.299
-[Backtest] seg Venue / Away: n=101691 pred 15.7% obs 15.8% Brier 0.0735 skill 0.312
-[Backtest] seg Season sample before the game / 0-1 games played: n=19592 pred 15.3% obs 13.9% Brier 0.0704 skill 0.278
-[Backtest] seg Season sample before the game / 2-4 games played: n=30484 pred 14.4% obs 15.1% Brier 0.0735 skill 0.294
-[Backtest] seg Season sample before the game / 5+ games played: n=153604 pred 16.1% obs 16.2% Brier 0.0752 skill 0.310
-[Backtest] seg Minutes outcome (hindsight) / Within 5 of projection: n=128535 pred 16.8% obs 16.7% Brier 0.0710 skill 0.357
-[Backtest] seg Minutes outcome (hindsight) / Played 6+ fewer than projected: n=28605 pred 14.2% obs 5.4% Brier 0.0549 skill 0.134
-[Backtest] seg Minutes outcome (hindsight) / Played 6+ more than projected: n=27998 pred 12.7% obs 22.3% Brier 0.1092 skill 0.198
-[Live] seg Overall / All player thresholds (pts/reb/ast/3pm/pra): n=172228 pred 15.6% obs 15.9% Brier 0.0750 skill 0.306
-[Live] seg Stat / PTS: n=39507 pred 16.3% obs 16.4% Brier 0.0719 skill 0.325
-[Live] seg Stat / REB: n=27685 pred 13.6% obs 13.9% Brier 0.0707 skill 0.294
-[Live] seg Stat / AST: n=33222 pred 11.7% obs 11.8% Brier 0.0631 skill 0.329
-[Live] seg Stat / 3PM: n=33055 pred 21.6% obs 22.3% Brier 0.1033 skill 0.204
-[Live] seg Stat / PRA: n=38759 pred 14.7% obs 15.0% Brier 0.0671 skill 0.381
-[Live] seg Projected minutes / 32+ min: n=29061 pred 34.3% obs 34.1% Brier 0.1197 skill 0.409
-[Live] seg Projected minutes / 24-32 min: n=57461 pred 19.2% obs 19.7% Brier 0.0939 skill 0.216
-[Live] seg Projected minutes / 15-24 min: n=60182 pred 8.4% obs 8.6% Brier 0.0543 skill 0.248
-[Live] seg Projected minutes / Under 15 min: n=25524 pred 3.5% obs 4.0% Brier 0.0300 skill 0.482
-[Live] seg Role / Projected starter (top 5 minutes): n=91587 pred 23.4% obs 23.7% Brier 0.1004 skill 0.302
-[Live] seg Role / Bench, 15+ projected min: n=55117 pred 8.4% obs 8.5% Brier 0.0535 skill 0.252
-[Live] seg Role / Bench, under 15 projected min: n=25524 pred 3.5% obs 4.0% Brier 0.0300 skill 0.482
-[Live] seg Projection vs season scoring (2+ games) / Projected 3+ pts BELOW season avg (fading a hot start): n=6952 pred 21.2% obs 24.8% Brier 0.0952 skill 0.378
-[Live] seg Projection vs season scoring (2+ games) / Within 3 pts of season avg: n=148993 pred 14.9% obs 15.2% Brier 0.0728 skill 0.302
-[Live] seg Projection vs season scoring (2+ games) / Projected 3+ pts ABOVE season avg (expecting a jump): n=14395 pred 21.4% obs 20.1% Brier 0.0912 skill 0.290
-[Live] seg Usage (shot volume per minute) / Top third: primary scorers: n=49338 pred 28.4% obs 28.9% Brier 0.1104 skill 0.363
-[Live] seg Usage (shot volume per minute) / Middle third: n=48728 pred 15.3% obs 15.5% Brier 0.0823 skill 0.167
-[Live] seg Usage (shot volume per minute) / Bottom third: role players: n=48638 pred 9.4% obs 9.4% Brier 0.0552 skill 0.284
-[Live] seg Final margin (hindsight) / Blowout: 20+ pts: n=36464 pred 15.1% obs 14.4% Brier 0.0730 skill 0.256
-[Live] seg Final margin (hindsight) / 10-19 pts: n=57098 pred 15.6% obs 15.7% Brier 0.0734 skill 0.310
-[Live] seg Final margin (hindsight) / Close: under 10: n=78666 pred 15.9% obs 16.9% Brier 0.0770 skill 0.322
+VERDICT: Walk-forward backtest: 357 games, 210,395 graded player-prop thresholds. Overall skill vs base rates 30.5% (predicted 15.8%, observed 15.8%).
+VERDICT: Strongest slices (highest skill): Projected minutes / Under 15 min 48.3% (n=30008); Role / Bench, under 15 projected min 48.3% (n=30008); Projected minutes / 32+ min 39.6% (n=35499); Stat / PRA 37.7% (n=47397); Projection vs season scoring (2+ games) / Projected 3+ pts BELOW season avg (fading a hot start) 37.6% (n=7285)
+VERDICT: Weakest slices (lowest skill): Usage (shot volume per minute) / Middle third 17.7% (n=60015); Stat / 3PM 20.5% (n=40626); Projected minutes / 24-32 min 22.6% (n=73496); Pre-game spread / Team underdog by 9+ 24.5% (n=26074); Role / Bench, 15+ projected min 25.9% (n=69683)
+VERDICT: Calibration gaps (observed minus predicted): Minutes outcome (hindsight) / Played 6+ more than projected +9.5 pts (n=28404); Minutes outcome (hindsight) / Played 6+ fewer than projected -8.9 pts (n=29412); Projection vs season scoring (2+ games) / Projected 3+ pts BELOW season avg (fading a hot start) +3.8 pts (n=7285)
+VERDICT: Confident props (80%+): 7,677 calls, hit 89.3%. 37.7% of the misses came with the player logging 6+ fewer minutes than projected, vs 8.2% of the hits: minutes are the main failure mode, not the shooting model.
+[Backtest] Moneyline Brier model 0.2018 vs DK no-vig 0.2067 (354 games)
+[Backtest] ML sides where model >= market + 2pp: n=279 model 57.4% market 51.1% won 59.1% profit +40.63u
+[Backtest] ML sides where model >= market + 4pp: n=189 model 58.3% market 50.4% won 59.3% profit +27.88u
+[Backtest] Spread sides model >= 53%: n=244 model 58.1% hit 58.6% profit +29.00u
+[Backtest] Spread sides model >= 56%: n=151 model 60.3% hit 56.3% profit +11.27u
+[Backtest] Total sides model >= 53%: n=286 model 59.5% hit 50.0% profit -13.00u
+[Backtest] Total sides model >= 56%: n=206 model 61.5% hit 51.9% profit -1.73u
+[Backtest] Margin MAE model 10.7 vs DK 10.8; total MAE model 15.0 vs DK 14.4; total bias model +0.8 DK +1.0; 20+ blowouts 20.4%
+[Backtest] Q1-Q3 90+: n=714 pred 35.3% obs 32.6% skill 0.065
+[Backtest] Q1-Q3 95+: n=714 pred 20.4% obs 17.8% skill 0.036
+[Backtest] Q1-Q3 100+: n=714 pred 10.2% obs 10.2% skill 0.032
+[Backtest] Q1-Q3 105+: n=714 pred 4.3% obs 2.9% skill 0.033
+[Live] Moneyline Brier model 0.2061 vs DK no-vig 0.2084 (307 games)
+[Live] ML sides where model >= market + 2pp: n=211 model 58.0% market 51.8% won 55.5% profit +6.49u
+[Live] ML sides where model >= market + 4pp: n=132 model 60.1% market 51.9% won 59.8% profit +20.42u
+[Live] Spread sides model >= 53%: n=191 model 57.8% hit 50.8% profit -6.22u
+[Live] Spread sides model >= 56%: n=114 model 60.2% hit 55.3% profit +6.16u
+[Live] Total sides model >= 53%: n=189 model 58.6% hit 50.8% profit -5.79u
+[Live] Total sides model >= 56%: n=124 model 60.8% hit 49.2% profit -7.60u
+[Live] Margin MAE model 10.9 vs DK 10.8; total MAE model 14.8 vs DK 14.4; total bias model +2.4 DK +0.6; 20+ blowouts 20.2%
+[Live] Q1-Q3 90+: n=614 pred 36.1% obs 31.1% skill 0.070
+[Live] Q1-Q3 95+: n=614 pred 21.1% obs 16.0% skill -0.002
+[Live] Q1-Q3 100+: n=614 pred 10.5% obs 9.3% skill 0.030
+[Live] Q1-Q3 105+: n=614 pred 4.5% obs 3.3% skill 0.052
+[Backtest] seg Overall / All player thresholds (pts/reb/ast/3pm/pra): n=210395 pred 15.8% obs 15.8% Brier 0.0747 skill 0.305
+[Backtest] seg Stat / PTS: n=47891 pred 16.4% obs 16.4% Brier 0.0715 skill 0.326
+[Backtest] seg Stat / REB: n=33855 pred 13.9% obs 13.7% Brier 0.0704 skill 0.289
+[Backtest] seg Stat / AST: n=40626 pred 11.8% obs 11.7% Brier 0.0625 skill 0.331
+[Backtest] seg Stat / 3PM: n=40626 pred 21.8% obs 22.3% Brier 0.1027 skill 0.205
+[Backtest] seg Stat / PRA: n=47397 pred 14.9% obs 14.9% Brier 0.0673 skill 0.377
+[Backtest] seg Projected minutes / 32+ min: n=35499 pred 33.7% obs 32.7% Brier 0.1174 skill 0.396
+[Backtest] seg Projected minutes / 24-32 min: n=73496 pred 19.4% obs 20.0% Brier 0.0944 skill 0.226
+[Backtest] seg Projected minutes / 15-24 min: n=71392 pred 8.4% obs 8.1% Brier 0.0519 skill 0.259
+[Backtest] seg Projected minutes / Under 15 min: n=30008 pred 3.5% obs 4.0% Brier 0.0297 skill 0.483
+[Backtest] seg Role / Projected starter (top 5 minutes): n=110704 pred 23.6% obs 23.9% Brier 0.1014 skill 0.300
+[Backtest] seg Role / Bench, 15+ projected min: n=69683 pred 8.7% obs 8.1% Brier 0.0515 skill 0.259
+[Backtest] seg Role / Bench, under 15 projected min: n=30008 pred 3.5% obs 4.0% Brier 0.0297 skill 0.483
+[Backtest] seg Projection vs season scoring (2+ games) / Projected 3+ pts BELOW season avg (fading a hot start): n=7285 pred 22.2% obs 26.0% Brier 0.0990 skill 0.376
+[Backtest] seg Projection vs season scoring (2+ games) / Within 3 pts of season avg: n=166659 pred 15.1% obs 15.3% Brier 0.0725 skill 0.307
+[Backtest] seg Projection vs season scoring (2+ games) / Projected 3+ pts ABOVE season avg (expecting a jump): n=16890 pred 20.3% obs 19.4% Brier 0.0905 skill 0.270
+[Backtest] seg Usage (shot volume per minute) / Top third: primary scorers: n=60712 pred 28.4% obs 28.7% Brier 0.1099 skill 0.360
+[Backtest] seg Usage (shot volume per minute) / Middle third: n=60015 pred 15.4% obs 15.1% Brier 0.0804 skill 0.177
+[Backtest] seg Usage (shot volume per minute) / Bottom third: role players: n=59660 pred 9.5% obs 9.4% Brier 0.0556 skill 0.276
+[Backtest] seg Final margin (hindsight) / Blowout: 20+ pts: n=44849 pred 15.5% obs 14.1% Brier 0.0721 skill 0.255
+[Backtest] seg Final margin (hindsight) / 10-19 pts: n=66038 pred 15.9% obs 15.6% Brier 0.0740 skill 0.301
+[Backtest] seg Final margin (hindsight) / Close: under 10: n=99508 pred 15.8% obs 16.8% Brier 0.0762 skill 0.326
+[Backtest] seg Pre-game spread / Team favored by 9+: n=25240 pred 17.4% obs 17.7% Brier 0.0750 skill 0.373
+[Backtest] seg Pre-game spread / Team underdog by 9+: n=26074 pred 14.0% obs 14.2% Brier 0.0742 skill 0.245
+[Backtest] seg Pre-game spread / Within 8.5: n=159081 pred 15.8% obs 15.8% Brier 0.0747 skill 0.302
+[Backtest] seg Teammates / A 24+ mpg teammate was out: n=109930 pred 16.2% obs 16.0% Brier 0.0763 skill 0.295
+[Backtest] seg Teammates / Full rotation available: n=100465 pred 15.4% obs 15.6% Brier 0.0728 skill 0.316
+[Backtest] seg Rest / Team on a back-to-back: n=31860 pred 16.3% obs 16.2% Brier 0.0796 skill 0.261
+[Backtest] seg Rest / Team rested: n=178535 pred 15.7% obs 15.8% Brier 0.0738 skill 0.312
+[Backtest] seg Venue / Home: n=105377 pred 15.8% obs 15.9% Brier 0.0757 skill 0.298
+[Backtest] seg Venue / Away: n=105018 pred 15.8% obs 15.8% Brier 0.0736 skill 0.311
+[Backtest] seg Season sample before the game / 0-1 games played: n=19561 pred 15.3% obs 13.9% Brier 0.0706 skill 0.277
+[Backtest] seg Season sample before the game / 2-4 games played: n=30485 pred 14.5% obs 15.1% Brier 0.0735 skill 0.294
+[Backtest] seg Season sample before the game / 5+ games played: n=160349 pred 16.1% obs 16.2% Brier 0.0754 skill 0.310
+[Backtest] seg Minutes outcome (hindsight) / Within 5 of projection: n=133200 pred 16.9% obs 16.8% Brier 0.0715 skill 0.355
+[Backtest] seg Minutes outcome (hindsight) / Played 6+ fewer than projected: n=29412 pred 14.3% obs 5.4% Brier 0.0555 skill 0.127
+[Backtest] seg Minutes outcome (hindsight) / Played 6+ more than projected: n=28404 pred 12.5% obs 22.0% Brier 0.1087 skill 0.193
+[Live] seg Overall / All player thresholds (pts/reb/ast/3pm/pra): n=179208 pred 15.6% obs 15.9% Brier 0.0751 skill 0.305
+[Live] seg Stat / PTS: n=41111 pred 16.3% obs 16.4% Brier 0.0722 skill 0.324
+[Live] seg Stat / REB: n=28805 pred 13.6% obs 13.9% Brier 0.0707 skill 0.293
+[Live] seg Stat / AST: n=34566 pred 11.7% obs 11.8% Brier 0.0629 skill 0.330
+[Live] seg Stat / 3PM: n=34399 pred 21.6% obs 22.4% Brier 0.1034 skill 0.204
+[Live] seg Stat / PRA: n=40327 pred 14.7% obs 15.0% Brier 0.0673 skill 0.379
+[Live] seg Projected minutes / 32+ min: n=30309 pred 34.2% obs 33.9% Brier 0.1195 skill 0.406
+[Live] seg Projected minutes / 24-32 min: n=59806 pred 19.2% obs 19.8% Brier 0.0944 skill 0.217
+[Live] seg Projected minutes / 15-24 min: n=62546 pred 8.4% obs 8.6% Brier 0.0541 skill 0.250
+[Live] seg Projected minutes / Under 15 min: n=26547 pred 3.5% obs 4.1% Brier 0.0302 skill 0.480
+[Live] seg Role / Projected starter (top 5 minutes): n=95333 pred 23.4% obs 23.7% Brier 0.1006 skill 0.301
+[Live] seg Role / Bench, 15+ projected min: n=57328 pred 8.4% obs 8.5% Brier 0.0533 skill 0.254
+[Live] seg Role / Bench, under 15 projected min: n=26547 pred 3.5% obs 4.1% Brier 0.0302 skill 0.480
+[Live] seg Projection vs season scoring (2+ games) / Projected 3+ pts BELOW season avg (fading a hot start): n=7138 pred 21.1% obs 24.9% Brier 0.0951 skill 0.380
+[Live] seg Projection vs season scoring (2+ games) / Within 3 pts of season avg: n=155183 pred 14.9% obs 15.2% Brier 0.0728 skill 0.301
+[Live] seg Projection vs season scoring (2+ games) / Projected 3+ pts ABOVE season avg (expecting a jump): n=14999 pred 21.7% obs 20.5% Brier 0.0924 skill 0.291
+[Live] seg Usage (shot volume per minute) / Top third: primary scorers: n=51336 pred 28.4% obs 28.8% Brier 0.1102 skill 0.362
+[Live] seg Usage (shot volume per minute) / Middle third: n=50691 pred 15.3% obs 15.6% Brier 0.0824 skill 0.169
+[Live] seg Usage (shot volume per minute) / Bottom third: role players: n=50634 pred 9.4% obs 9.5% Brier 0.0556 skill 0.283
+[Live] seg Final margin (hindsight) / Blowout: 20+ pts: n=37615 pred 15.1% obs 14.5% Brier 0.0735 skill 0.254
+[Live] seg Final margin (hindsight) / 10-19 pts: n=58842 pred 15.6% obs 15.6% Brier 0.0734 skill 0.310
+[Live] seg Final margin (hindsight) / Close: under 10: n=82751 pred 15.9% obs 16.8% Brier 0.0770 skill 0.322
 [Live] seg Pre-game spread / Team favored by 9+: n=22452 pred 17.5% obs 17.8% Brier 0.0759 skill 0.367
 [Live] seg Pre-game spread / Team underdog by 9+: n=23205 pred 13.9% obs 14.2% Brier 0.0734 skill 0.251
-[Live] seg Pre-game spread / Within 8.5: n=126571 pred 15.6% obs 15.9% Brier 0.0751 skill 0.303
-[Live] seg Teammates / A 24+ mpg teammate was out: n=100265 pred 16.0% obs 16.0% Brier 0.0761 skill 0.295
-[Live] seg Teammates / Full rotation available: n=71963 pred 15.2% obs 15.9% Brier 0.0734 skill 0.321
-[Live] seg Rest / Team on a back-to-back: n=23597 pred 16.3% obs 16.3% Brier 0.0796 skill 0.267
-[Live] seg Rest / Team rested: n=148631 pred 15.5% obs 15.9% Brier 0.0742 skill 0.312
-[Live] seg Venue / Home: n=86584 pred 15.6% obs 15.9% Brier 0.0761 skill 0.296
-[Live] seg Venue / Away: n=85644 pred 15.7% obs 15.9% Brier 0.0738 skill 0.315
-[Live] seg Season sample before the game / 0-1 games played: n=1888 pred 7.3% obs 6.3% Brier 0.0439 skill 0.348
-[Live] seg Season sample before the game / 2-4 games played: n=19152 pred 13.3% obs 14.3% Brier 0.0712 skill 0.296
-[Live] seg Season sample before the game / 5+ games played: n=151188 pred 16.0% obs 16.3% Brier 0.0758 skill 0.306
-[Live] seg Minutes outcome (hindsight) / Within 5 of projection: n=107719 pred 16.8% obs 16.8% Brier 0.0710 skill 0.367
-[Live] seg Minutes outcome (hindsight) / Played 6+ fewer than projected: n=22557 pred 14.9% obs 5.9% Brier 0.0576 skill 0.123
-[Live] seg Minutes outcome (hindsight) / Played 6+ more than projected: n=26863 pred 12.1% obs 20.8% Brier 0.1043 skill 0.182
-[Backtest] line 3PM 1+: n=6555 pred 62.3% obs 61.3% skill 0.277
-[Backtest] line 3PM 2+: n=6555 pred 35.3% obs 36.7% skill 0.224
-[Backtest] line 3PM 3+: n=6555 pred 18.2% obs 19.6% skill 0.161
-[Backtest] line 3PM 4+: n=6555 pred 8.8% obs 9.8% skill 0.116
-[Backtest] line 3PM 5+: n=6555 pred 4.0% obs 4.3% skill 0.094
-[Backtest] line 3PM 6+: n=6555 pred 1.7% obs 1.8% skill 0.065
-[Backtest] line AST 4+: n=6555 pred 29.8% obs 28.7% skill 0.368
-[Backtest] line AST 5+: n=6555 pred 20.0% obs 19.3% skill 0.361
-[Backtest] line AST 6+: n=6555 pred 13.1% obs 13.2% skill 0.333
-[Backtest] line AST 8+: n=6555 pred 5.3% obs 5.9% skill 0.219
-[Backtest] line AST 10+: n=6555 pred 1.9% obs 2.4% skill 0.135
-[Backtest] line AST 12+: n=6555 pred 0.6% obs 0.7% skill 0.034
-[Backtest] line DD yes: n=6555 pred 7.8% obs 8.2% skill 0.249
-[Backtest] line FFG yes: n=6555 pred 5.1% obs 5.2% skill 0.038
-[Backtest] line PRA 20+: n=6555 pred 40.3% obs 40.9% skill 0.409
-[Backtest] line PRA 25+: n=6555 pred 26.8% obs 27.4% skill 0.411
-[Backtest] line PRA 30+: n=6555 pred 16.9% obs 17.1% skill 0.372
-[Backtest] line PRA 35+: n=6555 pred 10.1% obs 9.7% skill 0.343
-[Backtest] line PRA 40+: n=6555 pred 5.7% obs 5.0% skill 0.309
-[Backtest] line PRA 45+: n=6555 pred 3.0% obs 2.6% skill 0.226
-[Backtest] line PRA 50+: n=6555 pred 1.4% obs 1.3% skill 0.156
-[Backtest] line PTS 10+: n=6555 pred 50.5% obs 51.4% skill 0.342
-[Backtest] line PTS 12+: n=8 pred 27.7% obs 25.0% skill 0.004
-[Backtest] line PTS 13+: n=39 pred 36.4% obs 25.6% skill 0.023
-[Backtest] line PTS 14+: n=48 pred 33.9% obs 35.4% skill 0.030
-[Backtest] line PTS 15+: n=6612 pred 30.0% obs 31.0% skill 0.368
-[Backtest] line PTS 16+: n=53 pred 31.2% obs 37.7% skill 0.053
-[Backtest] line PTS 17+: n=70 pred 32.7% obs 30.0% skill 0.068
-[Backtest] line PTS 18+: n=67 pred 32.3% obs 31.3% skill 0.096
-[Backtest] line PTS 19+: n=19 pred 29.1% obs 42.1% skill 0.013
-[Backtest] line PTS 20+: n=6587 pred 16.9% obs 17.2% skill 0.343
-[Backtest] line PTS 21+: n=22 pred 28.1% obs 18.2% skill -0.130
-[Backtest] line PTS 22+: n=12 pred 31.5% obs 33.3% skill -0.078
-[Backtest] line PTS 23+: n=13 pred 30.5% obs 15.4% skill -0.078
-[Backtest] line PTS 24+: n=8 pred 28.7% obs 25.0% skill 0.137
-[Backtest] line PTS 25+: n=6559 pred 8.9% obs 8.1% skill 0.282
-[Backtest] line PTS 26+: n=4 pred 37.3% obs 25.0% skill 0.035
-[Backtest] line PTS 27+: n=6 pred 21.4% obs 16.7% skill -0.275
-[Backtest] line PTS 28+: n=3 pred 25.4% obs 33.3% skill 0.360
-[Backtest] line PTS 29+: n=1 pred 29.4% obs 0.0% skill NaN
-[Backtest] line PTS 30+: n=6557 pred 4.4% obs 3.5% skill 0.200
-[Backtest] line PTS 31+: n=3 pred 21.1% obs 33.3% skill 0.307
-[Backtest] line PTS 32+: n=2 pred 18.9% obs 0.0% skill NaN
-[Backtest] line PTS 35+: n=6555 pred 2.0% obs 1.4% skill 0.111
+[Live] seg Pre-game spread / Within 8.5: n=133551 pred 15.6% obs 15.9% Brier 0.0752 skill 0.302
+[Live] seg Teammates / A 24+ mpg teammate was out: n=105226 pred 16.0% obs 16.0% Brier 0.0762 skill 0.294
+[Live] seg Teammates / Full rotation available: n=73982 pred 15.2% obs 15.9% Brier 0.0735 skill 0.321
+[Live] seg Rest / Team on a back-to-back: n=25650 pred 16.3% obs 16.2% Brier 0.0796 skill 0.264
+[Live] seg Rest / Team rested: n=153558 pred 15.5% obs 15.9% Brier 0.0743 skill 0.312
+[Live] seg Venue / Home: n=90140 pred 15.5% obs 16.0% Brier 0.0763 skill 0.296
+[Live] seg Venue / Away: n=89068 pred 15.8% obs 15.9% Brier 0.0738 skill 0.315
+[Live] seg Season sample before the game / 0-1 games played: n=1888 pred 7.3% obs 6.3% Brier 0.0439 skill 0.349
+[Live] seg Season sample before the game / 2-4 games played: n=19245 pred 13.3% obs 14.2% Brier 0.0711 skill 0.296
+[Live] seg Season sample before the game / 5+ games played: n=158075 pred 16.0% obs 16.3% Brier 0.0759 skill 0.306
+[Live] seg Minutes outcome (hindsight) / Within 5 of projection: n=112337 pred 16.8% obs 16.9% Brier 0.0713 skill 0.365
+[Live] seg Minutes outcome (hindsight) / Played 6+ fewer than projected: n=23395 pred 14.8% obs 5.8% Brier 0.0573 skill 0.124
+[Live] seg Minutes outcome (hindsight) / Played 6+ more than projected: n=27795 pred 12.1% obs 20.9% Brier 0.1046 skill 0.183
+[Backtest] line 3PM 1+: n=6771 pred 62.5% obs 61.3% skill 0.277
+[Backtest] line 3PM 2+: n=6771 pred 35.4% obs 36.8% skill 0.223
+[Backtest] line 3PM 3+: n=6771 pred 18.2% obs 19.6% skill 0.162
+[Backtest] line 3PM 4+: n=6771 pred 8.7% obs 9.9% skill 0.117
+[Backtest] line 3PM 5+: n=6771 pred 4.0% obs 4.3% skill 0.093
+[Backtest] line 3PM 6+: n=6771 pred 1.7% obs 1.8% skill 0.067
+[Backtest] line AST 4+: n=6771 pred 29.8% obs 28.7% skill 0.368
+[Backtest] line AST 5+: n=6771 pred 20.0% obs 19.2% skill 0.362
+[Backtest] line AST 6+: n=6771 pred 13.1% obs 13.2% skill 0.336
+[Backtest] line AST 8+: n=6771 pred 5.3% obs 5.9% skill 0.215
+[Backtest] line AST 10+: n=6771 pred 1.9% obs 2.4% skill 0.132
+[Backtest] line AST 12+: n=6771 pred 0.6% obs 0.7% skill 0.034
+[Backtest] line DD yes: n=6771 pred 7.9% obs 8.2% skill 0.246
+[Backtest] line FFG yes: n=6771 pred 5.1% obs 5.2% skill 0.037
+[Backtest] line PRA 20+: n=6771 pred 40.4% obs 41.1% skill 0.407
+[Backtest] line PRA 25+: n=6771 pred 26.9% obs 27.4% skill 0.407
+[Backtest] line PRA 30+: n=6771 pred 17.0% obs 17.1% skill 0.371
+[Backtest] line PRA 35+: n=6771 pred 10.1% obs 9.7% skill 0.342
+[Backtest] line PRA 40+: n=6771 pred 5.6% obs 5.0% skill 0.308
+[Backtest] line PRA 45+: n=6771 pred 2.9% obs 2.6% skill 0.225
+[Backtest] line PRA 50+: n=6771 pred 1.4% obs 1.3% skill 0.160
+[Backtest] line PTS 10+: n=6771 pred 50.7% obs 51.5% skill 0.343
+[Backtest] line PTS 12+: n=8 pred 27.7% obs 25.0% skill 0.000
+[Backtest] line PTS 13+: n=40 pred 36.5% obs 27.5% skill 0.038
+[Backtest] line PTS 14+: n=49 pred 33.8% obs 34.7% skill 0.049
+[Backtest] line PTS 15+: n=6827 pred 30.1% obs 31.1% skill 0.366
+[Backtest] line PTS 16+: n=53 pred 31.1% obs 37.7% skill 0.058
+[Backtest] line PTS 17+: n=76 pred 32.2% obs 32.9% skill 0.057
+[Backtest] line PTS 18+: n=69 pred 31.9% obs 31.9% skill 0.101
+[Backtest] line PTS 19+: n=23 pred 29.3% obs 47.8% skill -0.020
+[Backtest] line PTS 20+: n=6804 pred 16.9% obs 17.3% skill 0.343
+[Backtest] line PTS 21+: n=24 pred 28.2% obs 20.8% skill -0.057
+[Backtest] line PTS 22+: n=12 pred 31.6% obs 33.3% skill -0.081
+[Backtest] line PTS 23+: n=13 pred 30.6% obs 15.4% skill -0.072
+[Backtest] line PTS 24+: n=8 pred 28.7% obs 25.0% skill 0.153
+[Backtest] line PTS 25+: n=6774 pred 8.8% obs 8.2% skill 0.284
+[Backtest] line PTS 26+: n=6 pred 32.0% obs 16.7% skill 0.028
+[Backtest] line PTS 27+: n=6 pred 21.4% obs 16.7% skill -0.286
+[Backtest] line PTS 28+: n=4 pred 25.2% obs 25.0% skill 0.347
+[Backtest] line PTS 29+: n=1 pred 28.7% obs 0.0% skill NaN
+[Backtest] line PTS 30+: n=6774 pred 4.3% obs 3.5% skill 0.200
+[Backtest] line PTS 31+: n=3 pred 21.0% obs 33.3% skill 0.312
+[Backtest] line PTS 32+: n=2 pred 18.7% obs 0.0% skill NaN
+[Backtest] line PTS 35+: n=6771 pred 1.9% obs 1.4% skill 0.114
 [Backtest] line PTS 36+: n=1 pred 15.7% obs 0.0% skill NaN
-[Backtest] line PTS 40+: n=6556 pred 0.8% obs 0.6% skill 0.111
-[Backtest] line PTSU 5+: n=195 pred 27.2% obs 23.1% skill 0.012
-[Backtest] line PTSU 6+: n=118 pred 25.0% obs 22.0% skill 0.045
-[Backtest] line PTSU 7+: n=84 pred 26.3% obs 17.9% skill -0.069
-[Backtest] line PTSU 8+: n=46 pred 24.2% obs 10.9% skill -0.244
-[Backtest] line PTSU 9+: n=21 pred 27.3% obs 19.0% skill -0.133
-[Backtest] line PTSU 10+: n=5 pred 26.8% obs 20.0% skill 0.405
-[Backtest] line PTSU 11+: n=2 pred 24.5% obs 0.0% skill NaN
-[Backtest] line PTSU 12+: n=1 pred 38.4% obs 100.0% skill NaN
-[Backtest] line PTSU 13+: n=3 pred 18.2% obs 33.3% skill 0.032
-[Backtest] line PTSU 14+: n=3 pred 27.5% obs 66.7% skill -0.819
-[Backtest] line PTSU 16+: n=1 pred 31.5% obs 100.0% skill NaN
-[Backtest] line PTSU 18+: n=1 pred 34.6% obs 0.0% skill NaN
-[Backtest] line Q3ALL yes: n=6555 pred 9.7% obs 9.5% skill 0.172
-[Backtest] line REB 5+: n=6555 pred 40.1% obs 39.7% skill 0.288
-[Backtest] line REB 8+: n=6555 pred 15.9% obs 15.5% skill 0.314
-[Backtest] line REB 10+: n=6555 pred 8.1% obs 8.2% skill 0.296
-[Backtest] line REB 12+: n=6555 pred 4.0% obs 4.0% skill 0.261
-[Backtest] line REB 15+: n=6555 pred 1.3% obs 1.1% skill 0.107
-[Backtest] line TD yes: n=6555 pred 0.3% obs 0.5% skill 0.069
-[Backtest] reliability 0-10%: PTS 1.6%->1.4%; REB 1.8%->1.5%; AST 1.7%->1.8%; 3PM 2.3%->2.8%; PRA 1.6%->1.7%; DD 2.3%->2.3%
-[Backtest] reliability 10-20%: PTS 14.6%->12.9%; REB 14.6%->14.1%; AST 14.4%->13.3%; 3PM 14.5%->15.9%; PRA 14.5%->13.1%; DD 14.2%->16.0%
-[Backtest] reliability 20-30%: PTS 24.9%->23.4%; REB 24.7%->24.0%; AST 24.6%->22.9%; 3PM 24.7%->26.0%; PRA 24.7%->23.3%; DD 24.4%->23.3%
-[Backtest] reliability 30-40%: PTS 34.7%->34.4%; REB 34.7%->35.3%; AST 34.9%->35.3%; 3PM 34.8%->35.0%; PRA 34.8%->32.9%; DD 34.5%->35.5%
-[Backtest] reliability 40-50%: PTS 44.8%->45.7%; REB 45.1%->43.1%; AST 44.6%->43.7%; 3PM 44.9%->46.3%; PRA 44.8%->46.5%; DD 44.8%->42.7%
-[Backtest] reliability 50-60%: PTS 54.8%->55.7%; REB 54.7%->57.2%; AST 55.0%->57.1%; 3PM 54.9%->54.1%; PRA 54.9%->54.4%; DD 54.3%->60.3%
-[Backtest] reliability 60-70%: PTS 64.9%->69.7%; REB 65.0%->67.0%; AST 64.8%->64.6%; 3PM 64.8%->64.8%; PRA 64.8%->66.2%; DD 65.2%->78.6%
-[Backtest] reliability 70-80%: PTS 75.0%->77.0%; REB 74.6%->77.4%; AST 74.8%->74.2%; 3PM 75.0%->73.9%; PRA 74.9%->75.3%; DD 73.3%->78.6%
-[Backtest] reliability 80-90%: PTS 84.9%->88.1%; REB 84.6%->81.7%; AST 84.7%->85.7%; 3PM 84.8%->85.4%; PRA 84.9%->87.0%
-[Backtest] reliability 90-100%: PTS 94.6%->96.2%; REB 94.4%->96.0%; AST 93.1%->92.9%; 3PM 93.3%->92.6%; PRA 94.7%->96.1%
-[Backtest] Double-double: n=6555 pred 7.8% obs 8.2% Brier 0.0563 base 0.0750 skill 0.249
-[Backtest] Triple-double: n=6555 pred 0.3% obs 0.5% Brier 0.0042 base 0.0046 skill 0.069
-[Backtest] 3+ points every quarter: n=6555 pred 9.7% obs 9.5% Brier 0.0710 base 0.0858 skill 0.172
-[Backtest] First field goal: n=6555 pred 5.1% obs 5.2% Brier 0.0476 base 0.0495 skill 0.038
-[Backtest] means Overall / All projected players: n=6555 pts bias +0.07 MAE 4.65; min bias -0.14 MAE 4.57
-[Backtest] means Projected minutes / 32+ min: n=1087 pts bias +0.47 MAE 5.71; min bias +0.91 MAE 3.85
-[Backtest] means Projected minutes / 24-32 min: n=2307 pts bias -0.28 MAE 5.20; min bias -0.51 MAE 4.45
-[Backtest] means Projected minutes / 15-24 min: n=2221 pts bias +0.27 MAE 4.08; min bias -0.05 MAE 4.76
-[Backtest] means Projected minutes / Under 15 min: n=940 pts bias +0.00 MAE 3.39; min bias -0.64 MAE 5.22
-[Backtest] means Role / Projected starter (top 5 minutes): n=3441 pts bias -0.13 MAE 5.30; min bias -0.21 MAE 4.22
-[Backtest] means Role / Bench, 15+ projected min: n=2174 pts bias +0.42 MAE 4.15; min bias +0.19 MAE 4.83
-[Backtest] means Role / Bench, under 15 projected min: n=940 pts bias +0.00 MAE 3.39; min bias -0.64 MAE 5.22
-[Backtest] means Projection vs season scoring (2+ games) / Projected 3+ pts BELOW season avg (fading a hot start): n=234 pts bias -1.60 MAE 5.38; min bias -2.02 MAE 4.48
-[Backtest] means Projection vs season scoring (2+ games) / Within 3 pts of season avg: n=5183 pts bias +0.03 MAE 4.54; min bias -0.38 MAE 4.42
-[Backtest] means Projection vs season scoring (2+ games) / Projected 3+ pts ABOVE season avg (expecting a jump): n=506 pts bias +0.47 MAE 5.15; min bias +1.29 MAE 4.99
-[Backtest] means Usage (shot volume per minute) / Top third: primary scorers: n=1889 pts bias -0.05 MAE 5.72; min bias -0.13 MAE 4.02
-[Backtest] means Usage (shot volume per minute) / Middle third: n=1869 pts bias +0.14 MAE 4.74; min bias -0.04 MAE 4.58
-[Backtest] means Usage (shot volume per minute) / Bottom third: role players: n=1857 pts bias +0.16 MAE 4.09; min bias +0.01 MAE 4.77
-[Backtest] means Final margin (hindsight) / Blowout: 20+ pts: n=1408 pts bias +0.64 MAE 4.57; min bias +1.68 MAE 4.65
-[Backtest] means Final margin (hindsight) / 10-19 pts: n=2070 pts bias +0.14 MAE 4.58; min bias -0.06 MAE 4.35
-[Backtest] means Final margin (hindsight) / Close: under 10: n=3077 pts bias -0.24 MAE 4.72; min bias -1.02 MAE 4.67
-[Backtest] means Pre-game spread / Team favored by 9+: n=813 pts bias +0.01 MAE 4.62; min bias -0.22 MAE 4.23
-[Backtest] means Pre-game spread / Team underdog by 9+: n=840 pts bias -0.13 MAE 4.84; min bias -0.24 MAE 5.39
-[Backtest] means Pre-game spread / Within 8.5: n=4902 pts bias +0.11 MAE 4.62; min bias -0.11 MAE 4.48
-[Backtest] means Teammates / A 24+ mpg teammate was out: n=3382 pts bias +0.07 MAE 4.66; min bias -0.09 MAE 4.63
-[Backtest] means Teammates / Full rotation available: n=3173 pts bias +0.06 MAE 4.63; min bias -0.19 MAE 4.50
-[Backtest] means Rest / Team on a back-to-back: n=959 pts bias -0.08 MAE 4.75; min bias -0.14 MAE 5.25
-[Backtest] means Rest / Team rested: n=5596 pts bias +0.10 MAE 4.63; min bias -0.14 MAE 4.45
-[Backtest] means Venue / Home: n=3282 pts bias +0.08 MAE 4.68; min bias -0.18 MAE 4.60
-[Backtest] means Venue / Away: n=3273 pts bias +0.05 MAE 4.61; min bias -0.10 MAE 4.54
-[Backtest] means Season sample before the game / 0-1 games played: n=632 pts bias +0.71 MAE 4.88; min bias +1.39 MAE 5.47
-[Backtest] means Season sample before the game / 2-4 games played: n=981 pts bias -0.09 MAE 4.58; min bias -0.50 MAE 4.80
-[Backtest] means Season sample before the game / 5+ games played: n=4942 pts bias +0.02 MAE 4.63; min bias -0.26 MAE 4.41
-[Backtest] means Minutes outcome (hindsight) / Within 5 of projection: n=4136 pts bias +0.02 MAE 4.11; min bias -0.27 MAE 2.35
-[Backtest] means Minutes outcome (hindsight) / Played 6+ fewer than projected: n=920 pts bias +5.07 MAE 5.70; min bias +9.47 MAE 9.47
-[Backtest] means Minutes outcome (hindsight) / Played 6+ more than projected: n=902 pts bias -4.67 MAE 6.03; min bias -9.11 MAE 9.11
-[Backtest] tag best_sgp: n=50 pred 23.4% obs 24.0% hits 12/11.7 expected z=+0.09
-[Backtest] tag boost_candidate: n=1599 pred 23.1% obs 24.6% hits 394/369.7 expected z=+1.44
-[Backtest] tag dud: n=480 pred 26.2% obs 21.0% hits 101/125.7 expected z=-2.59
-[Backtest] tag erupt: n=475 pred 31.5% obs 30.5% hits 145/149.7 expected z=-0.47
-[Backtest] tag fav: n=12580 pred 76.3% obs 76.8% hits 9656/9596.7 expected z=+1.26
-[Backtest] tag fav_bold: n=5708 pred 67.7% obs 66.9% hits 3819/3862.8 expected z=-1.25
-[Backtest] tag sgp_4leg: n=281 pred 13.9% obs 17.8% hits 50/39.1 expected z=+1.89
-[Backtest] tag sgp_best_hit: n=329 pred 61.3% obs 65.0% hits 214/201.7 expected z=+1.39
-[Backtest] tag sgp_most_correlated: n=329 pred 25.0% obs 25.8% hits 85/82.4 expected z=+0.34
-[Backtest] tag top3_ml: n=154 pred 73.8% obs 79.9% hits 123/113.6 expected z=+1.80
-[Backtest] tag top3_q3: n=154 pred 20.3% obs 16.2% hits 25/31.3 expected z=-1.28
-[Backtest] tag top5_25pts: n=260 pred 56.1% obs 54.6% hits 142/146.0 expected z=-0.52
-[Backtest] tag top5_3pm: n=260 pred 61.0% obs 58.8% hits 153/158.6 expected z=-0.74
-[Backtest] tag top5_dd: n=260 pred 51.7% obs 56.9% hits 148/134.4 expected z=+1.78
-[Backtest] tag top5_ffg: n=260 pred 13.4% obs 16.5% hits 43/34.9 expected z=+1.48
-[Backtest] tag top5_q3all: n=259 pred 47.0% obs 46.3% hits 120/121.8 expected z=-0.23
-[Backtest] SGP All SGPs: n=2588 joint 27.2% indep 19.8% obs 29.2%; Brier joint 0.1867 indep 0.1969
-[Backtest] SGP best_sgp: n=50 joint 23.4% indep 14.6% obs 24.0%; Brier joint 0.1823 indep 0.1913
-[Backtest] SGP boost_candidate: n=1599 joint 23.1% indep 15.4% obs 24.6%; Brier joint 0.1859 indep 0.1943
-[Backtest] SGP sgp_4leg: n=281 joint 13.9% indep 14.2% obs 17.8%; Brier joint 0.1478 indep 0.1487
-[Backtest] SGP sgp_best_hit: n=329 joint 61.3% indep 55.3% obs 65.0%; Brier joint 0.2272 indep 0.2379
-[Backtest] SGP sgp_most_correlated: n=329 joint 25.0% indep 11.1% obs 25.8%; Brier joint 0.1842 indep 0.2101
-[Live] tag best_sgp: n=73 pred 23.4% obs 24.7% hits 18/17.1 expected z=+0.24
-[Live] tag boost_candidate: n=1390 pred 23.1% obs 23.7% hits 329/320.9 expected z=+0.52
-[Live] tag dud: n=707 pred 21.9% obs 18.5% hits 131/154.5 expected z=-2.18
-[Live] tag erupt: n=748 pred 25.4% obs 21.7% hits 162/190.3 expected z=-2.45
-[Live] tag fav: n=6052 pred 77.0% obs 79.2% hits 4795/4662.5 expected z=+4.11
-[Live] tag fav_bold: n=3213 pred 67.1% obs 65.6% hits 2109/2157.0 expected z=-1.81
+[Backtest] line PTS 40+: n=6772 pred 0.8% obs 0.6% skill 0.111
+[Backtest] line PTSU 5+: n=210 pred 26.8% obs 21.4% skill 0.006
+[Backtest] line PTSU 6+: n=120 pred 24.5% obs 22.5% skill 0.042
+[Backtest] line PTSU 7+: n=87 pred 25.8% obs 19.5% skill -0.050
+[Backtest] line PTSU 8+: n=46 pred 23.7% obs 10.9% skill -0.236
+[Backtest] line PTSU 9+: n=21 pred 26.9% obs 23.8% skill -0.104
+[Backtest] line PTSU 10+: n=4 pred 28.2% obs 25.0% skill 0.421
+[Backtest] line PTSU 11+: n=3 pred 19.5% obs 0.0% skill NaN
+[Backtest] line PTSU 12+: n=1 pred 38.0% obs 100.0% skill NaN
+[Backtest] line PTSU 13+: n=3 pred 17.1% obs 33.3% skill 0.012
+[Backtest] line PTSU 14+: n=3 pred 26.9% obs 66.7% skill -0.843
+[Backtest] line PTSU 16+: n=1 pred 31.1% obs 100.0% skill NaN
+[Backtest] line PTSU 18+: n=1 pred 34.4% obs 0.0% skill NaN
+[Backtest] line Q3ALL yes: n=6771 pred 9.7% obs 9.4% skill 0.170
+[Backtest] line REB 5+: n=6771 pred 40.2% obs 39.6% skill 0.289
+[Backtest] line REB 8+: n=6771 pred 15.9% obs 15.6% skill 0.311
+[Backtest] line REB 10+: n=6771 pred 8.1% obs 8.2% skill 0.292
+[Backtest] line REB 12+: n=6771 pred 4.0% obs 4.0% skill 0.258
+[Backtest] line REB 15+: n=6771 pred 1.3% obs 1.1% skill 0.100
+[Backtest] line TD yes: n=6771 pred 0.3% obs 0.5% skill 0.066
+[Backtest] reliability 0-10%: PTS 1.6%->1.5%; REB 1.8%->1.6%; AST 1.6%->1.7%; 3PM 2.3%->2.9%; PRA 1.6%->1.8%; DD 2.3%->2.3%
+[Backtest] reliability 10-20%: PTS 14.6%->13.2%; REB 14.5%->14.1%; AST 14.5%->13.3%; 3PM 14.5%->16.0%; PRA 14.5%->13.3%; DD 14.2%->15.2%
+[Backtest] reliability 20-30%: PTS 24.9%->23.7%; REB 24.7%->24.0%; AST 24.6%->22.9%; 3PM 24.7%->26.0%; PRA 24.7%->23.4%; DD 24.3%->23.9%
+[Backtest] reliability 30-40%: PTS 34.7%->34.5%; REB 34.7%->34.4%; AST 34.8%->35.5%; 3PM 34.8%->35.2%; PRA 34.8%->32.6%; DD 34.5%->34.5%
+[Backtest] reliability 40-50%: PTS 44.9%->45.7%; REB 45.1%->42.7%; AST 44.6%->44.0%; 3PM 44.9%->46.0%; PRA 44.8%->46.2%; DD 44.6%->41.2%
+[Backtest] reliability 50-60%: PTS 54.9%->54.9%; REB 54.6%->57.0%; AST 55.0%->56.3%; 3PM 55.0%->53.7%; PRA 54.8%->54.3%; DD 54.4%->60.0%
+[Backtest] reliability 60-70%: PTS 65.0%->69.7%; REB 64.9%->66.2%; AST 64.8%->65.2%; 3PM 64.9%->64.9%; PRA 64.8%->65.3%; DD 65.1%->76.3%
+[Backtest] reliability 70-80%: PTS 75.0%->76.6%; REB 74.6%->76.9%; AST 74.9%->73.8%; 3PM 75.0%->73.9%; PRA 75.0%->75.3%; DD 73.3%->80.6%
+[Backtest] reliability 80-90%: PTS 85.0%->87.8%; REB 84.6%->81.8%; AST 84.7%->85.0%; 3PM 84.8%->84.9%; PRA 84.9%->86.5%
+[Backtest] reliability 90-100%: PTS 94.7%->96.2%; REB 94.4%->95.9%; AST 93.0%->92.6%; 3PM 93.3%->92.2%; PRA 94.7%->95.5%
+[Backtest] Double-double: n=6771 pred 7.9% obs 8.2% Brier 0.0565 base 0.0749 skill 0.246
+[Backtest] Triple-double: n=6771 pred 0.3% obs 0.5% Brier 0.0043 base 0.0046 skill 0.066
+[Backtest] 3+ points every quarter: n=6771 pred 9.7% obs 9.4% Brier 0.0708 base 0.0852 skill 0.170
+[Backtest] First field goal: n=6771 pred 5.1% obs 5.2% Brier 0.0477 base 0.0495 skill 0.037
+[Backtest] means Overall / All projected players: n=6771 pts bias +0.06 MAE 4.65; min bias -0.13 MAE 4.54
+[Backtest] means Projected minutes / 32+ min: n=1141 pts bias +0.48 MAE 5.70; min bias +0.94 MAE 3.84
+[Backtest] means Projected minutes / 24-32 min: n=2362 pts bias -0.28 MAE 5.19; min bias -0.48 MAE 4.42
+[Backtest] means Projected minutes / 15-24 min: n=2300 pts bias +0.24 MAE 4.10; min bias -0.08 MAE 4.75
+[Backtest] means Projected minutes / Under 15 min: n=968 pts bias -0.04 MAE 3.38; min bias -0.66 MAE 5.16
+[Backtest] means Role / Projected starter (top 5 minutes): n=3559 pts bias -0.15 MAE 5.32; min bias -0.17 MAE 4.20
+[Backtest] means Role / Bench, 15+ projected min: n=2244 pts bias +0.43 MAE 4.12; min bias +0.17 MAE 4.81
+[Backtest] means Role / Bench, under 15 projected min: n=968 pts bias -0.04 MAE 3.38; min bias -0.66 MAE 5.16
+[Backtest] means Projection vs season scoring (2+ games) / Projected 3+ pts BELOW season avg (fading a hot start): n=235 pts bias -1.63 MAE 5.27; min bias -2.00 MAE 4.44
+[Backtest] means Projection vs season scoring (2+ games) / Within 3 pts of season avg: n=5369 pts bias +0.03 MAE 4.54; min bias -0.37 MAE 4.40
+[Backtest] means Projection vs season scoring (2+ games) / Projected 3+ pts ABOVE season avg (expecting a jump): n=536 pts bias +0.34 MAE 5.17; min bias +1.33 MAE 4.93
+[Backtest] means Usage (shot volume per minute) / Top third: primary scorers: n=1952 pts bias -0.05 MAE 5.71; min bias -0.06 MAE 3.99
+[Backtest] means Usage (shot volume per minute) / Middle third: n=1930 pts bias +0.14 MAE 4.76; min bias -0.04 MAE 4.57
+[Backtest] means Usage (shot volume per minute) / Bottom third: role players: n=1921 pts bias +0.13 MAE 4.09; min bias -0.02 MAE 4.76
+[Backtest] means Final margin (hindsight) / Blowout: 20+ pts: n=1444 pts bias +0.61 MAE 4.58; min bias +1.68 MAE 4.64
+[Backtest] means Final margin (hindsight) / 10-19 pts: n=2124 pts bias +0.14 MAE 4.59; min bias -0.04 MAE 4.33
+[Backtest] means Final margin (hindsight) / Close: under 10: n=3203 pts bias -0.25 MAE 4.71; min bias -1.00 MAE 4.63
+[Backtest] means Pre-game spread / Team favored by 9+: n=812 pts bias +0.02 MAE 4.61; min bias -0.20 MAE 4.22
+[Backtest] means Pre-game spread / Team underdog by 9+: n=839 pts bias -0.14 MAE 4.84; min bias -0.24 MAE 5.38
+[Backtest] means Pre-game spread / Within 8.5: n=5120 pts bias +0.10 MAE 4.62; min bias -0.10 MAE 4.45
+[Backtest] means Teammates / A 24+ mpg teammate was out: n=3533 pts bias +0.06 MAE 4.66; min bias -0.07 MAE 4.60
+[Backtest] means Teammates / Full rotation available: n=3238 pts bias +0.05 MAE 4.63; min bias -0.19 MAE 4.48
+[Backtest] means Rest / Team on a back-to-back: n=1024 pts bias -0.07 MAE 4.73; min bias -0.10 MAE 5.19
+[Backtest] means Rest / Team rested: n=5747 pts bias +0.08 MAE 4.63; min bias -0.13 MAE 4.42
+[Backtest] means Venue / Home: n=3391 pts bias +0.06 MAE 4.68; min bias -0.18 MAE 4.58
+[Backtest] means Venue / Away: n=3380 pts bias +0.06 MAE 4.61; min bias -0.08 MAE 4.50
+[Backtest] means Season sample before the game / 0-1 games played: n=631 pts bias +0.70 MAE 4.88; min bias +1.38 MAE 5.48
+[Backtest] means Season sample before the game / 2-4 games played: n=981 pts bias -0.07 MAE 4.57; min bias -0.44 MAE 4.76
+[Backtest] means Season sample before the game / 5+ games played: n=5159 pts bias +0.00 MAE 4.63; min bias -0.25 MAE 4.38
+[Backtest] means Minutes outcome (hindsight) / Within 5 of projection: n=4286 pts bias -0.01 MAE 4.12; min bias -0.27 MAE 2.34
+[Backtest] means Minutes outcome (hindsight) / Played 6+ fewer than projected: n=946 pts bias +5.10 MAE 5.70; min bias +9.46 MAE 9.46
+[Backtest] means Minutes outcome (hindsight) / Played 6+ more than projected: n=915 pts bias -4.66 MAE 6.02; min bias -9.09 MAE 9.09
+[Backtest] tag best_sgp: n=52 pred 23.5% obs 28.8% hits 15/12.2 expected z=+0.92
+[Backtest] tag boost_candidate: n=1653 pred 23.1% obs 24.2% hits 400/381.9 expected z=+1.06
+[Backtest] tag dud: n=500 pred 25.8% obs 21.0% hits 105/128.8 expected z=-2.47
+[Backtest] tag erupt: n=494 pred 31.3% obs 31.4% hits 155/154.8 expected z=+0.02
+[Backtest] tag fav: n=12896 pred 76.4% obs 76.7% hits 9889/9853.0 expected z=+0.76
+[Backtest] tag fav_bold: n=6032 pred 67.7% obs 67.0% hits 4043/4084.8 expected z=-1.16
+[Backtest] tag sgp_4leg: n=291 pred 13.9% obs 17.9% hits 52/40.5 expected z=+1.96
+[Backtest] tag sgp_best_hit: n=341 pred 61.4% obs 66.0% hits 225/209.3 expected z=+1.75
+[Backtest] tag sgp_most_correlated: n=341 pred 25.2% obs 24.6% hits 84/86.0 expected z=-0.25
+[Backtest] tag top3_ml: n=159 pred 74.0% obs 78.6% hits 125/117.7 expected z=+1.38
+[Backtest] tag top3_q3: n=159 pred 19.7% obs 17.6% hits 28/31.4 expected z=-0.69
+[Backtest] tag top5_25pts: n=269 pred 56.6% obs 55.4% hits 149/152.1 expected z=-0.40
+[Backtest] tag top5_3pm: n=269 pred 61.3% obs 58.7% hits 158/164.9 expected z=-0.89
+[Backtest] tag top5_dd: n=270 pred 51.7% obs 56.3% hits 152/139.7 expected z=+1.59
+[Backtest] tag top5_ffg: n=269 pred 13.4% obs 16.0% hits 43/36.0 expected z=+1.25
+[Backtest] tag top5_q3all: n=269 pred 47.4% obs 46.1% hits 124/127.5 expected z=-0.43
+[Backtest] SGP All SGPs: n=2678 joint 27.3% indep 19.8% obs 29.0%; Brier joint 0.1849 indep 0.1943
+[Backtest] SGP best_sgp: n=52 joint 23.5% indep 14.7% obs 28.8%; Brier joint 0.2081 indep 0.2251
+[Backtest] SGP boost_candidate: n=1653 joint 23.1% indep 15.4% obs 24.2%; Brier joint 0.1836 indep 0.1913
+[Backtest] SGP sgp_4leg: n=291 joint 13.9% indep 14.2% obs 17.9%; Brier joint 0.1484 indep 0.1490
+[Backtest] SGP sgp_best_hit: n=341 joint 61.4% indep 55.4% obs 66.0%; Brier joint 0.2247 indep 0.2359
+[Backtest] SGP sgp_most_correlated: n=341 joint 25.2% indep 11.2% obs 24.6%; Brier joint 0.1789 indep 0.2010
+[Live] tag best_sgp: n=76 pred 23.4% obs 23.7% hits 18/17.8 expected z=+0.05
+[Live] tag boost_candidate: n=1447 pred 23.1% obs 23.6% hits 342/334.1 expected z=+0.49
+[Live] tag dud: n=744 pred 21.8% obs 18.0% hits 134/162.3 expected z=-2.56
+[Live] tag erupt: n=784 pred 25.5% obs 22.4% hits 176/199.6 expected z=-1.99
+[Live] tag fav: n=6440 pred 77.1% obs 79.2% hits 5098/4962.9 expected z=+4.07
+[Live] tag fav_bold: n=3440 pred 67.1% obs 65.8% hits 2265/2309.2 expected z=-1.61
 [Live] tag safe3_evening: n=22 pred 67.4% obs 59.1% hits 13/14.8 expected z=-0.84
-[Live] tag safe3_night: n=27 pred 62.9% obs 66.7% hits 18/17.0 expected z=+0.41
-[Live] tag sgp_4leg: n=245 pred 13.9% obs 12.7% hits 31/34.1 expected z=-0.56
-[Live] tag sgp_best_hit: n=292 pred 68.6% obs 73.6% hits 215/200.3 expected z=+1.89
-[Live] tag sgp_most_correlated: n=295 pred 24.2% obs 24.1% hits 71/71.5 expected z=-0.07
-[Live] tag sgp4_bigger_payout: n=815 pred 13.8% obs 15.6% hits 127/112.8 expected z=+1.44
-[Live] tag sgp4_boost_range: n=769 pred 25.7% obs 27.7% hits 213/197.8 expected z=+1.25
-[Live] tag sgp4_safest: n=823 pred 54.8% obs 57.5% hits 473/450.6 expected z=+1.61
+[Live] tag safe3_night: n=30 pred 63.1% obs 70.0% hits 21/18.9 expected z=+0.80
+[Live] tag sgp_4leg: n=257 pred 13.9% obs 12.8% hits 33/35.7 expected z=-0.49
+[Live] tag sgp_best_hit: n=304 pred 68.3% obs 72.7% hits 221/207.7 expected z=+1.67
+[Live] tag sgp_most_correlated: n=307 pred 24.3% obs 23.8% hits 73/74.6 expected z=-0.22
+[Live] tag sgp4_bigger_payout: n=851 pred 13.8% obs 15.9% hits 135/117.8 expected z=+1.71
+[Live] tag sgp4_boost_range: n=805 pred 25.7% obs 28.0% hits 225/207.0 expected z=+1.45
+[Live] tag sgp4_safest: n=859 pred 54.5% obs 57.5% hits 494/468.0 expected z=+1.82
 [Live] tag ticket: n=26 pred 33.3% obs 23.1% hits 6/8.7 expected z=-1.20
-[Live] tag top3_ml: n=125 pred 76.6% obs 82.4% hits 103/95.8 expected z=+1.57
-[Live] tag top3_q3: n=208 pred 16.7% obs 15.4% hits 32/34.7 expected z=-0.51
-[Live] tag top5_25pts: n=385 pred 47.3% obs 45.7% hits 176/182.2 expected z=-0.68
-[Live] tag top5_3pm: n=380 pred 54.2% obs 52.4% hits 199/205.8 expected z=-0.73
-[Live] tag top5_dd: n=378 pred 39.4% obs 43.9% hits 166/149.1 expected z=+1.91
-[Live] tag top5_ffg: n=390 pred 12.3% obs 14.1% hits 55/48.1 expected z=+1.07
-[Live] tag top5_q3all: n=389 pred 40.8% obs 38.3% hits 149/158.7 expected z=-1.03
-[Live] SGP All SGPs: n=4728 joint 29.9% indep 23.5% obs 31.4%; Brier joint 0.1818 indep 0.1891
-[Live] SGP best_sgp: n=73 joint 23.4% indep 14.7% obs 24.7%; Brier joint 0.1859 indep 0.1948
-[Live] SGP boost_candidate: n=1390 joint 23.1% indep 15.5% obs 23.7%; Brier joint 0.1808 indep 0.1874
-[Live] SGP sgp_4leg: n=245 joint 13.9% indep 13.9% obs 12.7%; Brier joint 0.1107 indep 0.1106
-[Live] SGP sgp_best_hit: n=292 joint 68.6% indep 64.7% obs 73.6%; Brier joint 0.1896 indep 0.1941
-[Live] SGP sgp_most_correlated: n=295 joint 24.2% indep 10.9% obs 24.1%; Brier joint 0.1820 indep 0.1997
-[Live] SGP sgp4_bigger_payout: n=815 joint 13.8% indep 10.5% obs 15.6%; Brier joint 0.1318 indep 0.1348
-[Live] SGP sgp4_boost_range: n=769 joint 25.7% indep 21.3% obs 27.7%; Brier joint 0.2006 indep 0.2050
-[Live] SGP sgp4_safest: n=823 joint 54.8% indep 45.7% obs 57.5%; Brier joint 0.2330 indep 0.2483
+[Live] tag top3_ml: n=129 pred 76.5% obs 81.4% hits 105/98.6 expected z=+1.36
+[Live] tag top3_q3: n=215 pred 16.7% obs 15.3% hits 33/35.9 expected z=-0.54
+[Live] tag top5_25pts: n=403 pred 47.1% obs 45.9% hits 185/189.9 expected z=-0.53
+[Live] tag top5_3pm: n=398 pred 54.1% obs 52.5% hits 209/215.3 expected z=-0.66
+[Live] tag top5_dd: n=395 pred 39.2% obs 43.3% hits 171/155.0 expected z=+1.78
+[Live] tag top5_ffg: n=408 pred 12.3% obs 14.2% hits 58/50.2 expected z=+1.18
+[Live] tag top5_q3all: n=406 pred 40.7% obs 37.7% hits 153/165.1 expected z=-1.26
+[Live] SGP All SGPs: n=4932 joint 29.8% indep 23.4% obs 31.4%; Brier joint 0.1825 indep 0.1901
+[Live] SGP best_sgp: n=76 joint 23.4% indep 14.7% obs 23.7%; Brier joint 0.1808 indep 0.1880
+[Live] SGP boost_candidate: n=1447 joint 23.1% indep 15.4% obs 23.6%; Brier joint 0.1806 indep 0.1872
+[Live] SGP sgp_4leg: n=257 joint 13.9% indep 14.0% obs 12.8%; Brier joint 0.1120 indep 0.1118
+[Live] SGP sgp_best_hit: n=304 joint 68.3% indep 64.4% obs 72.7%; Brier joint 0.1926 indep 0.1975
+[Live] SGP sgp_most_correlated: n=307 joint 24.3% indep 11.0% obs 23.8%; Brier joint 0.1817 indep 0.1978
+[Live] SGP sgp4_bigger_payout: n=851 joint 13.8% indep 10.6% obs 15.9%; Brier joint 0.1339 indep 0.1370
+[Live] SGP sgp4_boost_range: n=805 joint 25.7% indep 21.2% obs 28.0%; Brier joint 0.2019 indep 0.2067
+[Live] SGP sgp4_safest: n=859 joint 54.5% indep 45.3% obs 57.5%; Brier joint 0.2337 indep 0.2504
 [Live] SGP ticket: n=26 joint 33.3% indep 26.4% obs 23.1%; Brier joint 0.1878 indep 0.1756
-[Backtest] 80%+ props, cause minutes short: misses 275 (36.4%) hits 534 (8.2%); miss rate 34.0%
-[Backtest] 80%+ props, cause minutes surplus: misses 19 (2.5%) hits 566 (8.7%); miss rate 3.2%
-[Backtest] 80%+ props, cause blowout: misses 90 (11.9%) hits 999 (15.4%); miss rate 8.3%
-[Backtest] 80%+ props, cause normal minutes: misses 372 (49.2%) hits 4402 (67.7%); miss rate 7.8%
-[Live] 80%+ props, cause minutes short: misses 256 (39.3%) hits 489 (8.9%); miss rate 34.4%
-[Live] 80%+ props, cause minutes surplus: misses 18 (2.8%) hits 480 (8.7%); miss rate 3.6%
-[Live] 80%+ props, cause blowout: misses 69 (10.6%) hits 798 (14.5%); miss rate 8.0%
-[Live] 80%+ props, cause normal minutes: misses 309 (47.4%) hits 3733 (67.9%); miss rate 7.6%
+[Backtest] 80%+ props, cause minutes short: misses 310 (37.7%) hits 563 (8.2%); miss rate 35.5%
+[Backtest] 80%+ props, cause minutes surplus: misses 18 (2.2%) hits 553 (8.1%); miss rate 3.2%
+[Backtest] 80%+ props, cause blowout: misses 87 (10.6%) hits 1066 (15.5%); miss rate 7.5%
+[Backtest] 80%+ props, cause normal minutes: misses 408 (49.6%) hits 4677 (68.2%); miss rate 8.0%
+[Live] 80%+ props, cause minutes short: misses 268 (39.4%) hits 498 (8.7%); miss rate 35.0%
+[Live] 80%+ props, cause minutes surplus: misses 18 (2.6%) hits 500 (8.7%); miss rate 3.5%
+[Live] 80%+ props, cause blowout: misses 70 (10.3%) hits 827 (14.4%); miss rate 7.8%
+[Live] 80%+ props, cause normal minutes: misses 324 (47.6%) hits 3902 (68.1%); miss rate 7.7%

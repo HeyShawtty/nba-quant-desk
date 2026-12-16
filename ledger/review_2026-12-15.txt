@@ -1,0 +1,42 @@
+SLATE 2026-12-15: 1 games | model favorite won 0/1 | 0 overs, 1 unders vs DK | total MAE model 1.7 vs DK 3.5 | margin MAE model 11.1 vs DK 7.5 | headline picks & parlays 8/45 | players projected 15+ min: 15 | pts MAE 2.9, within 5 pts 80.0% | causes: on track 14, hot shooting 1
+=== DEN @ POR: DEN 120-111 POR | fav POR 55.5% WRONG | margin model +2.1 DK -1.5 actual -9 | total model 232.7 DK 234.5 actual 231 | Q1-3 90/73 | picks 8/45
+  RIGHT: total within 2 pts; 9 of 11 main players within 4 pts of projection; 8 of 45 picks/parlays hit
+  WRONG: POR lost at 55.5%; Nikola Jokic 30 pts vs 21.7 (hot shooting (9-20 FG, 1-3 3PT))
+  [best_sgp] Donovan Clingan 10+ reb + Donovan Clingan double-double + Julian Strawther 2+ ast (23.4%) MISS 1/3 legs; missed: Donovan Clingan 10+ reb, Donovan Clingan double-double
+  [sgp4_bigger_payout] Toumani Camara 4+ reb + Deni Avdija 6+ ast + Scoot Henderson 2+ threes + POR moneyline (14.0%) MISS 3/4 legs; missed: POR moneyline
+  [sgp4_bigger_payout] Nikola Jokic double-double + Deni Avdija 6+ ast + Nikola Jokic 20+ pts + Jamal Murray 3+ threes (13.9%) MISS 2/4 legs; missed: Nikola Jokic double-double, Jamal Murray 3+ threes
+  [sgp4_bigger_payout] Nikola Jokic double-double + POR +1.5 + Nikola Jokic 20+ pts + Deni Avdija 40+ PRA (13.9%) MISS 1/4 legs; missed: Nikola Jokic double-double, POR +1.5, Deni Avdija 40+ PRA
+  [sgp4_boost_range] Donovan Clingan 2+ ast + Jamal Murray 20+ pts + Donovan Clingan 10+ pts + Donovan Clingan 1+ threes (25.8%) MISS 3/4 legs; missed: Donovan Clingan 1+ threes
+  [sgp4_boost_range] Nikola Jokic 1+ threes + Christian Braun 2+ ast + Donovan Clingan 10+ pts + Donovan Clingan 1+ threes (25.7%) MISS 2/4 legs; missed: Christian Braun 2+ ast, Donovan Clingan 1+ threes
+  [sgp4_boost_range] Julian Strawther 1+ threes + Scoot Henderson 2+ ast + Donovan Clingan 10+ pts + Donovan Clingan 1+ threes (25.8%) MISS 2/4 legs; missed: Julian Strawther 1+ threes, Donovan Clingan 1+ threes
+  [sgp4_safest] Jamal Murray 15+ pts + Jamal Murray 2+ threes + Toumani Camara 2+ threes + Toumani Camara 10+ pts (49.1%) HIT 4/4 legs
+  [sgp4_safest] Scoot Henderson 1+ threes + Scoot Henderson 10+ pts + Toumani Camara 2+ threes + Toumani Camara 10+ pts (47.3%) HIT 4/4 legs
+  [sgp4_safest] Jamal Murray 15+ pts + Scoot Henderson 1+ threes + Jamal Murray 2+ threes + Scoot Henderson 10+ pts (51.3%) HIT 4/4 legs
+  [top3_ml] POR ML (55.5%) MISS 
+  [top3_q3] POR 100+ thru Q3 (17.0%) MISS 
+  [top3_q3] DEN 100+ thru Q3 (13.4%) MISS 
+  [top5_25pts] Deni Avdija PTS 25+ (60.6%) HIT actual 25
+  [top5_25pts] Ja Morant PTS 25+ (30.9%) MISS actual 21
+  [top5_25pts] Scoot Henderson PTS 25+ (10.2%) MISS actual 11
+  [top5_25pts] Jamal Murray PTS 25+ (46.8%) MISS actual 20
+  [top5_25pts] Nikola Jokic PTS 25+ (35.5%) HIT actual 30
+  [top5_3pm] Deni Avdija 3PM 3+ (44.8%) MISS actual 1
+  [top5_3pm] Toumani Camara 3PM 3+ (53.1%) HIT actual 3
+  [top5_3pm] Ja Morant 3PM 3+ (27.7%) MISS actual 1
+  [top5_3pm] Scoot Henderson 3PM 3+ (32.0%) MISS actual 2
+  [top5_3pm] Jamal Murray 3PM 3+ (55.2%) MISS actual 2
+  [top5_dd] Deni Avdija DD (28.1%) MISS actual 1
+  [top5_dd] Ja Morant DD (4.9%) MISS actual 1
+  [top5_dd] Donovan Clingan DD (47.1%) MISS actual 1
+  [top5_dd] Jamal Murray DD (4.0%) MISS actual 1
+  [top5_dd] Nikola Jokic DD (61.9%) MISS actual 1
+  [top5_ffg] Deni Avdija FFG (12.7%) MISS actual 0
+  [top5_ffg] Ja Morant FFG (11.1%) HIT actual 1
+  [top5_ffg] Donovan Clingan FFG (7.3%) MISS actual 0
+  [top5_ffg] Jamal Murray FFG (10.5%) MISS actual 0
+  [top5_ffg] Nikola Jokic FFG (10.5%) MISS actual 0
+  [top5_q3all] Deni Avdija Q3ALL (52.2%) MISS actual 2
+  [top5_q3all] Toumani Camara Q3ALL (13.8%) MISS actual 0
+  [top5_q3all] Ja Morant Q3ALL (29.2%) MISS actual 2
+  [top5_q3all] Jamal Murray Q3ALL (40.3%) MISS actual 0
+  [top5_q3all] Nikola Jokic Q3ALL (32.4%) MISS actual 2
