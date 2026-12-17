@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/16/26 7:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/16/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CLE,Zack Austin,OUT,0,Official: Out (G League - Two-Way)
 CLE,Khalifa Diop,OUT,0,Official: Out (G League - On Assignment)
@@ -81,7 +81,7 @@ TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain
 TOR,Kawhi Leonard,OUT,0,Official: Out
 TOR,Kevin McCullar Jr.,OUT,0,Official: Out (G League - Two-Way)
 TOR,Collin Murray-Boyles,OUT,0,Official: Out
-TOR,Malachi Smith,Q,0.9,Official: Probable (G League - Two-Way)
+TOR,Malachi Smith,AVAIL,1,Official: Available (G League - Two-Way)
 MIA,Nikola Jovic,AVAIL,1,Official: Available
 MIA,Pelle Larsson,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
 MEM,Cameron Boozer,OUT,0,Official: Out
@@ -103,7 +103,7 @@ SAC,Jonathan Mogbo,OUT,0,Official: Out (G League - Two-Way)
 SAC,Keegan Murray,AVAIL,1,Official: Available (-)
 SAC,Sean Pedulla,OUT,0,Official: Out (G League - Two-Way)
 SAC,Ben Simmons,OUT,0,Official: Out
-OKC,Isaiah Hartenstein,Q,0.5,Official: Questionable (Injury/Illness - Low Back Spasms)
+OKC,Isaiah Hartenstein,OUT,0,Official: Out (Injury/Illness - Low Back Spasms)
 OKC,Chet Holmgren,OUT,0,Official: Out
 OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 OKC,Cason Wallace,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
@@ -121,18 +121,19 @@ MIL,Nate Ament,OUT,0,Official: Out (Injury/Illness - Lumbar Spine Spasm)
 MIL,Kasparas Jakucionis,OUT,0,Official: Out (G League - On Assignment)
 MIL,Jaime Jaquez Jr.,OUT,0,Official: Out
 MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
-MIL,Kyle Kuzma,Q,0.5,Official: Questionable
+MIL,Kyle Kuzma,OUT,0,Official: Out
 MIL,Bogoljub Markovic,OUT,0,Official: Out (G League - On Assignment)
 MIL,Myles Turner,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
 HOU,Quadir Copeland,OUT,0,Official: Out (G League - Two-Way)
 HOU,Julian Phillips,OUT,0,Official: Out (G League - Two-Way)
-HOU,Alperen Sengun,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+HOU,Alperen Sengun,AVAIL,1,Official: Available (Injury/Illness - Illness)
+LAL,Cameron Carr,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 LAL,Luka Doncic,Q,0.5,Official: Questionable (Injury/Illness - Right Calf Contusion)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Bronny James,OUT,0,Official: Out (Injury/Illness - Illness)
 MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
 MIN,Jaylen Clark,Q,0.5,Official: Questionable (Injury/Illness - Right Hamstring Strain)
-MIN,Donte DiVincenzo,OUT,0,Official: Out (Injury/Illness - Right Achilles Tendon)
+MIN,Donte DiVincenzo,OUT,0,Official: Out
 MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Bones Hyland,Q,0.5,Official: Questionable
 MIN,Terrence Shannon Jr,OUT,0,Official: Out (Injury/Illness - Left Wrist Contusion)
