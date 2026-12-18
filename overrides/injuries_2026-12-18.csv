@@ -1,24 +1,27 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/18/26 2:00 AM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/18/26 6:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 GS,Jimmy Butler III,OUT,0,Official: Out
-GS,Stephen Curry,Q,0.5,Official: Questionable
-GS,Draymond Green,Q,0.5,Official: Questionable
-GS,De'Anthony Melton,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Soreness)
+GS,Stephen Curry,AVAIL,1,Official: Available
+GS,Draymond Green,OUT,0,Official: Out
+GS,De'Anthony Melton,OUT,0,Official: Out (Injury/Illness - Left Knee Soreness)
 GS,Moses Moody,OUT,0,Official: Out
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
 TOR,Scottie Barnes,OUT,0,Official: Out
-TOR,Jamison Battle,Q,0.5,Official: Questionable (Injury/Illness - Low Back Tightness)
+TOR,Jamison Battle,OUT,0,Official: Out (Injury/Illness - Low Back Tightness)
 TOR,Jaden Bradley,OUT,0,Official: Out (G League - On Assignment)
 TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Kawhi Leonard,OUT,0,Official: Out (Injury/Illness - Left Knee Surgery)
 TOR,Kevin McCullar Jr.,OUT,0,Official: Out (G League - Two-Way)
-TOR,Collin Murray-Boyles,Q,0.5,Official: Questionable
+TOR,Collin Murray-Boyles,AVAIL,1,Official: Available
 NY,Jordan Clarkson,OUT,0,Official: Out (Injury/Illness - Right Plantar Fasciitis)
 NY,Mohamed Diawara,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 NY,Miles McBride,OUT,0,Official: Out (Injury/Illness - Left Athletic Pubalgia)
+NY,Landry Shamet,OUT,0,Official: Out (Injury/Illness - Right Calf)
 WSH,Justin Champagnie,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
+WSH,Anthony Davis,OUT,0,Official: Out
 WSH,Felix Okpara,OUT,0,Official: Out (G League - Two-Way)
+WSH,Alex Sarr,AVAIL,1,Official: Available (Injury/Illness - Illness)
 WSH,John Ukomadu,OUT,0,Official: Out (G League - Two-Way)
 WSH,Tristan Vukcevic,OUT,0,Official: Out (Injury/Illness - Left Hip Impingement)
 WSH,Jamir Watkins,OUT,0,Official: Out
@@ -39,23 +42,26 @@ CLE,Khalifa Diop,OUT,0,Official: Out (G League - On Assignment)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
 CLE,Ernest Udeh Jr.,OUT,0,Official: Out (G League - Two-Way)
 DET,Cade Cunningham,OUT,0,Official: Out
-DET,Javonte Green,Q,0.25,Official: Doubtful (Injury/Illness - Left Adductor Strain)
+DET,Javonte Green,OUT,0,Official: Out (Injury/Illness - Left Adductor Strain)
 DET,Isaiah Joe,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+DET,Isaac Jones,OUT,0,Official: Out (G League - Two-Way)
 DET,Ugonna Onyenso,OUT,0,Official: Out (G League - Two-Way)
 DET,Taurean Prince,OUT,0,Official: Out
-DET,Paul Reed,Q,0.25,Official: Doubtful (Injury/Illness - Right Ankle Sprain)
+DET,Paul Reed,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 ORL,Paolo Banchero,OUT,0,Official: Out
 ORL,Goga Bitadze,AVAIL,1,Official: Available (Injury/Illness - Face mask)
+ORL,Wendell Carter Jr.,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 ORL,Jonathan Isaac,OUT,0,Official: Out
 ORL,Izaiyah Nelson,OUT,0,Official: Out
 ORL,Noah Penda,OUT,0,Official: Out
 ORL,Franz Wagner,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
+BKN,Egor Demin,OUT,0,Official: Out (Injury/Illness - Illness)
 BKN,Joshua Jefferson,OUT,0,Official: Out (G League - On Assignment)
 BKN,Chaney Johnson,OUT,0,Official: Out (G League - Two-Way)
 BKN,Drake Powell,OUT,0,Official: Out (G League - On Assignment)
 BKN,Ben Saraf,OUT,0,Official: Out (G League - On Assignment)
 BKN,Nolan Traore,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
-BKN,Moritz Wagner,Q,0.9,Official: Probable
+BKN,Moritz Wagner,AVAIL,1,Official: Available
 UTAH,Jonas Aidoo,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Kobe Bufkin,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Josh Green,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
@@ -64,11 +70,11 @@ UTAH,Darryn Peterson,OUT,0,Official: Out (Injury/Illness - Right Adductor Strain
 BOS,Devin Carter,OUT,0,Official: Out (G League - Two-Way)
 BOS,Christopher Cenac Jr.,OUT,0,Official: Out (G League - On Assignment)
 BOS,Dillon Mitchell,OUT,0,Official: Out (G League - Two-Way)
-BOS,Payton Pritchard,Q,0.5,Official: Questionable (Personal Reasons)
-BOS,Baylor Scheierman,Q,0.5,Official: Questionable (Rest)
+BOS,Payton Pritchard,AVAIL,1,Official: Available (Personal Reasons)
+BOS,Baylor Scheierman,OUT,0,Official: Out (Rest)
 BOS,Amari Williams,OUT,0,Official: Out (G League - Two-Way)
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
-CHI,Noa Essengue,Q,0.9,Official: Probable
+CHI,Noa Essengue,Q,0.5,Official: Questionable
 CHI,Drew Peterson,OUT,0,Official: Out (G League - On Assignment)
 CHI,Jaylin Sellers,OUT,0,Official: Out (G League - Two-Way)
 CHI,Dailyn Swain,OUT,0,Official: Out (G League - On Assignment)
@@ -91,7 +97,11 @@ LAC,Bradley Beal,OUT,0,Official: Out
 LAC,Aaron Gordon,OUT,0,Official: Out (Not With Team)
 LAC,Jordan Miller,OUT,0,Official: Out
 LAC,Zeke Nnaji,OUT,0,Official: Out (Not With Team)
+MIA,Vladislav Goldin,OUT,0,Official: Out (G League - Two-Way)
+MIA,Keshad Johnson,OUT,0,Official: Out (G League - Two-Way)
 MIA,Pelle Larsson,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
+MIA,Davion Mitchell,OUT,0,Official: Out (Injury/Illness - Bilateral Hamstring)
+MIA,Andrew Wiggins,OUT,0,Official: Out (Personal Reasons)
 LAL,Luka Doncic,Q,0.5,Official: Questionable (Injury/Illness - Right Calf Contusion)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Bronny James,OUT,0,Official: Out (Injury/Illness - Illness)
@@ -99,18 +109,19 @@ MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
 MIN,Donte DiVincenzo,OUT,0,Official: Out
 MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Isaiah Evans,OUT,0,Official: Out (G League - On Assignment)
-MIN,Bones Hyland,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Sprain)
-MIN,Jonathan Kuminga,Q,0.5,Official: Questionable
-MIN,Terrence Shannon Jr,Q,0.5,Official: Questionable (Injury/Illness - Left Wrist Contusion)
+MIN,Bones Hyland,AVAIL,1,Official: Available (Injury/Illness - Right Ankle Sprain)
+MIN,Jonathan Kuminga,AVAIL,1,Official: Available
+MIN,Terrence Shannon Jr,OUT,0,Official: Out (Injury/Illness - Left Wrist Contusion)
 PHX,Collin Gillespie,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 PHX,Luke Kennard,Q,0.5,Official: Questionable
 PHX,Koa Peat,OUT,0,Official: Out
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
-MIL,Nate Ament,Q,0.25,Official: Doubtful (Injury/Illness - Lumbar Spine Spasm)
+MIL,Nate Ament,OUT,0,Official: Out (Injury/Illness - Lumbar Spine Spasm)
 MIL,Tyler Herro,Q,0.5,Official: Questionable (Injury/Illness - Right Foot Soreness)
 MIL,Jaime Jaquez Jr.,OUT,0,Official: Out
 MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
-MIL,Kyle Kuzma,Q,0.9,Official: Probable
+MIL,Kyle Kuzma,AVAIL,1,Official: Available
+MIL,Caris LeVert,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Soreness)
 MIL,Bogoljub Markovic,OUT,0,Official: Out (G League - On Assignment)
 MIL,Cormac Ryan,OUT,0,Official: Out (G League - Two-Way)
 MIL,Myles Turner,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
@@ -123,6 +134,6 @@ NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
 NO,Bennedict Mathurin,OUT,0,Official: Out (Injury/Illness - Left Plantar Fasciitis)
 NO,Karlo Matkovic,OUT,0,Official: Out (Injury/Illness - Left Achilles Tendinitis)
-NO,Bryce McGowens,Q,0.5,Official: Questionable (Injury/Illness - Flu-Like Symptoms)
+NO,Bryce McGowens,OUT,0,Official: Out (Injury/Illness - Flu-Like Symptoms)
 NO,Jaron Pierre Jr.,OUT,0,Official: Out (G League - Two-Way)
 NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
