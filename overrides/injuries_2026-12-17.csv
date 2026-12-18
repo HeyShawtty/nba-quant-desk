@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/17/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/17/26 8:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 DAL,Tarik Biberovic,OUT,0,Official: Out (Injury/Illness - Right Heel Bursitis)
 DAL,Sergio de Larrea,OUT,0,Official: Out (Injury/Illness - Right Knee Sprain)
@@ -24,7 +24,7 @@ IND,Tyrese Haliburton,OUT,0,Official: Out
 IND,Quenton Jackson,OUT,0,Official: Out
 IND,T.J. McConnell,AVAIL,1,Official: Available
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
-ATL,Rafael Castro,Q,0.25,Official: Doubtful (G League - Two-Way)
+ATL,Rafael Castro,OUT,0,Official: Out (G League - Two-Way)
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
 ATL,Jalen Johnson,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
