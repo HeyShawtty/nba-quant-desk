@@ -1,29 +1,60 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/19/26 1:45 AM ET (read automatically). Not yet submitted: CHA, ORL, CHI, LAL.
+# Source: NBA official injury report 12/19/26 5:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
-POR,Jrue Holiday,Q,0.5,Official: Questionable (Injury/Illness - Left Shoulder Strain)
+POR,Jrue Holiday,AVAIL,1,Official: Available (Injury/Illness - Left Shoulder Strain)
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
 POR,Damian Lillard,OUT,0,Official: Out
 POR,Shaedon Sharpe,OUT,0,Official: Out
 POR,John Tonje,OUT,0,Official: Out (G League - Two-Way)
-POR,Hansen Yang,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
+POR,Hansen Yang,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
 POR,Chris Youngblood,OUT,0,Official: Out (G League - Two-Way)
-ATL,Rafael Castro,Q,0.5,Official: Questionable (G League - Two-Way)
+CHA,Michael Ajayi,OUT,0,Official: Out (G League - Two-Way)
+CHA,Kylan Boswell,OUT,0,Official: Out (G League - Two-Way)
+CHA,PJ Hall,OUT,0,Official: Out (G League - Two-Way)
+CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
+CHA,Liam McNeeley,OUT,0,Official: Out (G League - On Assignment)
+CHA,Brandon Miller,AVAIL,1,Official: Available
+CHA,Hannes Steinbach,OUT,0,Official: Out (G League - On Assignment)
+ORL,Paolo Banchero,OUT,0,Official: Out
+ORL,Wendell Carter Jr.,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
+ORL,Jonathan Isaac,OUT,0,Official: Out
+ORL,Izaiyah Nelson,OUT,0,Official: Out
+ORL,Noah Penda,OUT,0,Official: Out
+ORL,Franz Wagner,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
+ATL,Rafael Castro,OUT,0,Official: Out (G League - Two-Way)
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
 ATL,Jalen Johnson,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
-ATL,Aaron Wiggins,OUT,0,Official: Out (Injury/Illness - Left Achilles Tendinitis)
-DAL,Tarik Biberovic,Q,0.25,Official: Doubtful (Injury/Illness - Right Heel Bursitis)
-DAL,Sergio de Larrea,Q,0.5,Official: Questionable (Injury/Illness - Right Knee Sprain)
+ATL,Aaron Wiggins,OUT,0,Official: Out
+CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
+CHI,Noa Essengue,Q,0.5,Official: Questionable (Injury/Illness - Left Pelvic Contusion)
+CHI,Josh Giddey,Q,0.9,Official: Probable
+CHI,Tre Jones,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+CHI,Drew Peterson,OUT,0,Official: Out (G League - On Assignment)
+CHI,Norman Powell,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+CHI,Jaylin Sellers,OUT,0,Official: Out (G League - On Assignment)
+CHI,Jalen Smith,Q,0.25,Official: Doubtful
+CHI,Patrick Williams,Q,0.9,Official: Probable (Injury/Illness - Right Hamstring Strain)
+CHI,Caleb Wilson,OUT,0,Official: Out
+DAL,Tarik Biberovic,OUT,0,Official: Out (Injury/Illness - Right Heel Bursitis)
+DAL,Sergio de Larrea,Q,0.25,Official: Doubtful (Injury/Illness - Right Knee Sprain)
 DAL,Jett Howard,OUT,0,Official: Out (Injury/Illness - Right Knee Sprain)
 DAL,Kyrie Irving,OUT,0,Official: Out
+DAL,Tobi Lawal,Q,0.25,Official: Doubtful (G League - Two-Way)
 DAL,Dereck Lively II,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
 DAL,Caleb Martin,AVAIL,1,Official: Available (Injury/Illness - Right Thumb Splint)
 DAL,P.J. Washington,OUT,0,Official: Out
+LAL,Luka Doncic,OUT,0,Official: Out (Injury/Illness - Right Calf Contusion)
+LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
+LAL,Bronny James,OUT,0,Official: Out (Injury/Illness - Illness)
+LAL,Adou Thiero,Q,0.5,Official: Questionable (Injury/Illness - Left Orbital Contusion)
+LAL,Matisse Thybulle,Q,0.5,Official: Questionable
 DEN,Trevon Brazile,OUT,0,Official: Out (Injury/Illness - Right Thumb Sprain)
-DEN,Kris Dunn,Q,0.5,Official: Questionable (Trade Pending)
-DEN,Rui Hachimura,Q,0.5,Official: Questionable (Trade Pending)
-DEN,Derrick Jones Jr.,Q,0.5,Official: Questionable (Trade Pending)
+DEN,Kris Dunn,AVAIL,1,Official: Available (Trade Pending)
+DEN,Rui Hachimura,AVAIL,1,Official: Available (Trade Pending)
+DEN,DaRon Holmes II,OUT,0,Official: Out (G League - On Assignment)
+DEN,Bryce Hopkins,OUT,0,Official: Out (G League - Two-Way)
+DEN,Derrick Jones Jr.,AVAIL,1,Official: Available (Trade Pending)
 DEN,Cam Whitmore,OUT,0,Official: Out (G League - Two-Way)
