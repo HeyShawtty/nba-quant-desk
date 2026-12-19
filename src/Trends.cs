@@ -408,6 +408,8 @@ namespace NbaQuant
             sb.AppendLine();
             sb.AppendLine("REFEREES (5+ games, most fouls first)");
             foreach (var r in Refs()) sb.AppendLine(string.Format(U.IC, "  {0,-22} {1} games: {2} fouls, {3} FTA, total {4}, O-U {5}-{6}, home {7}-{8}, techs {9}, ejections {10}", r["name"], r["games"], r["fouls"], r["fta"], r["total"], r["overs"], r["unders"], r["homeW"], r["homeL"], r["techs"], r["ejections"]));
+            sb.AppendLine();
+            try { sb.Append(Underdogs.Text()); } catch (Exception e) { sb.AppendLine("Road underdogs not available: " + e.Message); }
             string txt = sb.ToString();
             try { File.WriteAllText(Program.P(@"ledger\trends.txt"), txt, new UTF8Encoding(false)); } catch { }
             return txt;

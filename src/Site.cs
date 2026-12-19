@@ -262,7 +262,7 @@ namespace NbaQuant
             }
 
             // season trends, the last graded slate and the favorites' record: information panels that must never stop a slate run
-            object trends = null, review = null, favRecord = null;
+            object trends = null, review = null, favRecord = null, underdogs = null;
             try
             {
                 var outTonight = new HashSet<string>(Program.TeamPlayers.Values.SelectMany(l => l).Where(x => x.Status == "OUT").Select(x => x.Pid));
@@ -272,6 +272,7 @@ namespace NbaQuant
                 trends = Trends.Json(outTonight, tonightP);
             }
             catch (Exception e) { Program.Warnings.Add("Season trends not exported: " + e.Message); }
+            try { underdogs = Underdogs.Json(d.ToString("yyyy-MM-dd")); } catch (Exception e) { Program.Warnings.Add("Road-underdog flag not exported: " + e.Message); }
             try { review = ReviewJson(); } catch (Exception e) { Program.Warnings.Add("Last-slate review not exported: " + e.Message); }
             try
             {
@@ -296,7 +297,7 @@ namespace NbaQuant
                 "bank", O("teams", bankTeams, "players", bankPlayers),
                 "record", O("tags", tagRec, "slates", slates, "mlBrier", mlLive.Count > 0 ? (object)R3(mlLive.Average(p => (p.P - p.Y) * (p.P - p.Y))) : null, "mlBrierMkt", mlLive.Count > 0 ? (object)R3(mlLive.Average(p => (p.PMarket - p.Y) * (p.PMarket - p.Y))) : null),
                 "audit", audit, "tiers", tiers, "safest", Safest.Json(), "banned", Ban.Json(),
-                "trends", trends, "review", review, "favRecord", favRecord, "formRecord", FormRecord(),
+                "trends", trends, "review", review, "favRecord", favRecord, "formRecord", FormRecord(), "underdogs", underdogs,
                 "learn", O("minTrend", S.MinTrend, "ptsK", S.LearnPtsK, "astK", S.LearnAstK, "players", Learner.Count, "through", Learner.Through, "hotStart", S.HotStartWeight, "teamForm", S.TeamFormWeight, "recentForm", S.RecentFormWeight, "recentHalfLife", S.RecentFormHalfLife, "totalShift", R1(TotalLearn.Shift), "totalGames", TotalLearn.N));
             var ser = new JavaScriptSerializer { MaxJsonLength = int.MaxValue };
             Directory.CreateDirectory(Path.GetDirectoryName(path));
