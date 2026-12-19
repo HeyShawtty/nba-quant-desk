@@ -99,6 +99,16 @@ namespace NbaQuant
             rows = new Dictionary<string, string[]>();
             if (File.Exists(Path_)) foreach (var r in U.ReadCsv(Path_).Skip(1)) if (r.Length >= 8) rows[r[1]] = r;
         }
+        // the moneyline saved before tip-off, when there is one (ESPN's own number can still move after the game)
+        public static bool Moneyline(string id, out double home, out double away)
+        {
+            home = away = double.NaN;
+            lock (Gate)
+            {
+                Load(); string[] r; if (!rows.TryGetValue(id, out r)) return false;
+                home = U.D(r[6], double.NaN); away = U.D(r[7], double.NaN); return !double.IsNaN(home) && !double.IsNaN(away);
+            }
+        }
         public static void Sync(GameData g)
         {
             if (g == null || string.IsNullOrEmpty(g.Id) || Store.Root == null) return;

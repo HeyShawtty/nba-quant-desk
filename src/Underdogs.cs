@@ -66,7 +66,12 @@ namespace NbaQuant
 
         static List<Line> ThisSeason()
         {
-            return Bank.Games.Select(g => new Line { Date = g.Date, Home = g.Home, Away = g.Away, Margin = g.HomePts - g.AwayPts, MlH = g.DkMlH, MlA = g.DkMlA }).ToList();
+            // the price saved before tip-off, or ESPN's when none was saved
+            return Bank.Games.Select(g =>
+            {
+                double h, a; if (!LinesRecord.Moneyline(g.Id, out h, out a)) { h = g.DkMlH; a = g.DkMlA; }
+                return new Line { Date = g.Date, Home = g.Home, Away = g.Away, Margin = g.HomePts - g.AwayPts, MlH = h, MlA = a };
+            }).ToList();
         }
         static List<Line> LastSeason()
         {
