@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/18/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/18/26 8:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 GS,Jimmy Butler III,OUT,0,Official: Out
 GS,Stephen Curry,AVAIL,1,Official: Available
@@ -42,6 +42,7 @@ CLE,Khalifa Diop,OUT,0,Official: Out (G League - On Assignment)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
 CLE,Ernest Udeh Jr.,OUT,0,Official: Out (G League - Two-Way)
 DET,Cade Cunningham,OUT,0,Official: Out
+DET,Jalen Duren,OUT,0,Official: Out
 DET,Javonte Green,OUT,0,Official: Out (Injury/Illness - Left Adductor Strain)
 DET,Isaiah Joe,AVAIL,1,Official: Available (Injury/Illness - Illness)
 DET,Isaac Jones,OUT,0,Official: Out (G League - Two-Way)
@@ -100,7 +101,7 @@ LAC,Zeke Nnaji,OUT,0,Official: Out (Not With Team)
 MIA,Vladislav Goldin,OUT,0,Official: Out (G League - Two-Way)
 MIA,Keshad Johnson,OUT,0,Official: Out (G League - Two-Way)
 MIA,Pelle Larsson,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
-MIA,Davion Mitchell,OUT,0,Official: Out (Injury/Illness - Bilateral Hamstring)
+MIA,Davion Mitchell,OUT,0,Official: Out
 MIA,Andrew Wiggins,OUT,0,Official: Out (Personal Reasons)
 LAL,Luka Doncic,AVAIL,1,Official: Available (Injury/Illness - Right Calf Contusion)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
