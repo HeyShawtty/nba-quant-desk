@@ -47,6 +47,7 @@ namespace NbaQuant
         public double SpreadPow = 2;         // his minutes-noise multiplier = (that mixed ratio) ^ SpreadPow, kept within 0.4 to 1.6
         // totals learning (2026-11-27): model totals ran ~3 pts above final scores; the average miss on earlier games is taken off
         public double TotalLearnK = 0;       // totals pricing shift = sum(raw model total - actual) / (games + K) over earlier games (0 = off)
+        public double RecalBudgetMin = 280;  // minutes one recalibration may take; past it, alternatives take turns by day (0 = no limit)
         public string PropCal = "";          // per-stat logit maps for player thresholds, "PTS:shift:slope;..." (fitted out of sample)
         public string LastRecalibration = "";
 

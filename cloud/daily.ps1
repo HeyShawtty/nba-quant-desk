@@ -29,17 +29,20 @@ switch ($Task) {
       $old = $now.AddDays(-$i).ToString('yyyy-MM-dd')
       if ($old -ne $Date -and (Test-Path "predictions\pred_$old.csv") -and -not (Test-Path "ledger\graded_$old.csv")) { Step "Grade $old (missed earlier)" { & $cli grade $old } }
     }
-    # recalibrating takes up to two and a half hours and holds the queue, so a late scheduled run only grades when a pre-tip run
-    # is due. It leaves ledger\recal_pending.txt (first line: when, in UTC), and the pre-tip timer starts a learning run once
-    # the night's last game has tipped (cloud/timer.ps1).
+    # learning takes hours and holds the queue, so a late scheduled run only grades when a pre-tip run is due before it could
+    # finish. It leaves ledger\recal_pending.txt (first line: when, in UTC), and the pre-tip timer starts a learning run once
+    # the night's last game has tipped (cloud/timer.ps1). The time allowed is the last full run's length plus half, because some
+    # runners are half again as slow, up to the job limit in daily.yml.
     if ($Scheduled) {
-      $until = [DateTime]::UtcNow.AddMinutes(150 + 25)
+      $last = 150.0; if (Test-Path 'ledger\learn_minutes.txt') { try { $last = [double]::Parse((Get-Content 'ledger\learn_minutes.txt' -TotalCount 1), [Globalization.CultureInfo]::InvariantCulture) } catch { } }
+      $room = [int][Math]::Min(350, [Math]::Max(180, 1.5 * $last)) + 25
+      $until = [DateTime]::UtcNow.AddMinutes($room)
       try {
         $sbNow = Invoke-RestMethod "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=$($now.ToString('yyyyMMdd'))"
         $soon = @($sbNow.events | Where-Object { $_.status.type.state -eq 'pre' -and ([DateTime]$_.date).ToUniversalTime() -lt $until })
         if ($soon.Count -gt 0) {
-          Set-Content -Path 'ledger\recal_pending.txt' -Encoding utf8 -Value @([DateTime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ssZ'), "Recalibration skipped by the scheduled learning run at $($now.ToString('yyyy-MM-dd HH:mm')) ET: $($soon.Count) game(s) tip off within three hours. The pre-tip timer starts a learning run after the last tip-off.")
-          Write-Host "::warning::Recalibration skipped: $($soon.Count) game(s) tip off within three hours. The pre-tip timer starts a learning run after the last tip-off."
+          Set-Content -Path 'ledger\recal_pending.txt' -Encoding utf8 -Value @([DateTime]::UtcNow.ToString('yyyy-MM-ddTHH:mm:ssZ'), "Recalibration skipped by the scheduled learning run at $($now.ToString('yyyy-MM-dd HH:mm')) ET: $($soon.Count) game(s) tip off within $room minutes. The pre-tip timer starts a learning run after the last tip-off.")
+          Write-Host "::warning::Recalibration skipped: $($soon.Count) game(s) tip off within $room minutes. The pre-tip timer starts a learning run after the last tip-off."
           break
         }
       } catch { Write-Host "Could not read today's tip-offs: $($_.Exception.Message)" }
@@ -47,11 +50,14 @@ switch ($Task) {
     Step 'Recalibrate (all completed games)' { & $cli recalibrate }
     # it finished (its report was rewritten during this run): clear the note a skipped one left for the timer
     if ((Test-Path 'ledger\recal_pending.txt') -and (Test-Path 'ledger\recalibration.txt') -and (Get-Item 'ledger\recalibration.txt').LastWriteTime -gt $now) { Remove-Item 'ledger\recal_pending.txt'; Write-Host 'Cleared the skipped-recalibration note' }
+    if (Test-Path 'ledger\recalibration.txt') { Select-String -Path 'ledger\recalibration.txt' -Pattern 'Not tested today' | ForEach-Object { Write-Host "::warning::$($_.Line)" } }
     Step 'Validate with parlays' { & $cli validate }
     Step 'Audit' { & $cli audit }
     Step 'Data bank' { & $cli bank }
     if (Test-Path 'overrides\banned_teams.csv') { Step 'Banned teams watch (information only)' { & $cli banned } }
     Step 'Season trends (teams, players, absences, perfect records, referees)' { & $cli trends }
+    # the next scheduled run reads this to decide whether a full run still fits before the first pre-tip run
+    # (only when recalibration finished: one that stopped early says nothing about how long a full run takes) @(((Get-Date) - $now).TotalMinutes.ToString('0.0', [Globalization.CultureInfo]::InvariantCulture), "Minutes the learning run of $($now.ToString('yyyy-MM-dd HH:mm')) ET took, start to finish.") }
   }
   'ban'   { Step "Ban $Team" { & $cli ban $Team }; Step 'Banned teams watch (information only)' { & $cli banned } }
   'preview' {
@@ -88,6 +94,14 @@ switch ($Task) {
     Step "Stress test $Variants" { & $cli stress $Date $Variants --sims 50000 }
   }
   'test' {
+    # -Variants "recalibrate Key=Value ..." tries a whole recalibration with those settings; like every test it commits nothing
+    if ($Variants -match '^\s*recalibrate\b') {
+      $a = @(); foreach ($kv in (($Variants -replace '^\s*recalibrate\b', '').Trim() -split '\s+' | Where-Object { $_ })) { $a += '--set'; $a += $kv }
+      $keep = 'ledger\backtest_latest.csv'; $had = Test-Path $keep; if ($had) { Copy-Item $keep "$keep.keep" -Force }   # shared with later runs through the cache
+      Step "Recalibration test: $Variants" { & $cli recalibrate @a }
+      if ($had) { Move-Item "$keep.keep" $keep -Force } elseif (Test-Path $keep) { Remove-Item $keep }
+      break
+    }
     Step 'Backtest: current settings' { & $cli validate | Select-String -Pattern '^\s+(PROPS|ML|SPREAD|TOTAL|SGP|PTS|REB|AST|3PM|PRA|DD|Q3ALL|S_\w+|CHECK|PERIODS)\s|Reliability' }
     foreach ($v in ($Variants -split ';' | Where-Object { $_.Trim() })) {
       $a = @(); foreach ($kv in ($v.Trim() -split '\s+')) { $a += '--set'; $a += $kv }

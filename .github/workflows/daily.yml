@@ -46,7 +46,9 @@ concurrency:
 jobs:
   run:
     runs-on: windows-latest
-    timeout-minutes: 150
+    # learning makes many passes over the season and grows with every game; recalibration keeps itself inside RecalBudgetMin
+    # (280 minutes, settings.ini) so that the checks after it still fit. GitHub stops any job at 360.
+    timeout-minutes: ${{ (inputs.task == 'learn' || github.event.schedule == '0 15 * * *') && 350 || 150 }}
     outputs:
       site: ${{ steps.site.outputs.ready }}
     env:

@@ -3,7 +3,8 @@
 # GitHub's cron started runs 12 to 23 hours late from Nov 30 to Dec 2, 2026. The old timer then took the wrong half of the
 # evening and died at its six-hour limit while asleep, so Nov 30 was never priced and Dec 1 and 2 were priced early. Now:
 #   - every start covers all of today's remaining tip-offs, whatever time it actually begins
-#   - before its time runs out it dispatches a fresh copy of itself (manual dispatches do not wait in the cron queue)
+#   - before its time runs out it dispatches a fresh copy of itself (manual dispatches do not wait in the cron queue) and keeps
+#     working until that copy is really running: on Dec 7 a copy sat in GitHub's queue for good and the night went unpriced
 #   - a start that finds an older timer already running exits, so extra starts cost nothing
 #   - a tip-off counts as covered only when a slate run created in its window is running or succeeded; a failed one is retried
 #   - after the last tip-off it starts the learning run a late scheduled one skipped (see Start-SkippedLearn)
@@ -11,7 +12,7 @@
 # -DryRun replays a night on a pretend clock without sleeping or dispatching: ./cloud/timer.ps1 -DryRun -StartUtc 2026-12-02T16:20Z
 # -LearnOnly runs only the skipped-learning check; with -DryRun and -FakePending <UTC time> it tests that check on a pretend note.
 param([int]$LifetimeMinutes = 330, [int]$LeadMinutes = 25, [string]$HandoffFrom = '', [switch]$DryRun, [string]$StartUtc = '', [int]$FailFirst = 0,
-      [switch]$LearnOnly, [string]$FakePending = '')
+      [switch]$LearnOnly, [string]$FakePending = '', [int]$StuckHandoffs = 0)   # -StuckHandoffs N: in a replay, the first N copies never start
 $ErrorActionPreference = 'Continue'
 $script:offset = [TimeSpan]::Zero
 if ($StartUtc) { $script:offset = [DateTimeOffset]::Parse($StartUtc, [Globalization.CultureInfo]::InvariantCulture).UtcDateTime - [DateTime]::UtcNow }
@@ -63,7 +64,7 @@ function Start-Slate([string]$date) {
 }
 
 # A scheduled learning run that starts late skips recalibrating while pre-tip runs are due, because recalibrating holds the run
-# queue for up to two and a half hours, and leaves ledger/recal_pending.txt (cloud/daily.ps1). Once the night's last game has
+# queue for hours, and leaves ledger/recal_pending.txt (cloud/daily.ps1). Once the night's last game has
 # tipped nothing else needs the queue, so the timer starts a learning run, which recalibrates and removes the note.
 # One try per skip: if any learning run was created after the skip, the next scheduled one is left to catch up.
 function Start-SkippedLearn {
@@ -113,6 +114,16 @@ if (-not $DryRun -and $env:GITHUB_RUN_ID) {
   }
 }
 
+# has the copy this timer handed over to started (or already finished its work)?
+function Test-NextRunning {
+  if ($DryRun) { return $handoffs -gt $StuckHandoffs }
+  $json = gh run list -w timer.yml -L 25 --json displayTitle,status,conclusion
+  if ($LASTEXITCODE -ne 0 -or -not $json) { return $false }
+  $runs = $json | ConvertFrom-Json
+  return @($runs | Where-Object { "$($_.displayTitle)" -eq "timer (handed over from $env:GITHUB_RUN_ID)" -and ($_.status -eq 'in_progress' -or ($_.status -eq 'completed' -and $_.conclusion -eq 'success')) }).Count -gt 0
+}
+
+$handoffs = 0; $handedAt = $null   # copies started so far, and when the latest one was
 $deadline = (Get-Clock).AddMinutes($LifetimeMinutes)
 $attempts = @{}
 while ($true) {
@@ -138,15 +149,25 @@ while ($true) {
     continue
   }
 
+  # Time is nearly up: start a copy, but keep covering tip-offs until it is running. A copy that has not started after six
+  # minutes is started again; the job itself is stopped 25 minutes after the deadline (timer.yml).
   if ($now -ge $deadline) {
-    Write-Line 'Time is nearly up: handing over to a fresh timer.'
-    if ($DryRun) { $deadline = $now.AddMinutes($LifetimeMinutes); continue }
-    for ($i = 0; $i -lt 3; $i++) {
-      gh workflow run timer.yml --ref main -f handoff_from=$env:GITHUB_RUN_ID | Out-Host
-      if ($LASTEXITCODE -eq 0) { exit 0 }
-      Start-Sleep -Seconds 20
+    if ($handoffs -gt 0 -and (Test-NextRunning)) {
+      Write-Line 'The next timer is running: handed over.'
+      if ($DryRun) { $deadline = $now.AddMinutes($LifetimeMinutes); $handoffs = 0; $handedAt = $null; $StuckHandoffs = 0; continue }
+      exit 0
     }
-    Write-Host '::error::Could not start the next timer'; exit 1
+    if ($now -ge $deadline.AddMinutes(22)) { Write-Host '::error::No new timer started; the next scheduled start or desk run brings one back'; exit 1 }
+    if ($null -eq $handedAt -or $now -ge $handedAt.AddMinutes(6)) {
+      $sent = $true
+      if (-not $DryRun) { gh workflow run timer.yml --ref main -f handoff_from=$env:GITHUB_RUN_ID | Out-Host; $sent = $LASTEXITCODE -eq 0 }
+      if ($sent) { $handoffs++; $handedAt = $now; Write-Line "Time is nearly up: started a fresh timer (try $handoffs) and waiting for it to run." }
+      else { Write-Line 'Could not start a fresh timer; trying again.' }
+    }
+    $wake = $now.AddSeconds(20)
+    foreach ($t in $left) { $at = $t.AddMinutes(-$LeadMinutes); if ($at -gt $now -and $at -lt $wake) { $wake = $at } }
+    Wait-Until $wake
+    continue
   }
 
   # sleep until the next window opens; look again every 90 seconds while a window is open, every 30 minutes otherwise

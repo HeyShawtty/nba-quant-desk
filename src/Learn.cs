@@ -314,14 +314,33 @@ namespace NbaQuant
             var S = Program.S;
             DateTime from = S.SeasonStart, to = DateTime.Now.Date.AddDays(-1);
             double keepP = S.SigmaPlayer, keepM = S.SigmaMin;
+            // Time budget (2026-12-19): a full recalibration is 22 passes over the season, so it grows with every game and the cloud
+            // job was cut off with nothing saved. Three passes are always needed; the other 19 each test one alternative. When they no
+            // longer fit in RecalBudgetMin, each alternative is tested every second (third, ...) day instead, and nothing new is
+            // started that would run past the budget. A setting whose test is skipped keeps its current value.
+            const int OptionalPasses = 19, NeededPasses = 3;
+            var clock = System.Diagnostics.Stopwatch.StartNew(); double longest = 0; int turn = 0, every = 0, day = (int)(DateTime.Now.Date - S.SeasonStart).TotalDays;
+            var skipped = new List<string>();
+            Func<List<Pred>> pass = () => { double t0 = clock.Elapsed.TotalMinutes; var r = Run(from, to, S.BacktestSims, log); longest = Math.Max(longest, clock.Elapsed.TotalMinutes - t0); return r; };
+            Func<bool> late = () => S.RecalBudgetMin > 0 && clock.Elapsed.TotalMinutes + longest > S.RecalBudgetMin;
+            Func<string, bool> notToday = what =>
+            {
+                int mine = turn++;
+                if (S.RecalBudgetMin <= 0) return false;
+                if (every == 0) every = Math.Max(1, (int)Math.Ceiling(OptionalPasses * longest / Math.Max(longest, S.RecalBudgetMin - NeededPasses * longest)));
+                if ((mine + day) % every == 0 && !late()) return false;
+                skipped.Add(what); return true;
+            };
             var grid = new List<Tuple<double, double, double, List<Pred>, List<GameRec>>>();
             // 2026-10-29 audit: SD 0.18 never won and 0.20 sat on the grid edge, so the grid moved up
-            foreach (double sp in new[] { 0.0, 0.10 })
-                foreach (double sm in new[] { 0.20, 0.28, 0.36 })
+            // the current pair runs first, so there is always a result to keep and a measured pass to plan the rest with
+            foreach (var pair in new[] { 0.0, 0.10 }.SelectMany(a => new[] { 0.20, 0.28, 0.36 }.Select(b2 => Tuple.Create(a, b2))).OrderBy(x => Math.Abs(x.Item1 - keepP) < 1e-9 && Math.Abs(x.Item2 - keepM) < 1e-9 ? 0 : 1).ToList())
                 {
+                    double sp = pair.Item1, sm = pair.Item2;
+                    if (grid.Count > 0 && notToday(string.Format(U.IC, "shooting-night SD {0:0.00} with minutes SD {1:0.00}", sp, sm))) continue;
                     S.SigmaPlayer = sp; S.SigmaMin = sm;
                     log(string.Format(U.IC, "Backtest with player shooting-night SD {0:0.00}, minutes SD {1:0.00} ...", sp, sm));
-                    var preds = Run(from, to, S.BacktestSims, log);
+                    var preds = pass();
                     double b = PropBrier(preds);
                     log(string.Format(U.IC, "  -> player-prop Brier {0:0.00000}", b));
                     grid.Add(Tuple.Create(sp, sm, b, preds, GameRecs));
@@ -355,9 +374,10 @@ namespace NbaQuant
             foreach (double ms in new[] { 0.0, 0.5, 1.0 })
             {
                 if (Math.Abs(ms - keepMs) < 1e-9) { msNotes.Add(string.Format(U.IC, "{0:0.0}: {1:0.00000} (current)", ms, best.Item3)); continue; }
+                if (notToday(string.Format(U.IC, "matchup strength {0:0.0}", ms))) continue;
                 S.MatchupStrength = ms;
                 log(string.Format(U.IC, "Backtest with matchup strength {0:0.0} ...", ms));
-                double b = PropBrier(Run(from, to, S.BacktestSims, log));
+                double b = PropBrier(pass());
                 msNotes.Add(string.Format(U.IC, "{0:0.0}: {1:0.00000}", ms, b));
                 if (b < bestMsB * 0.998) { bestMsB = b; bestMs = ms; }
             }
@@ -373,18 +393,20 @@ namespace NbaQuant
                     return Tuple.Create(b(l.Where(p => string.CompareOrdinal(p.Date, cut) < 0)), b(l.Where(p => string.CompareOrdinal(p.Date, cut) >= 0)));
                 };
                 // season-trend switches from the data bank: each alternative must beat the current setting on both halves
-                var cur = halves(Run(from, to, S.BacktestSims, log));
-                foreach (var alt in new[] { Tuple.Create("HotStartWeight", S.HotStartWeight > 1 ? 1.0 : 3.0), Tuple.Create("MinRecency", S.MinRecency > 0 ? 0.0 : 0.25),
+                bool roomForSwitches = !late(); if (!roomForSwitches) skipped.Add("every season-trend switch");
+                var cur = roomForSwitches ? halves(pass()) : Tuple.Create(double.NaN, double.NaN);
+                if (roomForSwitches) foreach (var alt in new[] { Tuple.Create("HotStartWeight", S.HotStartWeight > 1 ? 1.0 : 3.0), Tuple.Create("MinRecency", S.MinRecency > 0 ? 0.0 : 0.25),
                     Tuple.Create("RatePriorMin", S.RatePriorMin > 150 ? 150.0 : 300.0), Tuple.Create("GammaOverride", S.GammaOverride > 0 ? 0.0 : 1.0),
                     // trend learning (2026-11-12): last-3-game minutes, and scoring / assist rates learned from the model's own misses
                     Tuple.Create("MinTrend", S.MinTrend > 0 ? 0.0 : 0.25), Tuple.Create("LearnPtsK", S.LearnPtsK > 0 ? 0.0 : 300.0), Tuple.Create("LearnAstK", S.LearnAstK > 0 ? 0.0 : 50.0),
                     // per-player spread (2026-11-14): lost on every period with 10-13 games per player; retested daily as samples grow
                     Tuple.Create("SpreadK", S.SpreadK > 0 ? 0.0 : 15.0) })
                 {
+                    if (notToday(alt.Item1 + " = " + alt.Item2.ToString(U.IC))) continue;
                     var fld = typeof(Settings).GetField(alt.Item1); double keepV = (double)fld.GetValue(S);
                     fld.SetValue(S, alt.Item2);
                     log(string.Format(U.IC, "Backtest with {0} = {1} ...", alt.Item1, alt.Item2));
-                    var res = halves(Run(from, to, S.BacktestSims, log));
+                    var res = halves(pass());
                     bool sw = res.Item1 < cur.Item1 && res.Item2 < cur.Item2;
                     var before = cur;   // printed below as the old score (it used to print the new score twice after a switch)
                     if (sw) cur = res; else fld.SetValue(S, keepV);
@@ -395,6 +417,8 @@ namespace NbaQuant
                 // judged on moneyline Brier, which it targets, and adopted only if that improves on both halves without hurting
                 // player props. The owner runs the model without market inputs (2026-10-31), so only the model-based form is tested.
                 S.TeamFormSource = "model";
+                if (late()) skipped.Add("team form, recent form and the totals shift");
+                else {
                 Func<List<Pred>, Tuple<double, double>> mlHalves = ps =>
                 {
                     var l = ps.Where(p => p.Kind == "ML" && !p.Void && !double.IsNaN(p.Y) && !double.IsNaN(p.P)).ToList();
@@ -403,15 +427,16 @@ namespace NbaQuant
                     return Tuple.Create(b(l.Where(p => string.CompareOrdinal(p.Date, cut) < 0)), b(l.Where(p => string.CompareOrdinal(p.Date, cut) >= 0)));
                 };
                 double keepW = S.TeamFormWeight, bestW = keepW;
-                var basePreds = Run(from, to, S.BacktestSims, log);
+                var basePreds = pass();
                 var baseMl = mlHalves(basePreds); var baseProp = halves(basePreds); var bestMl = baseMl; var bestPreds = basePreds;
                 var formNotes = new List<string> { string.Format(U.IC, "{0}: {1:0.00000} / {2:0.00000}", keepW, baseMl.Item1, baseMl.Item2) };
                 foreach (double w in new[] { 0.0, 0.5, 1.0 })
                 {
                     if (Math.Abs(w - keepW) < 1e-9) continue;
+                    if (notToday(string.Format(U.IC, "team-form weight {0}", w))) continue;
                     S.TeamFormWeight = w;
                     log(string.Format(U.IC, "Backtest with team-form weight {0} ...", w));
-                    var ps = Run(from, to, S.BacktestSims, log); var ml = mlHalves(ps); var pr = halves(ps);
+                    var ps = pass(); var ml = mlHalves(ps); var pr = halves(ps);
                     formNotes.Add(string.Format(U.IC, "{0}: {1:0.00000} / {2:0.00000} (props {3:0.00000} / {4:0.00000})", w, ml.Item1, ml.Item2, pr.Item1, pr.Item2));
                     if (ml.Item1 < bestMl.Item1 && ml.Item2 < bestMl.Item2 && pr.Item1 <= baseProp.Item1 + 0.0002 && pr.Item2 <= baseProp.Item2 + 0.0002) { bestW = w; bestMl = ml; bestPreds = ps; }
                 }
@@ -422,14 +447,17 @@ namespace NbaQuant
                 // starts off; adopted only if moneyline Brier improves on both halves without hurting player props
                 {
                     double keepR = S.RecentFormWeight, altR = keepR > 0 ? 0 : 0.2;
+                    if (!notToday(string.Format(U.IC, "recent-form weight {0}", altR)))
+                    {
                     var refMl = bestMl; var refProp = halves(bestPreds);
                     S.RecentFormWeight = altR;
                     log(string.Format(U.IC, "Backtest with recent-form weight {0} ...", altR));
-                    var rps = Run(from, to, S.BacktestSims, log); var rml = mlHalves(rps); var rpr = halves(rps);
+                    var rps = pass(); var rml = mlHalves(rps); var rpr = halves(rps);
                     bool useR = rml.Item1 < refMl.Item1 && rml.Item2 < refMl.Item2 && rpr.Item1 <= refProp.Item1 + 0.0002 && rpr.Item2 <= refProp.Item2 + 0.0002;
                     if (!useR) S.RecentFormWeight = keepR;
                     slopeNote += string.Format(U.IC, "\nRecent form (half-life {0} games) {1} vs {2}: moneyline Brier earlier half {3:0.00000} vs {4:0.00000}, later half {5:0.00000} vs {6:0.00000}. Using {7}.",
                         S.RecentFormHalfLife, keepR, altR, refMl.Item1, rml.Item1, refMl.Item2, rml.Item2, S.RecentFormWeight);
+                    }
                 }
                 // totals learning (2026-11-27): judged on over/under Brier; the alternative must win on both halves of the dates
                 Func<List<Pred>, Tuple<double, double>> totHalves = ps =>
@@ -442,12 +470,18 @@ namespace NbaQuant
                 };
                 double keepT = S.TotalLearnK, altT = keepT > 0 ? 0 : 20;
                 var baseT = totHalves(basePreds);
+                if (!notToday(string.Format(U.IC, "TotalLearnK = {0}", altT)))
+                {
                 S.TotalLearnK = altT;
                 log(string.Format(U.IC, "Backtest with TotalLearnK = {0} ...", altT));
-                var altTot = totHalves(Run(from, to, S.BacktestSims, log));
+                var altTot = totHalves(pass());
                 if (!(altTot.Item1 < baseT.Item1 && altTot.Item2 < baseT.Item2)) S.TotalLearnK = keepT;
                 slopeNote += string.Format(U.IC, "\nTotalLearnK {0} vs {1}: over/under Brier earlier half {2:0.00000} vs {3:0.00000}, later half {4:0.00000} vs {5:0.00000}. Using {6}.", keepT, altT, baseT.Item1, altTot.Item1, baseT.Item2, altTot.Item2, S.TotalLearnK);
+                }
+                }
             }
+            slopeNote += string.Format(U.IC, "\nTime: {0:0} of {1:0} minutes, longest pass {2:0.0}.", clock.Elapsed.TotalMinutes, S.RecalBudgetMin, longest)
+                + (skipped.Count == 0 ? " Every alternative was tested." : string.Format(U.IC, " Not tested today to stay inside the budget (each alternative gets a turn every {0} days; current values kept): {1}.", Math.Max(1, every), string.Join("; ", skipped)));
             slopeNote += "\n" + FitDdCalibration(preds0);
             slopeNote += "\n" + FitPropCalibration(preds0);
             slopeNote += "\nMatchup strength (player-prop Brier): " + string.Join("; ", msNotes) + string.Format(U.IC, ". Using {0:0.0}.", bestMs);
@@ -457,7 +491,7 @@ namespace NbaQuant
 
             var sb = new StringBuilder();
             sb.AppendLine(string.Format(U.IC, "Walk-forward backtest {0:yyyy-MM-dd} to {1:yyyy-MM-dd}: {2} games, {3:N0} sims per game. Player data, minutes and rates use only games before each date; availability uses who actually dressed; market = DraftKings closing line (ESPN).", from, to, recs.Count, S.BacktestSims));
-            foreach (var x in grid) sb.AppendLine(string.Format(U.IC, "  player shooting-night SD {0:0.00}, minutes SD {1:0.00}: player-prop Brier {2:0.00000}{3}", x.Item1, x.Item2, x.Item3, x == best ? "  <- selected" : ""));
+            foreach (var x in grid.OrderBy(x => x.Item1).ThenBy(x => x.Item2)) sb.AppendLine(string.Format(U.IC, "  player shooting-night SD {0:0.00}, minutes SD {1:0.00}: player-prop Brier {2:0.00000}{3}", x.Item1, x.Item2, x.Item3, x == best ? "  <- selected" : ""));
             sb.AppendLine(string.Format(U.IC, "Selected vs previous setting: Brier {0:0.00000} vs {1:0.00000} ({2:+0.0%;-0.0%} change).", best.Item3, baseline.Item3, (best.Item3 - baseline.Item3) / baseline.Item3));
             if (recs.Count > 0)
             {
