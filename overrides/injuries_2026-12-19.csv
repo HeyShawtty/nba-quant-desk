@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/19/26 5:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/19/26 6:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 POR,Jrue Holiday,AVAIL,1,Official: Available (Injury/Illness - Left Shoulder Strain)
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
@@ -16,7 +16,7 @@ CHA,Liam McNeeley,OUT,0,Official: Out (G League - On Assignment)
 CHA,Brandon Miller,AVAIL,1,Official: Available
 CHA,Hannes Steinbach,OUT,0,Official: Out (G League - On Assignment)
 ORL,Paolo Banchero,OUT,0,Official: Out
-ORL,Wendell Carter Jr.,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
+ORL,Wendell Carter Jr.,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
 ORL,Jonathan Isaac,OUT,0,Official: Out
 ORL,Izaiyah Nelson,OUT,0,Official: Out
 ORL,Noah Penda,OUT,0,Official: Out
@@ -29,13 +29,13 @@ ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
 ATL,Aaron Wiggins,OUT,0,Official: Out
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
-CHI,Noa Essengue,Q,0.5,Official: Questionable (Injury/Illness - Left Pelvic Contusion)
+CHI,Noa Essengue,OUT,0,Official: Out (Injury/Illness - Left Pelvic Contusion)
 CHI,Josh Giddey,Q,0.9,Official: Probable
-CHI,Tre Jones,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+CHI,Tre Jones,Q,0.9,Official: Probable (Injury/Illness - Illness)
 CHI,Drew Peterson,OUT,0,Official: Out (G League - On Assignment)
-CHI,Norman Powell,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+CHI,Norman Powell,Q,0.9,Official: Probable (Injury/Illness - Illness)
 CHI,Jaylin Sellers,OUT,0,Official: Out (G League - On Assignment)
-CHI,Jalen Smith,Q,0.25,Official: Doubtful
+CHI,Jalen Smith,OUT,0,Official: Out
 CHI,Patrick Williams,Q,0.9,Official: Probable (Injury/Illness - Right Hamstring Strain)
 CHI,Caleb Wilson,OUT,0,Official: Out
 DAL,Tarik Biberovic,OUT,0,Official: Out (Injury/Illness - Right Heel Bursitis)
