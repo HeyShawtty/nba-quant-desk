@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/20/26 3:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/20/26 3:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 WSH,Justin Champagnie,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
 WSH,Anthony Davis,AVAIL,1,Official: Available
@@ -26,15 +26,16 @@ TOR,Jakob Poeltl,OUT,0,Official: Out (Injury/Illness - Right Oblique Strain)
 TOR,Jamal Shead,AVAIL,1,Official: Available (Injury/Illness - Illness)
 PHX,Dillon Brooks,OUT,0,Official: Out (Injury/Illness - Left Knee Soreness)
 PHX,Collin Gillespie,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
-PHX,Luke Kennard,Q,0.5,Official: Questionable
+PHX,Luke Kennard,AVAIL,1,Official: Available
 PHX,Koa Peat,OUT,0,Official: Out
+PHX,Drew Timme,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 MEM,Cameron Boozer,OUT,0,Official: Out
 MEM,GG Jackson,OUT,0,Official: Out
 MEM,Ty Jerome,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Karim Lopez,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Quinten Post,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
-MEM,Olivier-Maxence Prosper,Q,0.5,Official: Questionable (Injury/Illness - Head Injury)
+MEM,Olivier-Maxence Prosper,AVAIL,1,Official: Available (Injury/Illness - Head Injury)
 MEM,Richie Saunders,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 SAC,Alex Karaban,OUT,0,Official: Out (G League - On Assignment)
 SAC,Jonathan Mogbo,OUT,0,Official: Out (G League - Two-Way)
@@ -67,7 +68,7 @@ ATL,Jalen Johnson,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
-ATL,Aaron Wiggins,OUT,0,Official: Out
+ATL,Aaron Wiggins,OUT,0,Official: Out (Injury/Illness - Left Achilles Tendinitis)
 SA,Maliq Brown,OUT,0,Official: Out (G League - Two-Way)
 SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SA,Tobias Harris,OUT,0,Official: Out
@@ -113,7 +114,7 @@ IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
 IND,Braden Smith,Q,0.5,Official: Questionable (Injury/Illness - Right Shoulder Strain)
 LAC,Bradley Beal,OUT,0,Official: Out
 LAC,Aaron Gordon,OUT,0,Official: Out
-LAC,Brandon Ingram,Q,0.5,Official: Questionable (Injury/Illness - Head Contusion)
-LAC,Isaiah Jackson,Q,0.5,Official: Questionable (Injury/Illness - Head Contusion)
+LAC,Brandon Ingram,Q,0.9,Official: Probable (Injury/Illness - Head Contusion)
+LAC,Isaiah Jackson,Q,0.9,Official: Probable (Injury/Illness - Head Contusion)
 LAC,Jordan Miller,OUT,0,Official: Out
-LAC,Yanic Konan Niederhauser,Q,0.5,Official: Questionable (Injury/Illness - Right Toe Injury)
+LAC,Yanic Konan Niederhauser,OUT,0,Official: Out
