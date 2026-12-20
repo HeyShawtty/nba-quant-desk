@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/20/26 2:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/20/26 3:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 WSH,Justin Champagnie,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
 WSH,Anthony Davis,AVAIL,1,Official: Available
@@ -24,7 +24,7 @@ TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain
 TOR,Kawhi Leonard,OUT,0,Official: Out (Injury/Illness - Left Knee Surgery)
 TOR,Jakob Poeltl,OUT,0,Official: Out (Injury/Illness - Right Oblique Strain)
 TOR,Jamal Shead,AVAIL,1,Official: Available (Injury/Illness - Illness)
-PHX,Dillon Brooks,Q,0.25,Official: Doubtful (Injury/Illness - Left Knee Soreness)
+PHX,Dillon Brooks,OUT,0,Official: Out (Injury/Illness - Left Knee Soreness)
 PHX,Collin Gillespie,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 PHX,Luke Kennard,Q,0.5,Official: Questionable
 PHX,Koa Peat,OUT,0,Official: Out
