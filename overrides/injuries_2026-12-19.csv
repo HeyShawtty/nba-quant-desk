@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/19/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/19/26 8:15 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 POR,Jrue Holiday,AVAIL,1,Official: Available (Injury/Illness - Left Shoulder Strain)
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
@@ -49,8 +49,8 @@ DAL,P.J. Washington,OUT,0,Official: Out
 LAL,Luka Doncic,OUT,0,Official: Out (Injury/Illness - Right Calf Contusion)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Bronny James,OUT,0,Official: Out (Injury/Illness - Illness)
-LAL,Adou Thiero,Q,0.5,Official: Questionable (Injury/Illness - Left Orbital Contusion)
-LAL,Matisse Thybulle,Q,0.5,Official: Questionable
+LAL,Adou Thiero,OUT,0,Official: Out (Injury/Illness - Left Orbital Contusion)
+LAL,Matisse Thybulle,OUT,0,Official: Out
 DEN,Trevon Brazile,OUT,0,Official: Out (Injury/Illness - Right Thumb Sprain)
 DEN,Kris Dunn,AVAIL,1,Official: Available (Trade Pending)
 DEN,Rui Hachimura,AVAIL,1,Official: Available (Trade Pending)
