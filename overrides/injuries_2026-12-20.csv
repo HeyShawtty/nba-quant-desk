@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/20/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/20/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 WSH,Justin Champagnie,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
 WSH,Anthony Davis,AVAIL,1,Official: Available
@@ -84,25 +84,25 @@ NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
 NO,Trendon Watford,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 DET,Cade Cunningham,OUT,0,Official: Out
 DET,Jalen Duren,OUT,0,Official: Out
-DET,Javonte Green,Q,0.5,Official: Questionable (Injury/Illness - Left Adductor Strain)
+DET,Javonte Green,AVAIL,1,Official: Available (Injury/Illness - Left Adductor Strain)
 DET,Isaac Jones,OUT,0,Official: Out (G League - Two-Way)
 DET,Ugonna Onyenso,OUT,0,Official: Out (G League - Two-Way)
 DET,Taurean Prince,OUT,0,Official: Out
-DET,Paul Reed,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Sprain)
+DET,Paul Reed,AVAIL,1,Official: Available (Injury/Illness - Right Ankle Sprain)
 BOS,Devin Carter,OUT,0,Official: Out (G League - Two-Way)
 BOS,Christopher Cenac Jr.,OUT,0,Official: Out (G League - On Assignment)
 BOS,Dillon Mitchell,OUT,0,Official: Out (G League - Two-Way)
 BOS,Neemias Queta,OUT,0,Official: Out
 BOS,Amari Williams,AVAIL,1,Official: Available (G League - Two-Way)
 GS,Jimmy Butler III,OUT,0,Official: Out
-GS,Stephen Curry,Q,0.5,Official: Questionable
+GS,Stephen Curry,AVAIL,1,Official: Available
 GS,Draymond Green,OUT,0,Official: Out
-GS,De'Anthony Melton,Q,0.5,Official: Questionable
+GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
-GS,Gui Santos,Q,0.9,Official: Probable (Injury/Illness - Right Pelvic Contusion)
+GS,Gui Santos,AVAIL,1,Official: Available (Injury/Illness - Right Pelvic Contusion)
 MIL,Nate Ament,OUT,0,Official: Out (Injury/Illness - Lumbar Spine Spasm)
-MIL,Tyler Herro,Q,0.5,Official: Questionable (Injury/Illness - Lumbar Spine Spasm)
+MIL,Tyler Herro,OUT,0,Official: Out (Injury/Illness - Lumbar Spine Spasm)
 MIL,Jaime Jaquez Jr.,OUT,0,Official: Out (Injury/Illness - Left Ankle Synovitis)
 MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
 MIL,Caris LeVert,OUT,0,Official: Out
