@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/20/26 8:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/20/26 9:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 WSH,Justin Champagnie,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
 WSH,Anthony Davis,AVAIL,1,Official: Available
@@ -108,14 +108,14 @@ MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
 MIL,Caris LeVert,OUT,0,Official: Out
 MIL,Bogoljub Markovic,OUT,0,Official: Out (G League - On Assignment)
 MIL,Myles Turner,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
-IND,Johnny Furphy,Q,0.5,Official: Questionable
+IND,Johnny Furphy,AVAIL,1,Official: Available
 IND,Tyrese Haliburton,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 IND,Quenton Jackson,OUT,0,Official: Out
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
-IND,Braden Smith,Q,0.5,Official: Questionable (Injury/Illness - Right Shoulder Strain)
+IND,Braden Smith,OUT,0,Official: Out (G League - Two-Way)
 LAC,Bradley Beal,OUT,0,Official: Out
 LAC,Aaron Gordon,OUT,0,Official: Out
-LAC,Brandon Ingram,Q,0.9,Official: Probable (Injury/Illness - Head Contusion)
-LAC,Isaiah Jackson,Q,0.9,Official: Probable (Injury/Illness - Head Contusion)
+LAC,Brandon Ingram,AVAIL,1,Official: Available (Injury/Illness - Head Contusion)
+LAC,Isaiah Jackson,AVAIL,1,Official: Available (Injury/Illness - Head Contusion)
 LAC,Jordan Miller,OUT,0,Official: Out
 LAC,Yanic Konan Niederhauser,OUT,0,Official: Out
