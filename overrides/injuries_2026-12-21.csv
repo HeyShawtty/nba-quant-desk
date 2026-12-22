@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/21/26 7:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/21/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 NY,Jalen Brunson,OUT,0,Official: Out (Injury/Illness - Left Wrist Soreness)
 NY,Jordan Clarkson,OUT,0,Official: Out (Injury/Illness - Right Plantar Fasciitis)
@@ -57,21 +57,22 @@ BKN,Drake Powell,OUT,0,Official: Out (G League - On Assignment)
 BKN,Ben Saraf,OUT,0,Official: Out (G League - On Assignment)
 BKN,Day'Ron Sharpe,OUT,0,Official: Out
 BKN,Nolan Traore,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
-MEM,Cameron Boozer,Q,0.5,Official: Questionable
+MEM,Cameron Boozer,AVAIL,1,Official: Available
 MEM,GG Jackson,OUT,0,Official: Out
 MEM,Ty Jerome,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Karim Lopez,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+MEM,Jahmai Mashack,OUT,0,Official: Out (G League - Two-Way)
 MEM,Quinten Post,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MEM,Richie Saunders,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
-MEM,Isaiah Stewart,Q,0.5,Official: Questionable (Injury/Illness - Right Knee Soreness)
+MEM,Isaiah Stewart,AVAIL,1,Official: Available (Injury/Illness - Right Knee Soreness)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
 NO,Bennedict Mathurin,OUT,0,Official: Out (Injury/Illness - Left Plantar Fasciitis)
 NO,Karlo Matkovic,OUT,0,Official: Out (Injury/Illness - Left Achilles Tendinitis)
 NO,Jaron Pierre Jr.,OUT,0,Official: Out (G League - Two-Way)
-NO,Michael Porter Jr.,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+NO,Michael Porter Jr.,AVAIL,1,Official: Available (Injury/Illness - Illness)
 NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
-NO,Trendon Watford,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Sprain)
+NO,Trendon Watford,AVAIL,1,Official: Available (Injury/Illness - Right Ankle Sprain)
 MIL,Tyler Herro,OUT,0,Official: Out (Injury/Illness - Lumbar Spine Spasm)
 MIL,Jaime Jaquez Jr.,OUT,0,Official: Out (Injury/Illness - Left Ankle Synovitis)
 MIL,Kyle Kuzma,OUT,0,Official: Out
@@ -97,7 +98,7 @@ MIN,Terrence Shannon Jr,AVAIL,1,Official: Available (Injury/Illness - Left Wrist
 IND,Johnny Furphy,Q,0.5,Official: Questionable
 IND,Tyrese Haliburton,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 IND,Quenton Jackson,OUT,0,Official: Out
-IND,T.J. McConnell,Q,0.5,Official: Questionable
+IND,T.J. McConnell,Q,0.5,Official: Questionable (Injury/Illness - Left Hamstring Injury)
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
 IND,Braden Smith,OUT,0,Official: Out (Injury/Illness - Illness)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
