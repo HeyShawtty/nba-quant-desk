@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/21/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/21/26 7:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 NY,Jalen Brunson,OUT,0,Official: Out (Injury/Illness - Left Wrist Soreness)
 NY,Jordan Clarkson,OUT,0,Official: Out (Injury/Illness - Right Plantar Fasciitis)
@@ -51,7 +51,7 @@ POR,Shaedon Sharpe,OUT,0,Official: Out
 POR,John Tonje,OUT,0,Official: Out (G League - Two-Way)
 POR,Chris Youngblood,OUT,0,Official: Out (G League - Two-Way)
 BKN,Mikel Brown Jr.,OUT,0,Official: Out
-BKN,Egor Demin,Q,0.9,Official: Probable (Injury/Illness - Right Hip Contusion)
+BKN,Egor Demin,AVAIL,1,Official: Available (Injury/Illness - Right Hip Contusion)
 BKN,Trey Murphy III,OUT,0,Official: Out
 BKN,Drake Powell,OUT,0,Official: Out (G League - On Assignment)
 BKN,Ben Saraf,OUT,0,Official: Out (G League - On Assignment)
@@ -84,8 +84,9 @@ SA,Jayden Quaintance,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 SA,Devin Vassell,OUT,0,Official: Out (Injury/Illness - Right Hip Tightness)
 SA,Victor Wembanyama,OUT,0,Official: Out (Rest)
 PHX,Dillon Brooks,OUT,0,Official: Out
-PHX,Collin Gillespie,Q,0.25,Official: Doubtful (Injury/Illness - Right Ankle Sprain)
+PHX,Collin Gillespie,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 PHX,Koa Peat,OUT,0,Official: Out
+PHX,Drew Timme,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
 MIN,Donte DiVincenzo,OUT,0,Official: Out
