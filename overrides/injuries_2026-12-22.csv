@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/22/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/22/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 TOR,Scottie Barnes,OUT,0,Official: Out (Injury/Illness - Right Knee Strain)
 TOR,Jaden Bradley,OUT,0,Official: Out (G League - On Assignment)
@@ -11,7 +11,7 @@ WSH,Tre Johnson,AVAIL,1,Official: Available
 WSH,Will Riley,AVAIL,1,Official: Available (Injury/Illness - Right Toe Soreness)
 WSH,Tristan Vukcevic,OUT,0,Official: Out (Injury/Illness - Left Hip Impingement)
 WSH,Jamir Watkins,OUT,0,Official: Out
-DET,John Collins,Q,0.5,Official: Questionable
+DET,John Collins,AVAIL,1,Official: Available
 DET,Cade Cunningham,OUT,0,Official: Out
 DET,Jalen Duren,OUT,0,Official: Out
 DET,Isaac Jones,OUT,0,Official: Out (G League - Two-Way)
