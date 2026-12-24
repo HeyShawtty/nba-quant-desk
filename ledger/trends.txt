@@ -1,4 +1,4 @@
-SEASON TRENDS through 2026-12-23: 452 games. Home teams 227-225. DraftKings favorites won 298 of 452 and covered 213. Overs 219, unders 233 (average total 225.2 vs DraftKings 225.8). 89 games decided by 20+, 105 by 5 or fewer, 47 comebacks from 15+ down. Back-to-backs 68-76.
+SEASON TRENDS through 2026-12-23: 453 games. Home teams 228-225. DraftKings favorites won 298 of 453 and covered 213. Overs 219, unders 234 (average total 225.1 vs DraftKings 225.8). 89 games decided by 20+, 106 by 5 or fewer, 47 comebacks from 15+ down. Back-to-backs 68-77.
 
 TEAMS (record | last 5 | margin season / last 5 / before | ATS | O-U | trajectory | notes)
   ATL   18-11 | L5 3-2 | +2.8 / +2.8 / +2.8 | ATS 14-15 | O-U 15-14 | steady | 1st quarters -4.3 per game
@@ -10,10 +10,10 @@ TEAMS (record | last 5 | margin season / last 5 / before | ATS | O-U | trajector
   DAL   18-11 | L5 4-1 | +2.5 / +8.0 / +1.3 | ATS 18-11 | O-U 13-16 | steady
   DEN   16-12 | L5 3-2 | +1.2 / +10.8 / -0.8 | ATS 12-16 | O-U 11-17 | rising | last 5 margin +10.8 vs -0.8 before
   DET   17-13 | L5 2-3 | +2.9 / -4.6 / +4.4 | ATS 17-13 | O-U 17-13 | steady | over 7 straight
-  GS    15-14 | L5 1-4 | -0.3 / -5.4 / +0.7 | ATS 13-16 | O-U 14-15 | steady | 1st quarters -3.9 per game
+  GS    15-15 | L5 1-4 | -0.5 / -5.2 / +0.4 | ATS 13-17 | O-U 14-16 | steady | 1st quarters -4.0 per game
   HOU   22-8 | L5 3-2 | +9.2 / +11.4 / +8.8 | ATS 17-13 | O-U 18-12 | steady
   IND   13-17 | L5 3-2 | +1.1 / +10.2 / -0.8 | ATS 18-12 | O-U 13-17 | rising | last 5 margin +10.2 vs -0.8 before
-  LAC   5-23 | L5 0-5 | -7.9 / -17.0 / -6.0 | ATS 14-14 | O-U 13-15 | falling | lost 8 straight; failed to cover 4 straight; last 5 margin -17.0 vs -6.0 before
+  LAC   6-23 | L5 1-4 | -7.5 / -15.0 / -5.9 | ATS 15-14 | O-U 13-16 | steady
   LAL   23-7 | L5 4-1 | +4.7 / +1.0 / +5.5 | ATS 19-11 | O-U 17-13 | steady | 1st quarters +3.8 per game
   MEM   21-11 | L5 3-2 | +6.8 / +4.0 / +7.3 | ATS 21-11 | O-U 15-17 | steady
   MIA   20-10 | L5 3-2 | +1.7 / -2.2 / +2.5 | ATS 12-18 | O-U 15-15 | steady | 1st quarters +4.3 per game
@@ -73,24 +73,24 @@ PLAYERS MOVING (last 5 vs the games before; z = how far outside his usual game-t
   Jalen Green              NO    rising   pts 13.2 -> 18.2 (z +1.7), min 27.6 -> 32.8 minutes up
   Derrick White            BOS   rising   pts 13.1 -> 17.4 (z +1.7), min 30.2 -> 33.6 
   Kyrie Irving             DAL   falling  pts 21.3 -> 13.8 (z -1.7), min 30.9 -> 30.2 
+  Brandin Podziemski       GS    rising   pts 16.3 -> 21.6 (z +1.7), min 33 -> 34.4 
   Isaiah Hartenstein       OKC   rising   pts 7.7 -> 12.6 (z +1.7), min 26.4 -> 31 minutes up | double-double in 3 straight
   Ace Bailey               UTAH  rising   pts 14 -> 19 (z +1.7), min 30.5 -> 31.6 
   Tari Eason               HOU   rising   pts 10.1 -> 14.2 (z +1.7), min 23.5 -> 27.8 minutes up
   Tyrese Proctor           CLE   falling  pts 8.1 -> 2.8 (z -1.7), min 20.1 -> 12.2 minutes down
+  Brandon Ingram           LAC   falling  pts 18.8 -> 11.2 (z -1.7), min 32.8 -> 25 minutes down
   Michael Porter Jr.       NO    falling  pts 20.3 -> 14.6 (z -1.6), min 33.8 -> 30.2 
   Cam Spencer              MEM   rising   pts 13.3 -> 18.2 (z +1.6), min 25.1 -> 32.2 minutes up
   Rudy Gobert              MIN   rising   pts 8.8 -> 12.6 (z +1.6), min 30.1 -> 34  | double-double in 3 straight
   Mikel Brown Jr.          BKN   rising   pts 13.8 -> 19 (z +1.6), min 25.4 -> 32.4 minutes up
-  Moussa Diabate           CHA   falling  pts 10.6 -> 7 (z -1.6), min 30.8 -> 24.8 minutes down
-  Jaylon Tyson             CLE   falling  pts 8 -> 3.4 (z -1.5), min 24 -> 19.4 minutes down
 
 CARRY-OVER (share of a last-5 swing that showed up in the next game; 0 = noise, 1 = new normal)
-  PTS          0.16  (n=5120)
-  MIN          0.63  (n=5120)
-  REB          0.17  (n=5120)
-  AST          0.14  (n=5120)
-  3PM          0.10  (n=5120)
-  TEAM MARGIN  0.12  (n=664)
+  PTS          0.16  (n=5137)
+  MIN          0.63  (n=5137)
+  REB          0.17  (n=5137)
+  AST          0.13  (n=5137)
+  3PM          0.10  (n=5137)
+  TEAM MARGIN  0.11  (n=666)
 
 ABSENCES: with vs without a regular (t = size of the change against normal game-to-game swing)
   MIN Anthony Edwards (33.8 min, 33.2 pts): played 4, missed 27, out the last 27. Team 3-1 (+17.0) with, 18-9 (+5.6) without: leaning.
@@ -177,13 +177,6 @@ ABSENCES: with vs without a regular (t = size of the change against normal game-
       Gary Trent Jr.           pts 4.4 -> 11.5 (+7.1), min 13.2 -> 15.8, shots 5.5 -> 8.9, ast 0.4 -> 0.8 | games 8/6 | t +1.7 | leaning
       Ousmane Dieng            pts 4.3 -> 7.2 (+3.0), min 13.3 -> 21.8, shots 3.8 -> 7, ast 1.5 -> 4.5 | games 10/12 | t +1.4 | leaning
       Tyler Herro              pts 22.1 -> 18.8 (-3.3), min 31.4 -> 32, shots 18.6 -> 17, ast 4.5 -> 4.8 | games 17/9 | t -0.9 | noise so far
-  GS Stephen Curry (28.2 min, 28.9 pts): played 16, missed 13, out the last 1. Team 11-5 (+8.3) with, 4-9 (-11.0) without: worth noticing.
-      Georges Niang            pts 7.3 -> 5.1 (-2.2), min 19.6 -> 15.8, shots 6.5 -> 7, ast 1.6 -> 1.2 | games 16/13 | t -1.5 | noise so far
-      Will Richard             pts 4.8 -> 7.6 (+2.8), min 14.8 -> 21.8, shots 3.7 -> 6.6, ast 0.8 -> 1.4 | games 13/13 | t +1.3 | leaning
-      Gui Santos               pts 7.2 -> 10.1 (+2.9), min 21.4 -> 20.1, shots 6.5 -> 8.3, ast 2.2 -> 2.1 | games 13/13 | t +1.3 | leaning
-      De'Anthony Melton        pts 8.5 -> 11.8 (+3.4), min 21.9 -> 24.8, shots 7.8 -> 10.4, ast 2.2 -> 4.4 | games 13/11 | t +1.1 | noise so far
-      Brandon Williams         pts 9.9 -> 12 (+2.1), min 15.1 -> 17.5, shots 9.2 -> 11.2, ast 1.6 -> 3 | games 14/8 | t +0.9 | noise so far
-      Gary Payton II           pts 5.8 -> 4.7 (-1.2), min 14.1 -> 15.1, shots 5.2 -> 4.4, ast 1.2 -> 0.8 | games 13/13 | t -0.7 | noise so far
   POR Damian Lillard (30 min, 20.9 pts): played 18, missed 12, out the last 12. Team 12-6 (+6.4) with, 5-7 (-3.3) without: worth noticing.
       Toumani Camara           pts 11.6 -> 17 (+5.4), min 30 -> 35.4, shots 10 -> 14, ast 1.5 -> 1.6 | games 18/12 | t +2.3 | worth noticing
       Scoot Henderson          pts 9.9 -> 14.2 (+4.3), min 23.2 -> 29.6, shots 10.5 -> 13.6, ast 1.5 -> 3 | games 18/12 | t +1.8 | leaning
@@ -247,13 +240,6 @@ ABSENCES: with vs without a regular (t = size of the change against normal game-
       Devin Vassell            pts 11.9 -> 12.6 (+0.7), min 31.1 -> 33, shots 10.9 -> 10.8, ast 3.1 -> 2.4 | games 23/7 | t +0.3 | noise so far
       Stephon Castle           pts 17.6 -> 18.2 (+0.7), min 30.9 -> 34, shots 15.7 -> 17.6, ast 6.4 -> 8.1 | games 24/8 | t +0.3 | noise so far
       Dylan Harper             pts 18.9 -> 19.5 (+0.6), min 30 -> 32.8, shots 15.5 -> 19, ast 4.2 -> 5.7 | games 20/6 | t +0.2 | noise so far
-  GS Draymond Green (26 min, 4.1 pts): played 21, missed 8, out the last 3. Team 11-10 (-1.0) with, 4-4 (+1.5) without: noise so far.
-      Al Horford               pts 3.4 -> 6.7 (+3.2), min 15.3 -> 20.3, shots 4.4 -> 5.8, ast 1.7 -> 2.5 | games 19/6 | t +2.0 | leaning
-      De'Anthony Melton        pts 8.8 -> 16.2 (+7.5), min 22.7 -> 26, shots 8.5 -> 11.3, ast 3 -> 4 | games 20/4 | t +1.8 | leaning
-      Will Richard             pts 5.3 -> 8.7 (+3.4), min 17.1 -> 21.7, shots 4.8 -> 6.1, ast 1.2 -> 0.9 | games 19/7 | t +1.5 | leaning
-      Charles Bassey           pts 8.8 -> 11.5 (+2.7), min 16.7 -> 23.2, shots 6.8 -> 8.2, ast 0.9 -> 1.9 | games 19/8 | t +1.4 | leaning
-      Brandin Podziemski       pts 16.2 -> 19.6 (+3.4), min 32.6 -> 34.7, shots 13.5 -> 13.5, ast 3.5 -> 5.9 | games 20/7 | t +1.3 | noise so far
-      Yaxel Lendeborg          pts 17.6 -> 21.4 (+3.8), min 31.3 -> 33.5, shots 16.5 -> 17.1, ast 3.2 -> 6.4 | games 21/8 | t +1.1 | noise so far
   MIN Terrence Shannon Jr. (24.7 min, 13.7 pts): played 23, missed 8, out the last 1. Team 15-8 (+8.1) with, 6-2 (+4.2) without: noise so far.
       LaMelo Ball              pts 17.2 -> 23.7 (+6.5), min 28.1 -> 33, shots 16.7 -> 19.2, ast 5.8 -> 8.1 | games 17/7 | t +1.8 | leaning
       Joan Beringer            pts 5.9 -> 2 (-3.9), min 18.9 -> 10.5, shots 4.4 -> 2, ast 0.6 -> 0.5 | games 21/4 | t -1.4 | leaning
@@ -296,6 +282,13 @@ ABSENCES: with vs without a regular (t = size of the change against normal game-
       Jared McCain             pts 14.8 -> 19 (+4.2), min 28.4 -> 31.4, shots 13.2 -> 15.5, ast 1.7 -> 2.2 | games 25/5 | t +1.4 | leaning
       Micah Peavy              pts 3.4 -> 0 (-3.4), min 17.2 -> 8, shots 4.2 -> 1, ast 0.5 -> 0 | games 17/2 | t -1.4 | leaning
       Aday Mara                pts 11 -> 14.8 (+3.9), min 23.4 -> 27.8, shots 8.8 -> 11.2, ast 2 -> 3.4 | games 20/5 | t +1.3 | leaning
+  GS De'Anthony Melton (23.2 min, 10 pts): played 24, missed 6, out the last 5. Team 13-11 (-0.6) with, 2-4 (-0.2) without: noise so far.
+      Brandin Podziemski       pts 16 -> 21.8 (+5.8), min 33 -> 34.2, shots 13.5 -> 14.7, ast 3.7 -> 5 | games 22/6 | t +2.0 | worth noticing
+      Gui Santos               pts 7.6 -> 11 (+3.4), min 19.6 -> 25, shots 6.9 -> 8.3, ast 1.9 -> 3 | games 21/6 | t +1.3 | noise so far
+      Draymond Green           pts 4.4 -> 2 (-2.3), min 26 -> 28, shots 4.3 -> 5, ast 6 -> 6.5 | games 20/2 | t -1.3 | noise so far
+      Gary Payton II           pts 4.8 -> 6.8 (+2.1), min 13.9 -> 16.7, shots 4.3 -> 6.8, ast 0.8 -> 2 | games 21/6 | t +1.1 | noise so far
+      Al Horford               pts 3.7 -> 5.6 (+1.9), min 16 -> 18, shots 4.7 -> 5, ast 1.8 -> 2 | games 21/5 | t +1.1 | noise so far
+      Yaxel Lendeborg          pts 19 -> 15.7 (-3.3), min 32 -> 32, shots 16.8 -> 15.6, ast 3.8 -> 6 | games 24/6 | t -0.9 | noise so far
   CHI Jalen Smith (25.5 min, 12.8 pts): played 24, missed 6, out the last 3. Team 10-14 (-4.4) with, 3-3 (+2.5) without: noise so far.
       Patrick Williams         pts 5.7 -> 9.6 (+3.9), min 19.6 -> 21.8, shots 5.1 -> 8, ast 1.5 -> 1.4 | games 17/5 | t +2.0 | leaning
       Josh Giddey              pts 11.2 -> 7.2 (-4.1), min 28.9 -> 27.5, shots 10.8 -> 9.6, ast 9.2 -> 7.7 | games 22/6 | t -1.6 | leaning
@@ -310,13 +303,6 @@ ABSENCES: with vs without a regular (t = size of the change against normal game-
       Luke Kennard             pts 7.3 -> 4.7 (-2.6), min 17.2 -> 15, shots 5.8 -> 5.3, ast 1.5 -> 1 | games 21/3 | t -0.9 | noise so far
       Ryan Dunn                pts 4.2 -> 3.8 (-0.4), min 15.7 -> 19.8, shots 3.7 -> 3.2, ast 1.1 -> 1 | games 25/5 | t -0.3 | noise so far
       Khaman Maluach           pts 7.6 -> 7.8 (+0.2), min 19.6 -> 22.8, shots 5.8 -> 5.3, ast 0.9 -> 0.6 | games 25/5 | t +0.1 | noise so far
-  GS De'Anthony Melton (23.2 min, 10 pts): played 24, missed 5, out the last 4. Team 13-11 (-0.6) with, 2-3 (+0.8) without: noise so far.
-      Gui Santos               pts 7.6 -> 12.8 (+5.2), min 19.6 -> 25.4, shots 6.9 -> 9.4, ast 1.9 -> 3.2 | games 21/5 | t +1.9 | leaning
-      Brandin Podziemski       pts 16 -> 21.4 (+5.4), min 33 -> 33.6, shots 13.5 -> 14, ast 3.7 -> 5.8 | games 22/5 | t +1.7 | leaning
-      Al Horford               pts 3.7 -> 7 (+3.3), min 16 -> 19.2, shots 4.7 -> 5.2, ast 1.8 -> 2.5 | games 21/4 | t +1.7 | leaning
-      Gary Payton II           pts 4.8 -> 7.4 (+2.6), min 13.9 -> 17.4, shots 4.3 -> 7.2, ast 0.8 -> 2.2 | games 21/5 | t +1.3 | noise so far
-      Stephen Curry            pts 29.9 -> 24.3 (-5.6), min 27.6 -> 30.7, shots 20.2 -> 17.1, ast 3.6 -> 6.3 | games 13/3 | t -0.8 | noise so far
-      Georges Niang            pts 6.5 -> 5.2 (-1.3), min 18.2 -> 16.8, shots 6.6 -> 7.4, ast 1.2 -> 2.6 | games 24/5 | t -0.7 | noise so far
   TOR Jakob Poeltl (25.9 min, 10.6 pts): played 25, missed 5, out the last 3. Team 10-15 (+0.3) with, 2-3 (-8.2) without: leaning.
       Collin Murray-Boyles     pts 10.3 -> 15.6 (+5.3), min 23.7 -> 27.8, shots 8.7 -> 14.2, ast 1.9 -> 3 | games 19/5 | t +1.7 | leaning
       Allen Graves             pts 6.8 -> 2.4 (-4.4), min 20.6 -> 20, shots 6.1 -> 4.7, ast 0.7 -> 0.8 | games 25/5 | t -1.6 | leaning
@@ -373,6 +359,19 @@ ABSENCES: with vs without a regular (t = size of the change against normal game-
       Dejounte Murray          pts 9.4 -> 12 (+2.6), min 21.6 -> 26.7, shots 9.7 -> 12.9, ast 2.2 -> 4.3 | games 5/3 | t +0.6 | noise so far
       Miles Bridges            pts 14.9 -> 16.7 (+1.7), min 29.2 -> 34.3, shots 12.5 -> 13.4, ast 2.9 -> 0.7 | games 27/3 | t +0.5 | noise so far
       Jordan Goodwin           pts 7.6 -> 9 (+1.4), min 21.2 -> 22.7, shots 7.2 -> 6.9, ast 2.7 -> 2 | games 23/3 | t +0.5 | noise so far
+  NY Landry Shamet (28.4 min, 11.6 pts): played 27, missed 3, out the last 3. Team 15-12 (+3.0) with, 0-3 (-7.7) without: leaning.
+      Mikal Bridges            pts 10.9 -> 19.7 (+8.8), min 29.5 -> 37, shots 10.3 -> 16, ast 2.8 -> 4.3 | games 27/3 | t +1.9 | leaning
+      OG Anunoby               pts 16.6 -> 12.3 (-4.3), min 33.6 -> 32.7, shots 14.5 -> 12.4, ast 2.1 -> 2.7 | games 21/3 | t -1.6 | leaning
+      Jalen Brunson            pts 25.3 -> 28.5 (+3.2), min 35.1 -> 37.5, shots 23.7 -> 25.2, ast 6.1 -> 5.5 | games 27/2 | t +0.7 | noise so far
+      Karl-Anthony Towns       pts 21.2 -> 22.3 (+1.1), min 32.7 -> 35.7, shots 16.4 -> 14.5, ast 4 -> 4.3 | games 25/3 | t +0.3 | noise so far
+      Josh Hart                pts 8.2 -> 8.3 (+0.2), min 31.3 -> 36, shots 8.2 -> 9.3, ast 4.5 -> 7 | games 22/3 | t +0.1 | noise so far
+  UTAH Lauri Markkanen (30.8 min, 18 pts): played 15, missed 16. Team 3-12 (-10.3) with, 5-11 (-1.9) without: leaning.
+      Darryn Peterson          pts 11.1 -> 18.8 (+7.7), min 29.5 -> 31.4, shots 12.1 -> 16.9, ast 3.9 -> 3.9 | games 11/16 | t +2.9 | worth noticing
+      Svi Mykhailiuk           pts 4.5 -> 9.5 (+5.0), min 18.3 -> 22.5, shots 5.1 -> 7.7, ast 1.3 -> 2.2 | games 14/12 | t +1.6 | leaning
+      Josh Green               pts 3.2 -> 4.9 (+1.8), min 15.3 -> 21.8, shots 3.1 -> 4.5, ast 0.5 -> 1.1 | games 6/14 | t +1.0 | noise so far
+      Brice Sensabaugh         pts 10.6 -> 13.6 (+3.0), min 18.4 -> 23.5, shots 8.9 -> 11.1, ast 1 -> 2.2 | games 15/16 | t +1.0 | noise so far
+      Josh Okogie              pts 3.1 -> 4.2 (+1.1), min 14.5 -> 17.8, shots 3.3 -> 4.8, ast 0.8 -> 1.2 | games 14/16 | t +0.9 | noise so far
+      Keyonte George           pts 19.2 -> 21.5 (+2.3), min 32.5 -> 35.6, shots 16.9 -> 18, ast 7.9 -> 6.2 | games 15/15 | t +0.8 | noise so far
 
 PERFECT SO FAR: lines reached in every game (8+ games)
   Karl-Anthony Towns       NY    10+ reb in all 28 (average 13.5, lowest 10)
@@ -405,7 +404,6 @@ PERFECT SO FAR: lines reached in every game (8+ games)
   Nikola Jokic             DEN   4+ ast in all 28 (average 8.9, lowest 4)
   Austin Reaves            LAL   15+ pts in all 24 (average 25.1, lowest 16)
   Tristan da Silva         ORL   1+ threes in all 27 (average 3.3, lowest 1)
-  Darius Garland           LAC   1+ threes in all 27 (average 2.3, lowest 1)
   Anthony Davis            WSH   4+ reb in all 26 (average 11.3, lowest 4)
   Luka Doncic              LAL   4+ ast in all 25 (average 7.8, lowest 4)
   Luka Doncic              LAL   1+ threes in all 25 (average 4.8, lowest 1)
@@ -414,15 +412,14 @@ PERFECT SO FAR: lines reached in every game (8+ games)
   Trey Murphy III          BKN   1+ threes in all 21 (average 2.7, lowest 1)
   Norman Powell            CHI   10+ pts in all 20 (average 21.2, lowest 12)
   Cameron Boozer           MEM   4+ reb in all 18 (average 8.8, lowest 5)
-  Stephen Curry            GS    1+ threes in all 16 (average 4.8, lowest 1)
+  Stephen Curry            GS    1+ threes in all 17 (average 4.8, lowest 1)
   Ja Morant                POR   10+ pts in all 14 (average 18.2, lowest 11)
-How perfect lines did in the next game, all season: 3PM 304/338 (89.9%); AST 97/105 (92.4%); PTS 525/556 (94.4%); REB 332/365 (91.0%)
+How perfect lines did in the next game, all season: 3PM 305/340 (89.7%); AST 97/105 (92.4%); PTS 525/556 (94.4%); REB 332/365 (91.0%)
 
 PERFECT TEAM RECORDS
   BOS: won 11 straight
   DET: over the DraftKings total in 7 straight
   LAC: 0-3 on a back-to-back
-  LAC: lost 8 straight
   MIL: lost 9 straight
   MIN: failed to cover in 5 straight
   NO: lost 6 straight
@@ -432,7 +429,6 @@ PERFECT TEAM RECORDS
   SA: under the DraftKings total in 5 straight
 
 THE MODEL'S PERFECT AND WINLESS RECORDS (live slates)
-  MIA: won all 13 times the model picked them
   model favorites at 90% to 100% won all 9
 
 REFEREES (5+ games, most fouls first)
@@ -469,14 +465,14 @@ REFEREES (5+ games, most fouls first)
   Eric Lewis             19 games: 43.4 fouls, 48.3 FTA, total 228.8, O-U 10-9, home 11-8, techs 27, ejections 1
   John Goble             19 games: 43.1 fouls, 47.9 FTA, total 224.5, O-U 10-9, home 10-9, techs 14, ejections 0
   Curtis Blair           20 games: 42.9 fouls, 50.5 FTA, total 225.5, O-U 9-11, home 9-11, techs 15, ejections 0
-  Kevin Cutler           20 games: 42.8 fouls, 51.6 FTA, total 225.4, O-U 11-9, home 10-10, techs 20, ejections 1
   Jason Goldenberg       21 games: 42.7 fouls, 50 FTA, total 224.6, O-U 9-12, home 7-14, techs 23, ejections 1
+  Kevin Cutler           21 games: 42.7 fouls, 51.3 FTA, total 225.2, O-U 11-10, home 11-10, techs 20, ejections 1
   Jenna Reneau           14 games: 42.6 fouls, 50.1 FTA, total 224.6, O-U 7-7, home 5-9, techs 12, ejections 0
   Phenizee Ransom        15 games: 42.6 fouls, 48.8 FTA, total 232.7, O-U 10-5, home 6-9, techs 24, ejections 1
   Marc Davis             21 games: 42.6 fouls, 47.1 FTA, total 222, O-U 8-13, home 10-11, techs 30, ejections 3
   Tony Brothers          22 games: 42.5 fouls, 49.3 FTA, total 228.3, O-U 11-11, home 11-11, techs 23, ejections 1
   Jenna Schroeder        13 games: 42.3 fouls, 50.1 FTA, total 226.5, O-U 6-7, home 4-9, techs 12, ejections 0
-  Robert Hussey          18 games: 42.3 fouls, 49.5 FTA, total 218.7, O-U 9-9, home 9-9, techs 15, ejections 0
+  Robert Hussey          19 games: 42.2 fouls, 49.3 FTA, total 218.9, O-U 9-10, home 10-9, techs 15, ejections 0
   Tyler Ford             19 games: 42.2 fouls, 49.3 FTA, total 226.9, O-U 11-8, home 10-9, techs 22, ejections 1
   Matt Myers             16 games: 42.2 fouls, 47.1 FTA, total 221.4, O-U 7-9, home 7-9, techs 16, ejections 0
   Matt Kallio            15 games: 42.1 fouls, 46.3 FTA, total 226.5, O-U 8-7, home 9-6, techs 14, ejections 0
@@ -502,8 +498,8 @@ REFEREES (5+ games, most fouls first)
   Brandon Adair          13 games: 40.5 fouls, 45.3 FTA, total 223.8, O-U 5-8, home 7-6, techs 4, ejections 1
   James Capers           23 games: 40.5 fouls, 42.6 FTA, total 219, O-U 11-12, home 13-10, techs 15, ejections 0
   Ed Malloy              22 games: 40.2 fouls, 45.1 FTA, total 222.9, O-U 10-12, home 11-11, techs 11, ejections 0
+  Derrick Collins        13 games: 40.1 fouls, 41.5 FTA, total 217, O-U 3-10, home 11-2, techs 5, ejections 0
   James Williams         20 games: 40 fouls, 44.7 FTA, total 222.4, O-U 8-12, home 8-12, techs 21, ejections 1
-  Derrick Collins        12 games: 40 fouls, 41.2 FTA, total 216.5, O-U 3-9, home 10-2, techs 5, ejections 0
   Marat Kogut            21 games: 39.7 fouls, 43.4 FTA, total 226.7, O-U 14-7, home 7-14, techs 40, ejections 3
   John Butler            21 games: 39.6 fouls, 43.7 FTA, total 229.7, O-U 10-11, home 12-9, techs 32, ejections 0
   Gediminas Petraitis    18 games: 39.2 fouls, 41.3 FTA, total 219.4, O-U 5-13, home 9-9, techs 20, ejections 3
