@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/23/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/23/26 7:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHA,Moussa Diabate,OUT,0,Official: Out
 CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
@@ -78,9 +78,9 @@ MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
 MIN,Donte DiVincenzo,OUT,0,Official: Out
 MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Isaiah Evans,AVAIL,1,Official: Available (G League - On Assignment)
-MIN,Bones Hyland,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Sprain)
+MIN,Bones Hyland,AVAIL,1,Official: Available (Injury/Illness - Right Ankle Sprain)
 MIN,Terrence Shannon Jr,OUT,0,Official: Out (Injury/Illness - Left Wrist Contusion)
-MIL,Nate Ament,Q,0.5,Official: Questionable (Injury/Illness - Lumbar Spine Spasm)
+MIL,Nate Ament,OUT,0,Official: Out (Injury/Illness - Lumbar Spine Spasm)
 MIL,Tyler Herro,OUT,0,Official: Out (Injury/Illness - Lumbar Spine Spasm)
 MIL,Jaime Jaquez Jr.,OUT,0,Official: Out (Injury/Illness - Left Ankle Synovitis)
 MIL,Caris LeVert,OUT,0,Official: Out
@@ -100,11 +100,11 @@ NO,Jaron Pierre Jr.,OUT,0,Official: Out (G League - Two-Way)
 NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
 NO,Zion Williamson,OUT,0,Official: Out (Personal Reasons)
 TOR,Scottie Barnes,OUT,0,Official: Out (Injury/Illness - Right Knee Strain)
-TOR,Jamison Battle,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
+TOR,Jamison Battle,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Jaden Bradley,OUT,0,Official: Out (G League - On Assignment)
 TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Kawhi Leonard,OUT,0,Official: Out (Injury/Illness - Left Knee Surgery)
-TOR,Jakob Poeltl,Q,0.5,Official: Questionable (Injury/Illness - Right Oblique Strain)
+TOR,Jakob Poeltl,OUT,0,Official: Out (Injury/Illness - Right Oblique Strain)
 MEM,Cedric Coward,Q,0.5,Official: Questionable (Injury/Illness - Neck Soreness)
 MEM,GG Jackson,OUT,0,Official: Out
 MEM,Ty Jerome,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
