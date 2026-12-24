@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/23/26 9:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/23/26 9:45 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHA,Moussa Diabate,OUT,0,Official: Out
 CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
@@ -127,12 +127,12 @@ PHX,Collin Gillespie,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 PHX,Koa Peat,OUT,0,Official: Out
 PHX,Drew Timme,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
-DAL,Tarik Biberovic,Q,0.5,Official: Questionable (Injury/Illness - Right Heel Bursitis)
+DAL,Tarik Biberovic,OUT,0,Official: Out (Injury/Illness - Right Heel Bursitis)
 DAL,Jett Howard,OUT,0,Official: Out (Injury/Illness - Right Knee Sprain)
 DAL,Kyrie Irving,OUT,0,Official: Out
 DAL,Tobi Lawal,OUT,0,Official: Out
 DAL,Dereck Lively II,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
-DAL,Naji Marshall,Q,0.5,Official: Questionable (Injury/Illness - Right Shoulder Stinger)
+DAL,Naji Marshall,OUT,0,Official: Out (Injury/Illness - Right Shoulder Stinger)
 DAL,Caleb Martin,AVAIL,1,Official: Available (Injury/Illness - Right Thumb Splint)
 DAL,P.J. Washington,OUT,0,Official: Out
 SAC,Leaky Black,OUT,0,Official: Out (Injury/Illness - Left Ankle Soreness)
@@ -146,10 +146,10 @@ DEN,Trevon Brazile,OUT,0,Official: Out (Injury/Illness - Right Thumb Sprain)
 DEN,Cam Whitmore,OUT,0,Official: Out (G League - Two-Way)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Adou Thiero,AVAIL,1,Official: Available (Injury/Illness - Left Orbital Contusion)
-GS,Charles Bassey,Q,0.9,Official: Probable (Injury/Illness - Illness)
+GS,Charles Bassey,AVAIL,1,Official: Available (Injury/Illness - Illness)
 GS,Jimmy Butler III,OUT,0,Official: Out
-GS,Stephen Curry,Q,0.5,Official: Questionable
-GS,Draymond Green,Q,0.5,Official: Questionable
+GS,Stephen Curry,AVAIL,1,Official: Available
+GS,Draymond Green,AVAIL,1,Official: Available
 GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
