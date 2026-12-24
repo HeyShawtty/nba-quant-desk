@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/23/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/23/26 8:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHA,Moussa Diabate,OUT,0,Official: Out
 CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
@@ -113,18 +113,19 @@ MEM,Jahmai Mashack,OUT,0,Official: Out (G League - Two-Way)
 MEM,Quinten Post,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MEM,Richie Saunders,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 MEM,Jaylen Wells,AVAIL,1,Official: Available (Injury/Illness - Neck Soreness)
-IND,Johnny Furphy,Q,0.5,Official: Questionable
+IND,Johnny Furphy,AVAIL,1,Official: Available
 IND,Tyrese Haliburton,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 IND,Quenton Jackson,OUT,0,Official: Out
-IND,T.J. McConnell,Q,0.5,Official: Questionable
-IND,Kelly Oubre Jr.,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+IND,T.J. McConnell,AVAIL,1,Official: Available
+IND,Kelly Oubre Jr.,AVAIL,1,Official: Available (Injury/Illness - Illness)
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Tear)
-IND,Braden Smith,Q,0.5,Official: Questionable (Injury/Illness - Illness)
-IND,Ivica Zubac,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Soreness)
-PHX,Miles Bridges,Q,0.5,Official: Questionable (Injury/Illness - Left Foot/Ankle Sprain)
+IND,Braden Smith,OUT,0,Official: Out (G League - Two-Way)
+IND,Ivica Zubac,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Soreness)
+PHX,Miles Bridges,AVAIL,1,Official: Available (Injury/Illness - Left Foot/Ankle Sprain)
 PHX,Dillon Brooks,OUT,0,Official: Out
-PHX,Collin Gillespie,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Sprain)
+PHX,Collin Gillespie,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 PHX,Koa Peat,OUT,0,Official: Out
+PHX,Drew Timme,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 DAL,Tarik Biberovic,Q,0.5,Official: Questionable (Injury/Illness - Right Heel Bursitis)
 DAL,Jett Howard,OUT,0,Official: Out (Injury/Illness - Right Knee Sprain)
@@ -144,10 +145,10 @@ SAC,Ben Simmons,OUT,0,Official: Out
 DEN,Trevon Brazile,OUT,0,Official: Out (Injury/Illness - Right Thumb Sprain)
 DEN,Cam Whitmore,OUT,0,Official: Out (G League - Two-Way)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
-LAL,Adou Thiero,Q,0.5,Official: Questionable (Injury/Illness - Left Orbital Contusion)
+LAL,Adou Thiero,AVAIL,1,Official: Available (Injury/Illness - Left Orbital Contusion)
 GS,Charles Bassey,Q,0.9,Official: Probable (Injury/Illness - Illness)
 GS,Jimmy Butler III,OUT,0,Official: Out
-GS,Stephen Curry,Q,0.5,Official: Questionable (Injury/Illness - Right Elbow Injury)
+GS,Stephen Curry,Q,0.5,Official: Questionable
 GS,Draymond Green,Q,0.5,Official: Questionable
 GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out
