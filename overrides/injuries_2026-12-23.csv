@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/23/26 7:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/23/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHA,Moussa Diabate,OUT,0,Official: Out
 CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
@@ -105,13 +105,14 @@ TOR,Jaden Bradley,OUT,0,Official: Out (G League - On Assignment)
 TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Kawhi Leonard,OUT,0,Official: Out (Injury/Illness - Left Knee Surgery)
 TOR,Jakob Poeltl,OUT,0,Official: Out (Injury/Illness - Right Oblique Strain)
-MEM,Cedric Coward,Q,0.5,Official: Questionable (Injury/Illness - Neck Soreness)
+MEM,Cedric Coward,AVAIL,1,Official: Available (Injury/Illness - Neck Soreness)
 MEM,GG Jackson,OUT,0,Official: Out
 MEM,Ty Jerome,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Karim Lopez,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+MEM,Jahmai Mashack,OUT,0,Official: Out (G League - Two-Way)
 MEM,Quinten Post,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MEM,Richie Saunders,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
-MEM,Jaylen Wells,Q,0.5,Official: Questionable (Injury/Illness - Neck Soreness)
+MEM,Jaylen Wells,AVAIL,1,Official: Available (Injury/Illness - Neck Soreness)
 IND,Johnny Furphy,Q,0.5,Official: Questionable
 IND,Tyrese Haliburton,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 IND,Quenton Jackson,OUT,0,Official: Out
@@ -146,7 +147,7 @@ LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Sp
 LAL,Adou Thiero,Q,0.5,Official: Questionable (Injury/Illness - Left Orbital Contusion)
 GS,Charles Bassey,Q,0.9,Official: Probable (Injury/Illness - Illness)
 GS,Jimmy Butler III,OUT,0,Official: Out
-GS,Stephen Curry,Q,0.5,Official: Questionable
+GS,Stephen Curry,Q,0.5,Official: Questionable (Injury/Illness - Right Elbow Injury)
 GS,Draymond Green,Q,0.5,Official: Questionable
 GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out
