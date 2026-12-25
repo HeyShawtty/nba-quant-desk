@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/25/26 3:00 AM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/25/26 11:30 AM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 MIA,Andrew Wiggins,AVAIL,1,Official: Available (Injury/Illness - Low Back Spasms)
 BOS,Amari Williams,OUT,0,Official: Out
@@ -34,7 +34,7 @@ GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
 SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SA,Keldon Johnson,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SA,Jayden Quaintance,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
-NY,Jordan Clarkson,Q,0.5,Official: Questionable (Injury/Illness - Right Plantar Fasciitis)
+NY,Jordan Clarkson,AVAIL,1,Official: Available (Injury/Illness - Right Plantar Fasciitis)
 NY,Mohamed Diawara,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 NY,Miles McBride,OUT,0,Official: Out (Injury/Illness - Left Athletic Pubalgia)
 NY,Landry Shamet,OUT,0,Official: Out (Injury/Illness - Right Calf Strain)
