@@ -1,12 +1,12 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/25/26 2:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/25/26 4:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 MIA,Andrew Wiggins,AVAIL,1,Official: Available (Injury/Illness - Low Back Spasms)
 BOS,Amari Williams,OUT,0,Official: Out
-PHI,Adem Bona,Q,0.9,Official: Probable
+PHI,Adem Bona,AVAIL,1,Official: Available
 PHI,Joel Embiid,OUT,0,Official: Out
 PHI,Ariel Hukporti,OUT,0,Official: Out
-PHI,LeBron James,Q,0.9,Official: Probable
+PHI,LeBron James,AVAIL,1,Official: Available
 LAL,Luka Doncic,OUT,0,Official: Out
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Adou Thiero,AVAIL,1,Official: Available (Injury/Illness - Face Mask)
@@ -20,15 +20,16 @@ MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
 MIN,Donte DiVincenzo,Q,0.5,Official: Questionable
 MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Bones Hyland,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
-MIN,Jonathan Kuminga,Q,0.5,Official: Questionable
+MIN,Jonathan Kuminga,OUT,0,Official: Out
 MIN,Terrence Shannon Jr,OUT,0,Official: Out (Injury/Illness - Left Wrist Contusion)
 DEN,Trevon Brazile,OUT,0,Official: Out (Injury/Illness - Right Thumb Sprain)
 DEN,DeMar DeRozan,OUT,0,Official: Out (Personal Reasons)
+DEN,Rui Hachimura,OUT,0,Official: Out (Injury/Illness - Illness)
 DEN,Spencer Jones,OUT,0,Official: Out (Injury/Illness - Left Thumb Sprain)
 GS,Jimmy Butler III,OUT,0,Official: Out
 GS,Stephen Curry,Q,0.5,Official: Questionable
 GS,Draymond Green,Q,0.9,Official: Probable
-GS,De'Anthony Melton,OUT,0,Official: Out (Injury/Illness - Left Knee Injury)
+GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
 SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
