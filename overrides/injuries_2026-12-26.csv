@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/26/26 6:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/26/26 6:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
 POR,Damian Lillard,OUT,0,Official: Out
@@ -50,7 +50,7 @@ TOR,Jamison Battle,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Jaden Bradley,OUT,0,Official: Out (G League - On Assignment)
 TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Kawhi Leonard,OUT,0,Official: Out (Injury/Illness - Left Knee Surgery)
-TOR,Jakob Poeltl,Q,0.5,Official: Questionable (Injury/Illness - Right Oblique Strain)
+TOR,Jakob Poeltl,AVAIL,1,Official: Available (Injury/Illness - Right Oblique Strain)
 ORL,Paolo Banchero,OUT,0,Official: Out (Injury/Illness - Right High Ankle)
 ORL,Goga Bitadze,OUT,0,Official: Out
 ORL,Jonathan Isaac,OUT,0,Official: Out
