@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/26/26 3:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/26/26 4:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
 POR,Damian Lillard,OUT,0,Official: Out
@@ -23,15 +23,17 @@ ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
 ATL,Aaron Wiggins,OUT,0,Official: Out
+IND,Kobe Brown,OUT,0,Official: Out (G League - Two-Way)
 IND,Tyrese Haliburton,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 IND,Quenton Jackson,OUT,0,Official: Out
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Tear)
+IND,Braden Smith,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Jonas Aidoo,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Kobe Bufkin,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Josh Green,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 UTAH,Harrison Ingram,OUT,0,Official: Out (G League - Two-Way)
-UTAH,Lauri Markkanen,Q,0.5,Official: Questionable (Injury/Illness - Left Calf Contusion)
-UTAH,Jusuf Nurkic,Q,0.5,Official: Questionable
+UTAH,Lauri Markkanen,AVAIL,1,Official: Available (Injury/Illness - Left Calf Contusion)
+UTAH,Jusuf Nurkic,OUT,0,Official: Out
 UTAH,Darryn Peterson,OUT,0,Official: Out (Injury/Illness - Right Adductor Strain)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
@@ -49,8 +51,8 @@ TOR,Jaden Bradley,OUT,0,Official: Out (G League - On Assignment)
 TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Kawhi Leonard,OUT,0,Official: Out (Injury/Illness - Left Knee Surgery)
 TOR,Jakob Poeltl,Q,0.5,Official: Questionable (Injury/Illness - Right Oblique Strain)
-ORL,Paolo Banchero,OUT,0,Official: Out
-ORL,Goga Bitadze,OUT,0,Official: Out (Injury/Illness - Left Ruptured pectoral)
+ORL,Paolo Banchero,OUT,0,Official: Out (Injury/Illness - Right High Ankle)
+ORL,Goga Bitadze,OUT,0,Official: Out
 ORL,Jonathan Isaac,OUT,0,Official: Out
 ORL,Izaiyah Nelson,OUT,0,Official: Out
 ORL,Noah Penda,OUT,0,Official: Out
@@ -78,7 +80,7 @@ DAL,Dereck Lively II,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
 DAL,Naji Marshall,Q,0.9,Official: Probable (Injury/Illness - Right Shoulder Stinger)
 DAL,Caleb Martin,AVAIL,1,Official: Available (Injury/Illness - Right Thumb Splint)
 DAL,P.J. Washington,OUT,0,Official: Out
-MEM,GG Jackson,OUT,0,Official: Out
+MEM,GG Jackson,OUT,0,Official: Out (Injury/Illness - Left 5th Metatarsal)
 MEM,Ty Jerome,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Karim Lopez,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Quinten Post,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
