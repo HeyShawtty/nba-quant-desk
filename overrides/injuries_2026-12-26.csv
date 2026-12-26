@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/26/26 5:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/26/26 6:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
 POR,Damian Lillard,OUT,0,Official: Out
@@ -46,7 +46,7 @@ BKN,Drake Powell,OUT,0,Official: Out (G League - On Assignment)
 BKN,Ben Saraf,OUT,0,Official: Out (G League - On Assignment)
 BKN,Nolan Traore,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 TOR,Scottie Barnes,OUT,0,Official: Out (Injury/Illness - Right Knee Strain)
-TOR,Jamison Battle,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
+TOR,Jamison Battle,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Jaden Bradley,OUT,0,Official: Out (G League - On Assignment)
 TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Kawhi Leonard,OUT,0,Official: Out (Injury/Illness - Left Knee Surgery)
