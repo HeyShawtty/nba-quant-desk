@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/26/26 12:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/26/26 3:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
 POR,Damian Lillard,OUT,0,Official: Out
@@ -12,11 +12,11 @@ WSH,Anthony Davis,OUT,0,Official: Out (Injury/Illness - Mid back soreness)
 WSH,Kyshawn George,OUT,0,Official: Out (Injury/Illness - Right Groin Soreness)
 WSH,Tristan Vukcevic,OUT,0,Official: Out (Injury/Illness - Left Hip Impingement)
 WSH,Jamir Watkins,OUT,0,Official: Out
-CHA,Grayson Allen,Q,0.5,Official: Questionable
+CHA,Grayson Allen,OUT,0,Official: Out
 CHA,Moussa Diabate,OUT,0,Official: Out
 CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 CHA,Coby White,OUT,0,Official: Out (Injury/Illness - Left Groin Strain)
-ATL,Rafael Castro,Q,0.5,Official: Questionable (G League - Two-Way)
+ATL,Rafael Castro,OUT,0,Official: Out (G League - Two-Way)
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
 ATL,Jalen Johnson,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
@@ -58,6 +58,7 @@ ORL,Jase Richardson,OUT,0,Official: Out (Injury/Illness - Concussion Protocol)
 ORL,Franz Wagner,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 DET,Cade Cunningham,OUT,0,Official: Out
 DET,Jalen Duren,OUT,0,Official: Out
+DET,Elijah Harkless,OUT,0,Official: Out (G League - Two-Way)
 DET,Isaac Jones,OUT,0,Official: Out (G League - Two-Way)
 DET,Ugonna Onyenso,OUT,0,Official: Out (G League - Two-Way)
 DET,Taurean Prince,OUT,0,Official: Out
