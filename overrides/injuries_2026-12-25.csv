@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/25/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/25/26 9:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 MIA,Andrew Wiggins,AVAIL,1,Official: Available (Injury/Illness - Low Back Spasms)
 BOS,Amari Williams,OUT,0,Official: Out
@@ -27,8 +27,8 @@ DEN,DeMar DeRozan,OUT,0,Official: Out (Personal Reasons)
 DEN,Rui Hachimura,OUT,0,Official: Out (Injury/Illness - Illness)
 DEN,Spencer Jones,OUT,0,Official: Out (Injury/Illness - Left Thumb Sprain)
 GS,Jimmy Butler III,OUT,0,Official: Out
-GS,Stephen Curry,Q,0.5,Official: Questionable
-GS,Draymond Green,Q,0.9,Official: Probable
+GS,Stephen Curry,AVAIL,1,Official: Available
+GS,Draymond Green,AVAIL,1,Official: Available
 GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
