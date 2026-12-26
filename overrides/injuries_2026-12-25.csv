@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/25/26 4:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/25/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 MIA,Andrew Wiggins,AVAIL,1,Official: Available (Injury/Illness - Low Back Spasms)
 BOS,Amari Williams,OUT,0,Official: Out
@@ -17,7 +17,7 @@ OKC,Cason Wallace,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 OKC,Jalen Williams,OUT,0,Official: Out (Injury/Illness - Left Ankle Surgery)
 OKC,Jaylin Williams,OUT,0,Official: Out (Injury/Illness - Illness)
 MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
-MIN,Donte DiVincenzo,Q,0.5,Official: Questionable
+MIN,Donte DiVincenzo,AVAIL,1,Official: Available
 MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Bones Hyland,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 MIN,Jonathan Kuminga,OUT,0,Official: Out
