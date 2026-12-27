@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/27/26 5:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/27/26 6:15 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 OKC,Alex Caruso,OUT,0,Official: Out (Injury/Illness - Left Ankle Soreness)
 OKC,Shai Gilgeous-Alexander,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
@@ -68,7 +68,7 @@ ATL,CJ McCollum,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
 ATL,Aaron Wiggins,OUT,0,Official: Out
-SA,Stephon Castle,Q,0.5,Official: Questionable
+SA,Stephon Castle,AVAIL,1,Official: Available (-)
 SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SA,Keldon Johnson,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SA,Jordan McLaughlin,OUT,0,Official: Out (Injury/Illness - Illness)
@@ -81,7 +81,7 @@ POR,Robert Williams III,OUT,0,Official: Out (Rest)
 POR,Chris Youngblood,OUT,0,Official: Out (G League - Two-Way)
 DET,John Collins,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 DET,Cade Cunningham,OUT,0,Official: Out
-DET,Jalen Duren,OUT,0,Official: Out (Injury/Illness - Right Hamstring Injury)
+DET,Jalen Duren,OUT,0,Official: Out
 DET,Ugonna Onyenso,OUT,0,Official: Out (G League - Two-Way)
 DET,Taurean Prince,OUT,0,Official: Out
 DET,Tolu Smith,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
@@ -98,7 +98,7 @@ DEN,Rui Hachimura,Q,0.25,Official: Doubtful (Injury/Illness - Illness)
 DEN,Spencer Jones,OUT,0,Official: Out (Injury/Illness - Left Thumb Sprain)
 MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
 MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
-MIN,Donte DiVincenzo,OUT,0,Official: Out
+MIN,Donte DiVincenzo,OUT,0,Official: Out (Injury/Illness - Right Achilles Injury)
 MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Bones Hyland,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 MIN,Jonathan Kuminga,Q,0.5,Official: Questionable
