@@ -1,0 +1,2 @@
+2026-12-27T19:28:40Z
+Recalibration skipped by the scheduled learning run at 2026-12-27 14:28 ET: 6 game(s) tip off within 250 minutes. The pre-tip timer starts a learning run after the last tip-off.
