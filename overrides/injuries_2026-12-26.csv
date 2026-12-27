@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/26/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/26/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
 POR,Damian Lillard,OUT,0,Official: Out
@@ -64,23 +64,25 @@ DET,Elijah Harkless,OUT,0,Official: Out (G League - Two-Way)
 DET,Isaac Jones,OUT,0,Official: Out (G League - Two-Way)
 DET,Ugonna Onyenso,OUT,0,Official: Out (G League - Two-Way)
 DET,Taurean Prince,OUT,0,Official: Out
-CHI,Noa Essengue,Q,0.9,Official: Probable (Injury/Illness - Left Hip Contusion)
+CHI,Noa Essengue,AVAIL,1,Official: Available (-)
 CHI,Jalen Smith,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 CHI,Patrick Williams,OUT,0,Official: Out
-CHI,Caleb Wilson,Q,0.9,Official: Probable
+CHI,Caleb Wilson,AVAIL,1,Official: Available (-)
 PHX,Dillon Brooks,OUT,0,Official: Out
-PHX,Collin Gillespie,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Sprain)
+PHX,Collin Gillespie,AVAIL,1,Official: Available (Injury/Illness - Right Ankle Sprain)
 PHX,Koa Peat,OUT,0,Official: Out
+PHX,Pat Spencer,OUT,0,Official: Out (G League - Two-Way)
+PHX,Drew Timme,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
-DAL,Tarik Biberovic,Q,0.9,Official: Probable (Injury/Illness - Right Heel Bursitis)
+DAL,Tarik Biberovic,AVAIL,1,Official: Available (Injury/Illness - Right Heel Bursitis)
 DAL,Jett Howard,OUT,0,Official: Out (Injury/Illness - Right Knee Sprain)
 DAL,Kyrie Irving,OUT,0,Official: Out
-DAL,Tobi Lawal,Q,0.25,Official: Doubtful
+DAL,Tobi Lawal,OUT,0,Official: Out
 DAL,Dereck Lively II,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
-DAL,Naji Marshall,Q,0.9,Official: Probable (Injury/Illness - Right Shoulder Stinger)
+DAL,Naji Marshall,AVAIL,1,Official: Available (Injury/Illness - Right Shoulder Stinger)
 DAL,Caleb Martin,AVAIL,1,Official: Available (Injury/Illness - Right Thumb Splint)
 DAL,P.J. Washington,OUT,0,Official: Out
-MEM,GG Jackson,OUT,0,Official: Out (Injury/Illness - Left 5th Metatarsal)
+MEM,GG Jackson,OUT,0,Official: Out
 MEM,Ty Jerome,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Karim Lopez,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Quinten Post,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
