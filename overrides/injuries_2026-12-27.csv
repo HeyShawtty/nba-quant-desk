@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/27/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/27/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 OKC,Alex Caruso,OUT,0,Official: Out (Injury/Illness - Left Ankle Soreness)
 OKC,Shai Gilgeous-Alexander,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
@@ -84,17 +84,17 @@ DET,Cade Cunningham,OUT,0,Official: Out
 DET,Jalen Duren,OUT,0,Official: Out
 DET,Ugonna Onyenso,OUT,0,Official: Out (G League - Two-Way)
 DET,Taurean Prince,OUT,0,Official: Out
-DET,Tolu Smith,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
-IND,Johnny Furphy,Q,0.5,Official: Questionable
+DET,Tolu Smith,OUT,0,Official: Out (Injury/Illness - Right Knee Sprain)
+IND,Johnny Furphy,OUT,0,Official: Out
 IND,Tyrese Haliburton,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 IND,Quenton Jackson,OUT,0,Official: Out
-IND,T.J. McConnell,Q,0.5,Official: Questionable
+IND,T.J. McConnell,AVAIL,1,Official: Available
 IND,Aaron Nesmith,OUT,0,Official: Out (Injury/Illness - Right Ankle Soreness)
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Tear)
 IND,Pascal Siakam,OUT,0,Official: Out (Personal Reasons)
 DEN,Trevon Brazile,OUT,0,Official: Out (Injury/Illness - Right Thumb Sprain)
 DEN,DeMar DeRozan,OUT,0,Official: Out (Personal Reasons)
-DEN,Rui Hachimura,Q,0.25,Official: Doubtful (Injury/Illness - Illness)
+DEN,Rui Hachimura,OUT,0,Official: Out (Injury/Illness - Illness)
 DEN,Spencer Jones,OUT,0,Official: Out (Injury/Illness - Left Thumb Sprain)
 MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
 MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
@@ -105,7 +105,7 @@ MIN,Jonathan Kuminga,Q,0.5,Official: Questionable
 MIN,Terrence Shannon Jr,OUT,0,Official: Out (Injury/Illness - Left Wrist Contusion)
 MIN,Rocco Zikarsky,OUT,0,Official: Out (G League - Two-Way)
 GS,Jimmy Butler III,OUT,0,Official: Out
-GS,Stephen Curry,Q,0.9,Official: Probable
+GS,Stephen Curry,AVAIL,1,Official: Available
 GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
@@ -116,16 +116,17 @@ MEM,Kris Murray,Q,0.5,Official: Questionable (Injury/Illness - Low Back Soreness
 MEM,Scotty Pippen Jr.,Q,0.5,Official: Questionable (Injury/Illness - Low Back Soreness)
 MEM,Quinten Post,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MEM,Richie Saunders,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
-LAL,Cameron Carr,Q,0.5,Official: Questionable (Injury/Illness - Right Hip Contusion)
-LAL,Luka Doncic,Q,0.25,Official: Doubtful
+LAL,Cameron Carr,OUT,0,Official: Out (Injury/Illness - Right Hip Contusion)
+LAL,Luka Doncic,OUT,0,Official: Out
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
+LAL,Austin Reaves,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 LAL,Adou Thiero,AVAIL,1,Official: Available (Injury/Illness - Face Mask)
-PHI,Joel Embiid,Q,0.25,Official: Doubtful
+PHI,Joel Embiid,Q,0.5,Official: Questionable
 PHI,Ariel Hukporti,OUT,0,Official: Out
 PHI,LeBron James,OUT,0,Official: Out
 LAC,Bradley Beal,OUT,0,Official: Out
 LAC,Darius Garland,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 LAC,Brandon Ingram,OUT,0,Official: Out
 LAC,Isaiah Jackson,OUT,0,Official: Out (Injury/Illness - Illness)
-LAC,Baba Miller,Q,0.5,Official: Questionable
+LAC,Baba Miller,OUT,0,Official: Out (Injury/Illness - Right Foot)
 LAC,Jordan Miller,OUT,0,Official: Out
