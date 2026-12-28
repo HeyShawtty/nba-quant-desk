@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/27/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/27/26 8:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 OKC,Alex Caruso,OUT,0,Official: Out (Injury/Illness - Left Ankle Soreness)
 OKC,Shai Gilgeous-Alexander,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
@@ -101,7 +101,7 @@ MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MIN,Donte DiVincenzo,OUT,0,Official: Out (Injury/Illness - Right Achilles Injury)
 MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Bones Hyland,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
-MIN,Jonathan Kuminga,Q,0.5,Official: Questionable
+MIN,Jonathan Kuminga,AVAIL,1,Official: Available
 MIN,Terrence Shannon Jr,OUT,0,Official: Out (Injury/Illness - Left Wrist Contusion)
 MIN,Rocco Zikarsky,OUT,0,Official: Out (G League - Two-Way)
 GS,Jimmy Butler III,OUT,0,Official: Out
