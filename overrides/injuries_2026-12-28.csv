@@ -1,0 +1,18 @@
+team,name,status,p_play,note
+# Source: NBA official injury report 12/28/26 12:30 AM ET (read automatically). Not yet submitted: CLE, GS, MIN, DEN.
+# status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
+NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
+NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
+NO,Jaron Pierre Jr.,OUT,0,Official: Out (G League - Two-Way)
+NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
+TOR,Scottie Barnes,OUT,0,Official: Out (Injury/Illness - Right Knee Strain)
+TOR,Jamison Battle,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
+TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
+TOR,Tyreke Key,OUT,0,Official: Out (G League - Two-Way)
+TOR,Kawhi Leonard,OUT,0,Official: Out (Injury/Illness - Left Knee Surgery)
+BOS,Christopher Cenac Jr.,Q,0.5,Official: Questionable (G League - On Assignment)
+BOS,Dillon Mitchell,Q,0.5,Official: Questionable (G League - Two-Way)
+BOS,Amari Williams,Q,0.5,Official: Questionable (G League - Two-Way)
+PHX,Dillon Brooks,OUT,0,Official: Out
+PHX,Koa Peat,OUT,0,Official: Out
+PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
