@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/27/26 8:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/27/26 8:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 OKC,Alex Caruso,OUT,0,Official: Out (Injury/Illness - Left Ankle Soreness)
 OKC,Shai Gilgeous-Alexander,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
@@ -112,16 +112,16 @@ GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
 MEM,GG Jackson,OUT,0,Official: Out
 MEM,Ty Jerome,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Karim Lopez,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
-MEM,Kris Murray,Q,0.5,Official: Questionable (Injury/Illness - Low Back Soreness)
-MEM,Scotty Pippen Jr.,Q,0.5,Official: Questionable (Injury/Illness - Low Back Soreness)
+MEM,Kris Murray,OUT,0,Official: Out (Injury/Illness - Low Back Soreness)
+MEM,Scotty Pippen Jr.,AVAIL,1,Official: Available (Injury/Illness - Low Back Soreness)
 MEM,Quinten Post,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MEM,Richie Saunders,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 LAL,Cameron Carr,OUT,0,Official: Out (Injury/Illness - Right Hip Contusion)
 LAL,Luka Doncic,OUT,0,Official: Out
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
-LAL,Austin Reaves,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+LAL,Austin Reaves,AVAIL,1,Official: Available (Injury/Illness - Illness)
 LAL,Adou Thiero,AVAIL,1,Official: Available (Injury/Illness - Face Mask)
-PHI,Joel Embiid,Q,0.5,Official: Questionable
+PHI,Joel Embiid,AVAIL,1,Official: Available
 PHI,Ariel Hukporti,OUT,0,Official: Out
 PHI,LeBron James,OUT,0,Official: Out
 LAC,Bradley Beal,OUT,0,Official: Out
