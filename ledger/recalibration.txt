@@ -1,32 +1,32 @@
-Walk-forward backtest 2026-10-20 to 2026-12-26: 435 games, 20,000 sims per game. Player data, minutes and rates use only games before each date; availability uses who actually dressed; market = DraftKings closing line (ESPN).
-  player shooting-night SD 0.00, minutes SD 0.20: player-prop Brier 0.07455
-  player shooting-night SD 0.00, minutes SD 0.28: player-prop Brier 0.07432
-  player shooting-night SD 0.00, minutes SD 0.36: player-prop Brier 0.07417
+Walk-forward backtest 2026-10-20 to 2026-12-27: 446 games, 20,000 sims per game. Player data, minutes and rates use only games before each date; availability uses who actually dressed; market = DraftKings closing line (ESPN).
+  player shooting-night SD 0.00, minutes SD 0.20: player-prop Brier 0.07459
+  player shooting-night SD 0.00, minutes SD 0.28: player-prop Brier 0.07434
+  player shooting-night SD 0.00, minutes SD 0.36: player-prop Brier 0.07416
   player shooting-night SD 0.10, minutes SD 0.20: player-prop Brier 0.07456
-  player shooting-night SD 0.10, minutes SD 0.28: player-prop Brier 0.07433
-  player shooting-night SD 0.10, minutes SD 0.36: player-prop Brier 0.07414  <- selected
-Selected vs previous setting: Brier 0.07414 vs 0.07414 (+0.0% change).
-Moneyline Brier: simulation 0.2053; DraftKings closing no-vig 0.2086 (n=435). Mean margin error: market 10.9, model-only 11.0 pts. Mean total error vs closing total -0.9 pts.
-Market weight check (log loss, normal approximation): w=0.00: 0.6112; w=0.25: 0.6066; w=0.50: 0.6040; w=0.75: 0.6034; w=0.90: 0.6040; w=1.00: 0.6048. Market weight stays 0.00: the model runs on its own numbers and DraftKings is only a comparison.
-Projected PTS: mean 11.45 vs actual 11.39 (bias +0.07, MAE 4.64, n=8256); high-usage players bias +0.20 (n=978)
-Projected REB: mean 4.40 vs actual 4.33 (bias +0.07, MAE 1.89, n=8256); high-usage players bias +0.09 (n=978)
-Projected AST: mean 2.72 vs actual 2.66 (bias +0.06, MAE 1.40, n=8256); high-usage players bias -0.33 (n=978)
-Projected 3PM: mean 1.32 vs actual 1.34 (bias -0.03, MAE 0.93, n=8256); high-usage players bias +0.10 (n=978)
-Projected MIN: mean 24.03 vs actual 24.14 (bias -0.11, MAE 4.54, n=8256); high-usage players bias -0.14 (n=978)
-Minutes-usage slope: residual slope 0.0 on 4812 player-games before 2026-11-29; half-strength change +0.0 tested on 2979 later player-games: minutes MSE 31.68 -> 31.68. Adopted: slope now 6.5.
-HotStartWeight 1 vs 3: prop Brier earlier half 0.074624 vs 0.074700, later half 0.073649 vs 0.073706. Using 1.
-MinRecency 0.25 vs 0: prop Brier earlier half 0.074624 vs 0.074488, later half 0.073649 vs 0.074073. Using 0.25.
-RatePriorMin 150 vs 300: prop Brier earlier half 0.074624 vs 0.074851, later half 0.073649 vs 0.073691. Using 150.
-GammaOverride 0 vs 1: prop Brier earlier half 0.074624 vs 0.074664, later half 0.073649 vs 0.073680. Using 0.
-MinTrend 0 vs 0.25: prop Brier earlier half 0.074624 vs 0.074824, later half 0.073649 vs 0.073853. Using 0.
-LearnPtsK 300 vs 0: prop Brier earlier half 0.074624 vs 0.074627, later half 0.073649 vs 0.073818. Using 300.
-LearnAstK 50 vs 0: prop Brier earlier half 0.074624 vs 0.074709, later half 0.073649 vs 0.073766. Using 50.
-SpreadK 0 vs 15: prop Brier earlier half 0.074624 vs 0.074700, later half 0.073649 vs 0.073803. Using 0.
-Team form vs the model's own margins, moneyline Brier earlier / later half: 0.5: 0.18728 / 0.22443; 0: 0.18721 / 0.23096 (props 0.07458 / 0.07371); 1: 0.19325 / 0.22642 (props 0.07472 / 0.07373). Using 0.5.
-Recent form (half-life 8 games) 0.2 vs 0: moneyline Brier earlier half 0.18728 vs 0.18625, later half 0.22443 vs 0.22732. Using 0.2.
-TotalLearnK 20 vs 0: over/under Brier earlier half 0.25959 vs 0.26030, later half 0.25374 vs 0.25594. Using 20.
-Time: 204 of 280 minutes, longest pass 9.8. Every alternative was tested.
-Double-double calibration: fitted shift 0.0, slope 1.0 on 5080 player-games; held-out Brier raw 0.05784, current 0.05784, fitted 0.05784. Adopted.
-Player-threshold calibration (fit before 2026-11-29, tested after): PTS: shift +0.05 slope 1.10, held-out Brier 0.08092 -> 0.08085 not adopted; REB: shift +0.00 slope 1.05, held-out Brier 0.07584 -> 0.07577 not adopted; AST: shift +0.00 slope 1.00, held-out Brier 0.07060 -> 0.07060 not adopted; 3PM: shift +0.00 slope 0.95, held-out Brier 0.10648 -> 0.10651 not adopted; PRA: shift +0.05 slope 1.10, held-out Brier 0.07420 -> 0.07405 not adopted.
-Matchup strength (player-prop Brier): 0.0: 0.07414 (current); 0.5: 0.07420; 1.0: 0.07428. Using 0.0.
-Player-threshold reliability (predicted -> observed): 0.00-0.10: 0.019->0.018 (n=191055); 0.10-0.20: 0.144->0.136 (n=28238); 0.20-0.30: 0.247->0.233 (n=17193); 0.30-0.40: 0.348->0.342 (n=12957); 0.40-0.50: 0.448->0.448 (n=9987); 0.50-0.60: 0.548->0.555 (n=8286); 0.60-0.70: 0.649->0.665 (n=7230); 0.70-0.80: 0.750->0.764 (n=6345); 0.80-0.90: 0.848->0.865 (n=5492); 0.90-1.00: 0.941->0.951 (n=3367)
+  player shooting-night SD 0.10, minutes SD 0.28: player-prop Brier 0.07434
+  player shooting-night SD 0.10, minutes SD 0.36: player-prop Brier 0.07415  <- selected
+Selected vs previous setting: Brier 0.07415 vs 0.07415 (+0.0% change).
+Moneyline Brier: simulation 0.2060; DraftKings closing no-vig 0.2093 (n=446). Mean margin error: market 11.0, model-only 11.0 pts. Mean total error vs closing total -0.9 pts.
+Market weight check (log loss, normal approximation): w=0.00: 0.6115; w=0.25: 0.6073; w=0.50: 0.6051; w=0.75: 0.6049; w=0.90: 0.6057; w=1.00: 0.6066. Market weight stays 0.00: the model runs on its own numbers and DraftKings is only a comparison.
+Projected PTS: mean 11.46 vs actual 11.39 (bias +0.07, MAE 4.63, n=8462); high-usage players bias +0.18 (n=998)
+Projected REB: mean 4.40 vs actual 4.33 (bias +0.07, MAE 1.89, n=8462); high-usage players bias +0.07 (n=998)
+Projected AST: mean 2.72 vs actual 2.66 (bias +0.06, MAE 1.39, n=8462); high-usage players bias -0.33 (n=998)
+Projected 3PM: mean 1.32 vs actual 1.34 (bias -0.03, MAE 0.93, n=8462); high-usage players bias +0.10 (n=998)
+Projected MIN: mean 24.04 vs actual 24.14 (bias -0.10, MAE 4.54, n=8462); high-usage players bias -0.16 (n=998)
+Minutes-usage slope: residual slope -0.1 on 4968 player-games before 2026-11-30; half-strength change -0.1 tested on 3018 later player-games: minutes MSE 31.97 -> 31.97. Adopted: slope now 6.4.
+HotStartWeight 1 vs 3: prop Brier earlier half 0.074588 vs 0.074671, later half 0.073725 vs 0.073747. Using 1.
+MinRecency 0.25 vs 0: prop Brier earlier half 0.074588 vs 0.074476, later half 0.073725 vs 0.073966. Using 0.25.
+RatePriorMin 150 vs 300: prop Brier earlier half 0.074588 vs 0.074853, later half 0.073725 vs 0.073754. Using 150.
+GammaOverride 0 vs 1: prop Brier earlier half 0.074588 vs 0.074601, later half 0.073725 vs 0.073705. Using 0.
+MinTrend 0 vs 0.25: prop Brier earlier half 0.074588 vs 0.074835, later half 0.073725 vs 0.073953. Using 0.
+LearnPtsK 300 vs 0: prop Brier earlier half 0.074588 vs 0.074620, later half 0.073725 vs 0.073797. Using 300.
+LearnAstK 50 vs 0: prop Brier earlier half 0.074588 vs 0.074707, later half 0.073725 vs 0.073864. Using 50.
+SpreadK 0 vs 15: prop Brier earlier half 0.074588 vs 0.074666, later half 0.073725 vs 0.073814. Using 0.
+Team form vs the model's own margins, moneyline Brier earlier / later half: 0.5: 0.18734 / 0.22485; 0: 0.18710 / 0.22911 (props 0.07455 / 0.07379); 1: 0.19321 / 0.22784 (props 0.07475 / 0.07379). Using 0.5.
+Recent form (half-life 8 games) 0.2 vs 0: moneyline Brier earlier half 0.18734 vs 0.18624, later half 0.22485 vs 0.22745. Using 0.2.
+TotalLearnK 20 vs 0: over/under Brier earlier half 0.26007 vs 0.26100, later half 0.25219 vs 0.25399. Using 20.
+Time: 128 of 280 minutes, longest pass 6.1. Every alternative was tested.
+Double-double calibration: fitted shift 0.0, slope 1.0 on 5249 player-games; held-out Brier raw 0.05767, current 0.05767, fitted 0.05767. Adopted.
+Player-threshold calibration (fit before 2026-11-30, tested after): PTS: shift +0.05 slope 1.10, held-out Brier 0.08078 -> 0.08070 not adopted; REB: shift +0.00 slope 1.05, held-out Brier 0.07620 -> 0.07613 not adopted; AST: shift +0.00 slope 1.00, held-out Brier 0.07074 -> 0.07074 not adopted; 3PM: shift +0.00 slope 0.95, held-out Brier 0.10729 -> 0.10730 not adopted; PRA: shift +0.05 slope 1.10, held-out Brier 0.07432 -> 0.07418 not adopted.
+Matchup strength (player-prop Brier): 0.0: 0.07415 (current); 0.5: 0.07420; 1.0: 0.07430. Using 0.0.
+Player-threshold reliability (predicted -> observed): 0.00-0.10: 0.019->0.018 (n=195732); 0.10-0.20: 0.144->0.135 (n=28932); 0.20-0.30: 0.247->0.232 (n=17636); 0.30-0.40: 0.348->0.341 (n=13271); 0.40-0.50: 0.448->0.448 (n=10257); 0.50-0.60: 0.548->0.555 (n=8497); 0.60-0.70: 0.649->0.664 (n=7432); 0.70-0.80: 0.750->0.762 (n=6515); 0.80-0.90: 0.848->0.864 (n=5642); 0.90-1.00: 0.941->0.952 (n=3466)
