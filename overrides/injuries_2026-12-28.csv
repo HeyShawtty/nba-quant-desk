@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/28/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/28/26 8:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
@@ -28,10 +28,12 @@ GS,Moses Moody,OUT,0,Official: Out
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
 PHX,Dillon Brooks,OUT,0,Official: Out
 PHX,Koa Peat,OUT,0,Official: Out
+PHX,Duop Reath,OUT,0,Official: Out (G League - Two-Way)
+PHX,Drew Timme,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
 MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
-MIN,Anthony Edwards,OUT,0,Official: Out (Injury/Illness - Right Knee)
+MIN,Anthony Edwards,OUT,0,Official: Out
 MIN,Bones Hyland,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 MIN,Jonathan Kuminga,OUT,0,Official: Out (Injury/Illness - Right Shoulder Sprain)
 MIN,Terrence Shannon Jr,OUT,0,Official: Out (Injury/Illness - Left Wrist Contusion)
