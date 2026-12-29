@@ -1,0 +1,84 @@
+SLATE 2026-12-28: 3 games | model favorite won 3/3 | 0 overs, 3 unders vs DK | total MAE model 13.0 vs DK 12.8 | margin MAE model 7.9 vs DK 10.8 | headline picks & parlays 21/96 | players projected 15+ min: 48 | pts MAE 5.3, within 5 pts 54.2% | causes: on track 25, minutes short 9, hot shooting 5, minutes surplus 5, cold shooting 4
+=== MIN @ DEN: MIN 113-101 DEN | fav MIN 50.8% RIGHT | margin model -0.5 DK +6.5 actual -12 | total model 231.3 DK 229.5 actual 214 | Q1-3 86/73 | picks 7/45
+  RIGHT: MIN won as the model's favorite (50.8%); 7 of 45 picks/parlays hit
+  WRONG: total 214 vs 231 projected (-17); 1 of 11 main players within 4 pts of projection; Cameron Johnson 0 pts vs 11.6 (cold shooting (0-9 FG, 0-7 3PT)); LaMelo Ball 14 pts vs 25.5 (minutes short (27 vs 37): fouls, injury or rotation); Nikola Jokic 32 pts vs 21.5 (hot shooting (12-26 FG, 4-8 3PT)); Cody Williams played 24 min unprojected (7 pts)
+  [best_sgp] Julian Strawther 2+ threes + Donte DiVincenzo 15+ pts + Donte DiVincenzo 3+ threes (23.4%) MISS 1/3 legs; missed: Donte DiVincenzo 15+ pts, Donte DiVincenzo 3+ threes
+  [sgp4_bigger_payout] Jamal Murray 3+ threes + Jaden McDaniels 6+ reb + Nikola Jokic 20+ pts + Jamal Murray 25+ pts (13.8%) MISS 1/4 legs; missed: Jamal Murray 3+ threes, Jaden McDaniels 6+ reb, Jamal Murray 25+ pts
+  [sgp4_bigger_payout] Donte DiVincenzo 3+ threes + Donte DiVincenzo 4+ reb + Jaden McDaniels 4+ ast + Jamal Murray 25+ pts (13.9%) MISS 2/4 legs; missed: Donte DiVincenzo 3+ threes, Jamal Murray 25+ pts
+  [sgp4_bigger_payout] Jamal Murray 4+ reb + Derrick Jones Jr. 4+ reb + Donte DiVincenzo 4+ reb + Jamal Murray 25+ pts (14.0%) MISS 2/4 legs; missed: Derrick Jones Jr. 4+ reb, Jamal Murray 25+ pts
+  [sgp4_boost_range] LaMelo Ball 20+ pts + Cameron Johnson 2+ ast + LaMelo Ball 4+ threes + Donte DiVincenzo 3+ threes (26.0%) MISS 0/4 legs; missed: LaMelo Ball 20+ pts, Cameron Johnson 2+ ast, LaMelo Ball 4+ threes, Donte DiVincenzo 3+ threes
+  [sgp4_boost_range] LaMelo Ball 20+ pts + Ayo Dosunmu 25+ PRA + LaMelo Ball 4+ threes + Christian Braun 1+ threes (25.8%) MISS 2/4 legs; missed: LaMelo Ball 20+ pts, LaMelo Ball 4+ threes
+  [sgp4_boost_range] Donte DiVincenzo 10+ pts + Ayo Dosunmu 25+ PRA + LaMelo Ball 4+ threes + Donte DiVincenzo 3+ threes (26.0%) MISS 1/4 legs; missed: Donte DiVincenzo 10+ pts, LaMelo Ball 4+ threes, Donte DiVincenzo 3+ threes
+  [sgp4_safest] Nikola Jokic 6+ ast + Nikola Jokic 15+ pts + Nikola Jokic 8+ reb + Nikola Jokic double-double (49.3%) MISS 1/4 legs; missed: Nikola Jokic 6+ ast, Nikola Jokic 8+ reb, Nikola Jokic double-double
+  [sgp4_safest] Donte DiVincenzo 2+ threes + Jamal Murray 2+ threes + Jamal Murray 20+ pts + Donte DiVincenzo 10+ pts (50.7%) MISS 1/4 legs; missed: Jamal Murray 2+ threes, Jamal Murray 20+ pts, Donte DiVincenzo 10+ pts
+  [sgp4_safest] Donte DiVincenzo 2+ threes + LaMelo Ball 3+ threes + Donte DiVincenzo 10+ pts + LaMelo Ball 20+ pts (48.6%) MISS 1/4 legs; missed: LaMelo Ball 3+ threes, Donte DiVincenzo 10+ pts, LaMelo Ball 20+ pts
+  [top3_ml] MIN ML (50.8%) HIT 
+  [top3_q3] DEN 100+ thru Q3 (14.1%) MISS 
+  [top3_q3] MIN 100+ thru Q3 (14.7%) MISS 
+  [top5_25pts] Jamal Murray PTS 25+ (56.2%) MISS actual 19
+  [top5_25pts] Nikola Jokic PTS 25+ (34.2%) HIT actual 32
+  [top5_25pts] Jaden McDaniels PTS 25+ (27.2%) HIT actual 25
+  [top5_25pts] Ayo Dosunmu PTS 25+ (30.6%) MISS actual 16
+  [top5_25pts] LaMelo Ball PTS 25+ (52.2%) MISS actual 14
+  [top5_3pm] Jamal Murray 3PM 3+ (62.2%) MISS actual 1
+  [top5_3pm] Cameron Johnson 3PM 3+ (28.1%) MISS actual 0
+  [top5_3pm] Ayo Dosunmu 3PM 3+ (43.1%) MISS actual 2
+  [top5_3pm] LaMelo Ball 3PM 3+ (81.4%) MISS actual 2
+  [top5_3pm] Donte DiVincenzo 3PM 3+ (64.7%) MISS actual 2
+  [top5_dd] Nikola Jokic DD (67.2%) MISS actual 1
+  [top5_dd] Jaden McDaniels DD (13.6%) MISS actual 1
+  [top5_dd] LaMelo Ball DD (27.3%) MISS actual 1
+  [top5_dd] Rudy Gobert DD (55.0%) HIT actual 2
+  [top5_dd] Trey Lyles DD (10.5%) MISS actual 0
+  [top5_ffg] Jamal Murray FFG (11.4%) MISS actual 0
+  [top5_ffg] Nikola Jokic FFG (10.2%) MISS actual 0
+  [top5_ffg] Jaden McDaniels FFG (10.6%) HIT actual 1
+  [top5_ffg] Ayo Dosunmu FFG (10.5%) MISS actual 0
+  [top5_ffg] LaMelo Ball FFG (12.0%) MISS actual 0
+  [top5_q3all] Jamal Murray Q3ALL (46.5%) MISS actual 2
+  [top5_q3all] Nikola Jokic Q3ALL (31.7%) MISS actual 2
+  [top5_q3all] Jaden McDaniels Q3ALL (27.4%) HIT actual 4
+  [top5_q3all] Ayo Dosunmu Q3ALL (29.7%) MISS actual 2
+  [top5_q3all] LaMelo Ball Q3ALL (46.3%) HIT actual 3
+=== GS @ PHX: GS 107-110 PHX | fav PHX 66.4% RIGHT | margin model +6.1 DK +8.5 actual +3 | total model 218.6 DK 219.5 actual 217 | Q1-3 80/91 | picks 8/26
+  RIGHT: PHX won as the model's favorite (66.4%); total within 2 pts; margin within 5; 5 of 8 main players within 4 pts of projection; 8 of 26 picks/parlays hit
+  WRONG: Brandon Williams 34 pts vs 16.5 (hot shooting (9-15 FG, 3-5 3PT)); Dejounte Murray 23 pts vs 11.4 (hot shooting (10-18 FG, 3-6 3PT)); Georges Niang 17 pts vs 7.2 (hot shooting (7-9 FG, 3-4 3PT)); Malevy Leons played 21 min unprojected (0 pts)
+  [best_sgp] Collin Gillespie 10+ pts + Collin Gillespie 3+ threes + Gary Payton II 1+ threes (23.5%) MISS 1/3 legs; missed: Collin Gillespie 3+ threes, Gary Payton II 1+ threes
+  [sgp4_bigger_payout] Dejounte Murray 1+ threes + Will Richard 1+ threes + Dejounte Murray 10+ pts + Georges Niang 2+ ast (13.6%) MISS 2/4 legs; missed: Will Richard 1+ threes, Georges Niang 2+ ast
+  [sgp4_bigger_payout] Dejounte Murray 1+ threes + Khaman Maluach 6+ reb + Dejounte Murray 10+ pts + Brandon Williams 15+ pts (14.0%) HIT 4/4 legs
+  [sgp4_bigger_payout] Brandon Williams 1+ threes + Dejounte Murray 1+ threes + Brandon Williams 15+ pts + Georges Niang 2+ ast (13.9%) MISS 3/4 legs; missed: Georges Niang 2+ ast
+  [sgp4_boost_range] Collin Gillespie 2+ threes + Gary Payton II 4+ reb + Collin Gillespie 10+ pts + Devin Booker 4+ ast (25.1%) MISS 3/4 legs; missed: Gary Payton II 4+ reb
+  [sgp4_boost_range] Collin Gillespie 2+ threes + PHX moneyline + Gui Santos 20+ PRA + Collin Gillespie 10+ pts (25.7%) MISS 3/4 legs; missed: Gui Santos 20+ PRA
+  [sgp4_boost_range] Devin Booker 2+ threes + Devin Booker 25+ pts + PHX moneyline + Dejounte Murray 15+ PRA (25.8%) HIT 4/4 legs
+  [sgp4_safest] Brandin Podziemski 10+ pts + Collin Gillespie 2+ threes + Brandin Podziemski 2+ threes + Collin Gillespie 10+ pts (42.6%) HIT 4/4 legs
+  [sgp4_safest] Gui Santos 2+ ast + Gui Santos 4+ reb + Gui Santos 1+ threes + Gui Santos 10+ pts (48.7%) MISS 1/4 legs; missed: Gui Santos 4+ reb, Gui Santos 1+ threes, Gui Santos 10+ pts
+  [sgp4_safest] Brandin Podziemski 10+ pts + Gui Santos 2+ ast + Gui Santos 4+ reb + Brandin Podziemski 2+ threes (50.5%) MISS 3/4 legs; missed: Gui Santos 4+ reb
+  [top3_ml] PHX ML (66.4%) HIT 
+  [top3_q3] PHX 100+ thru Q3 (9.1%) MISS 
+  [top5_25pts] Devin Booker PTS 25+ (68.5%) HIT actual 32
+  [top5_3pm] Collin Gillespie 3PM 3+ (51.1%) MISS actual 2
+  [top5_3pm] Brandin Podziemski 3PM 3+ (50.1%) HIT actual 3
+  [top5_dd] Miles Bridges DD (19.2%) MISS actual 1
+  [top5_dd] Yaxel Lendeborg DD (31.3%) MISS actual 1
+  [top5_ffg] Devin Booker FFG (15.3%) MISS actual 0
+  [top5_q3all] Devin Booker Q3ALL (55.0%) MISS actual 2
+=== NO @ TOR: NO 95-108 TOR | fav TOR 61.3% RIGHT | margin model +4.1 DK +4.5 actual +13 | total model 223.2 DK 223.5 actual 203 | Q1-3 69/86 | picks 6/25
+  RIGHT: TOR won as the model's favorite (61.3%); 6 of 25 picks/parlays hit
+  WRONG: total 203 vs 223 projected (-20); 4 of 9 main players within 4 pts of projection; Zion Williamson 12 pts vs 22.1 (cold shooting (4-6 FG, 0-0 3PT)); Jakob Poeltl 20 pts vs 10.7 (hot shooting (10-11 FG, 0-0 3PT))
+  [sgp4_bigger_payout] Ja'Kobe Walter 2+ threes + RJ Barrett 6+ reb + RJ Barrett 20+ pts + RJ Barrett 4+ ast (13.8%) MISS 3/4 legs; missed: RJ Barrett 6+ reb
+  [sgp4_bigger_payout] Michael Porter Jr. 6+ reb + RJ Barrett 6+ reb + Michael Porter Jr. 15+ pts + RJ Barrett 4+ ast (13.4%) MISS 1/4 legs; missed: Michael Porter Jr. 6+ reb, RJ Barrett 6+ reb, Michael Porter Jr. 15+ pts
+  [sgp4_bigger_payout] TOR moneyline + RJ Barrett 6+ reb + Ja'Kobe Walter 15+ PRA + RJ Barrett 20+ pts (13.8%) MISS 2/4 legs; missed: RJ Barrett 6+ reb, Ja'Kobe Walter 15+ PRA
+  [sgp4_boost_range] Immanuel Quickley 2+ threes + Immanuel Quickley 15+ pts + Collin Murray-Boyles 10+ pts + Immanuel Quickley 6+ ast (26.0%) HIT 4/4 legs
+  [sgp4_boost_range] Immanuel Quickley 2+ threes + Immanuel Quickley 15+ pts + Jakob Poeltl 6+ reb + TOR moneyline (25.5%) HIT 4/4 legs
+  [sgp4_boost_range] Jeremiah Fears 10+ pts + Jeremiah Fears 1+ threes + Jeremiah Fears 4+ reb + Immanuel Quickley 6+ ast (25.5%) MISS 3/4 legs; missed: Jeremiah Fears 1+ threes
+  [sgp4_safest] Ja'Kobe Walter 1+ threes + Michael Porter Jr. 4+ reb + Michael Porter Jr. 10+ pts + Michael Porter Jr. 2+ threes (47.5%) MISS 3/4 legs; missed: Michael Porter Jr. 4+ reb
+  [sgp4_safest] Michael Porter Jr. 15+ PRA + RJ Barrett 4+ reb + RJ Barrett 1+ threes + RJ Barrett 15+ pts (50.3%) MISS 3/4 legs; missed: Michael Porter Jr. 15+ PRA
+  [sgp4_safest] Michael Porter Jr. 10+ pts + RJ Barrett 1+ threes + RJ Barrett 15+ pts + Michael Porter Jr. 2+ threes (43.8%) HIT 4/4 legs
+  [top3_ml] TOR ML (61.3%) HIT 
+  [top3_q3] TOR 100+ thru Q3 (10.9%) MISS 
+  [top5_25pts] RJ Barrett PTS 25+ (33.2%) HIT actual 27
+  [top5_25pts] Zion Williamson PTS 25+ (37.4%) MISS actual 12
+  [top5_ffg] RJ Barrett FFG (11.6%) MISS actual 0
+  [top5_ffg] Zion Williamson FFG (11.1%) MISS actual 0
+  [top5_q3all] RJ Barrett Q3ALL (31.3%) HIT actual 4
+  [top5_q3all] Zion Williamson Q3ALL (36.5%) MISS actual 0
