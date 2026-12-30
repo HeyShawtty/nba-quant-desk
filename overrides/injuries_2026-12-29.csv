@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/29/26 9:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/29/26 9:45 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
 CHI,Nic Claxton,AVAIL,1,Official: Available (-)
@@ -93,10 +93,10 @@ SAC,Keegan Murray,OUT,0,Official: Out
 SAC,Sean Pedulla,OUT,0,Official: Out (G League - Two-Way)
 SAC,Ben Simmons,OUT,0,Official: Out
 HOU,Quadir Copeland,OUT,0,Official: Out (G League - Two-Way)
-HOU,Tari Eason,Q,0.5,Official: Questionable (Injury/Illness - Left IT Band Tightness)
+HOU,Tari Eason,OUT,0,Official: Out (Injury/Illness - Left IT Band Tightness)
 HOU,Julian Phillips,OUT,0,Official: Out (G League - Two-Way)
 HOU,Bruce Thornton,OUT,0,Official: Out (G League - On Assignment)
 LAL,Cameron Carr,OUT,0,Official: Out (Injury/Illness - Right Hip Contusion)
-LAL,Luka Doncic,Q,0.5,Official: Questionable
+LAL,Luka Doncic,AVAIL,1,Official: Available
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Adou Thiero,AVAIL,1,Official: Available (Injury/Illness - Face Mask)
