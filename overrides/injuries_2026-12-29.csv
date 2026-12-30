@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/29/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/29/26 9:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
 CHI,Nic Claxton,AVAIL,1,Official: Available (-)
@@ -74,19 +74,19 @@ BKN,Chaney Johnson,OUT,0,Official: Out (G League - Two-Way)
 BKN,Drake Powell,OUT,0,Official: Out (G League - On Assignment)
 BKN,Ben Saraf,OUT,0,Official: Out (G League - On Assignment)
 BKN,Nolan Traore,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
-POR,Branden Carlson,Q,0.5,Official: Questionable (G League - On Assignment)
-POR,Donovan Clingan,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Sprain)
-POR,Jayson Kent,Q,0.5,Official: Questionable (G League - Two-Way)
+POR,Branden Carlson,AVAIL,1,Official: Available (G League - On Assignment)
+POR,Donovan Clingan,AVAIL,1,Official: Available (Injury/Illness - Right Ankle Sprain)
+POR,Jayson Kent,OUT,0,Official: Out (G League - Two-Way)
 POR,Vit Krejci,OUT,0,Official: Out (Injury/Illness - Left Ankle Fracture)
 POR,Damian Lillard,AVAIL,1,Official: Available
 POR,Shaedon Sharpe,OUT,0,Official: Out
-POR,John Tonje,Q,0.5,Official: Questionable (G League - Two-Way)
-POR,Hansen Yang,Q,0.5,Official: Questionable (G League - On Assignment)
+POR,John Tonje,OUT,0,Official: Out (G League - Two-Way)
+POR,Hansen Yang,AVAIL,1,Official: Available (G League - On Assignment)
 POR,Chris Youngblood,OUT,0,Official: Out (G League - Two-Way)
 PHI,Jaylen Brown,OUT,0,Official: Out
-PHI,Joel Embiid,Q,0.5,Official: Questionable (Sprain/Bone Bruise Injury)
+PHI,Joel Embiid,AVAIL,1,Official: Available (Sprain/Bone Bruise Injury)
 PHI,Ariel Hukporti,OUT,0,Official: Out
-PHI,LeBron James,Q,0.5,Official: Questionable
+PHI,LeBron James,AVAIL,1,Official: Available
 SAC,Leaky Black,OUT,0,Official: Out (Injury/Illness - Left Plantar Fasciitis)
 SAC,Jonathan Mogbo,OUT,0,Official: Out (G League - Two-Way)
 SAC,Keegan Murray,OUT,0,Official: Out
