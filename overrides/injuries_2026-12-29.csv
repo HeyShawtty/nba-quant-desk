@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/29/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/29/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
 CHI,Nic Claxton,AVAIL,1,Official: Available (-)
@@ -56,15 +56,18 @@ OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 OKC,Cason Wallace,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 OKC,Jalen Williams,OUT,0,Official: Out (Injury/Illness - Left Ankle Surgery)
 OKC,Jaylin Williams,OUT,0,Official: Out (Injury/Illness - Illness)
+SA,Maliq Brown,OUT,0,Official: Out (G League - Two-Way)
 SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SA,Keldon Johnson,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
-SA,Jordan McLaughlin,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+SA,David Jones Garcia,OUT,0,Official: Out (G League - Two-Way)
+SA,Jordan McLaughlin,AVAIL,1,Official: Available (-)
 SA,Jayden Quaintance,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
-SA,Victor Wembanyama,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
+SA,Victor Wembanyama,AVAIL,1,Official: Available (-)
 MEM,GG Jackson,OUT,0,Official: Out
 MEM,Ty Jerome,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MEM,Karim Lopez,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
-MEM,Kris Murray,Q,0.5,Official: Questionable (Injury/Illness - Low Back Soreness)
+MEM,Jahmai Mashack,OUT,0,Official: Out (G League - Two-Way)
+MEM,Kris Murray,OUT,0,Official: Out (Injury/Illness - Low Back Soreness)
 MEM,Quinten Post,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 MEM,Richie Saunders,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 BKN,Chaney Johnson,OUT,0,Official: Out (G League - Two-Way)
