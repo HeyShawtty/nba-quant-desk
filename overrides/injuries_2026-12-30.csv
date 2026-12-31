@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/30/26 8:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/30/26 9:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 NO,Saddiq Bey,OUT,0,Official: Out (Injury/Illness - Illness)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
@@ -51,9 +51,9 @@ PHX,Koa Peat,OUT,0,Official: Out
 PHX,Duop Reath,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 HOU,Kevin Durant,OUT,0,Official: Out (Rest)
-HOU,Tari Eason,Q,0.5,Official: Questionable (Injury/Illness - Left IT Band Tightness)
+HOU,Tari Eason,OUT,0,Official: Out (Injury/Illness - Left IT Band Tightness)
 HOU,Julian Phillips,OUT,0,Official: Out (G League - Two-Way)
-HOU,Alperen Sengun,Q,0.5,Official: Questionable (Injury/Illness - Right Hand Sprain)
+HOU,Alperen Sengun,AVAIL,1,Official: Available (Injury/Illness - Right Hand Sprain)
 HOU,Fred VanVleet,OUT,0,Official: Out
 GS,Jimmy Butler III,OUT,0,Official: Out
 GS,Stephen Curry,OUT,0,Official: Out
