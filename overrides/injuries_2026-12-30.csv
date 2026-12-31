@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/30/26 6:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/30/26 7:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 NO,Saddiq Bey,OUT,0,Official: Out (Injury/Illness - Illness)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
@@ -59,6 +59,6 @@ GS,Stephen Curry,OUT,0,Official: Out
 GS,Draymond Green,OUT,0,Official: Out (Not With Team)
 GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out (Not With Team)
-GS,Gary Payton II,Q,0.5,Official: Questionable
+GS,Gary Payton II,OUT,0,Official: Out
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
 GS,Will Richard,Q,0.5,Official: Questionable
