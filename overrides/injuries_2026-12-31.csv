@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/31/26 12:30 PM ET (read automatically). Not yet submitted: NO, NY, PHX.
+# Source: NBA official injury report 12/31/26 2:30 PM ET (read automatically). Not yet submitted: NY, PHX.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 SA,Maliq Brown,OUT,0,Official: Out (G League - Two-Way)
 SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
@@ -14,9 +14,9 @@ CHA,Grant Williams,OUT,0,Official: Out (Personal Reasons)
 LAC,Bradley Beal,OUT,0,Official: Out
 LAC,Darius Garland,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
 LAC,Nick Martinelli,OUT,0,Official: Out (G League - Two-Way)
-LAC,Baba Miller,Q,0.5,Official: Questionable
+LAC,Baba Miller,OUT,0,Official: Out
 LAC,Jordan Miller,OUT,0,Official: Out
-LAC,Keaton Wagler,Q,0.5,Official: Questionable (Injury/Illness - Left Shoulder)
+LAC,Keaton Wagler,AVAIL,1,Official: Available (Injury/Illness - Left Shoulder)
 CLE,Zack Austin,OUT,0,Official: Out (G League - Two-Way)
 CLE,Norchad Omier,OUT,0,Official: Out (G League - Two-Way)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
@@ -27,14 +27,15 @@ MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
 MIL,Kyle Kuzma,OUT,0,Official: Out
 MIL,Ryan Rollins,OUT,0,Official: Out (Injury/Illness - Lumbar spine spasm)
 MIL,Myles Turner,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
-ATL,Rafael Castro,Q,0.5,Official: Questionable (G League - Two-Way)
-ATL,RayJ Dennis,Q,0.5,Official: Questionable (G League - Two-Way)
+ATL,Rafael Castro,AVAIL,1,Official: Available (G League - Two-Way)
+ATL,RayJ Dennis,AVAIL,1,Official: Available (G League - Two-Way)
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
 ATL,Jalen Johnson,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
+ATL,Jock Landale,OUT,0,Official: Out
 ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
 ATL,Aaron Wiggins,OUT,0,Official: Out
-ATL,Jalen Wilson,Q,0.5,Official: Questionable (G League - Two-Way)
+ATL,Jalen Wilson,AVAIL,1,Official: Available (G League - Two-Way)
 ORL,Paolo Banchero,OUT,0,Official: Out
 ORL,Goga Bitadze,OUT,0,Official: Out
 ORL,Jonathan Isaac,OUT,0,Official: Out
@@ -43,7 +44,7 @@ ORL,Noah Penda,OUT,0,Official: Out
 ORL,Franz Wagner,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 IND,Tyrese Haliburton,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 IND,Quenton Jackson,OUT,0,Official: Out
-IND,T.J. McConnell,Q,0.5,Official: Questionable
+IND,T.J. McConnell,AVAIL,1,Official: Available
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
 DEN,Trevon Brazile,OUT,0,Official: Out (Injury/Illness - Right Thumb Sprain)
 DEN,Rui Hachimura,OUT,0,Official: Out (Injury/Illness - Illness)
@@ -60,17 +61,27 @@ BKN,Drake Powell,OUT,0,Official: Out (G League - On Assignment)
 BKN,Ben Saraf,OUT,0,Official: Out (G League - On Assignment)
 BKN,Nolan Traore,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SAC,Leaky Black,OUT,0,Official: Out (Injury/Illness - Left Plantar Fasciitis)
-SAC,De'Andre Hunter,Q,0.5,Official: Questionable
-SAC,Jonathan Mogbo,OUT,0,Official: Out (G League - Two-Way)
-SAC,Keegan Murray,Q,0.5,Official: Questionable
-SAC,Sean Pedulla,OUT,0,Official: Out (G League - Two-Way)
-SAC,Ben Simmons,OUT,0,Official: Out (Injury/Illness - Right Achilles Tendon)
+SAC,De'Andre Hunter,OUT,0,Official: Out
+SAC,Jonathan Mogbo,AVAIL,1,Official: Available (G League - Two-Way)
+SAC,Keegan Murray,AVAIL,1,Official: Available
+SAC,Sean Pedulla,AVAIL,1,Official: Available (G League - Two-Way)
+SAC,Ben Simmons,OUT,0,Official: Out
 SAC,Gabe Vincent,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
-LAL,Cameron Carr,Q,0.9,Official: Probable (Injury/Illness - Right Hip Contusion)
+LAL,Cameron Carr,AVAIL,1,Official: Available (Injury/Illness - Right Hip Contusion)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
+LAL,Walker Kessler,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 LAL,Adou Thiero,AVAIL,1,Official: Available (Injury/Illness - Face Mask)
+NO,Saddiq Bey,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
+NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
+NO,Herbert Jones,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Soreness)
+NO,Jaron Pierre Jr.,Q,0.9,Official: Probable (G League - Two-Way)
+NO,Michael Porter Jr.,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
+NO,Zion Williamson,OUT,0,Official: Out (Injury/Illness - Lower Back Pain)
 MIA,Tre Donaldson,OUT,0,Official: Out (G League - Two-Way)
 MIA,Vladislav Goldin,OUT,0,Official: Out (G League - Two-Way)
+MIA,Tim Hardaway Jr.,Q,0.5,Official: Questionable (Injury/Illness - Head illness)
 OKC,Chet Holmgren,OUT,0,Official: Out
 OKC,Ajay Mitchell,OUT,0,Official: Out
 OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
