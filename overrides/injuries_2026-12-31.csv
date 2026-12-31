@@ -1,19 +1,22 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/31/26 3:30 AM ET (read automatically). Not yet submitted: NO, NY, PHX.
+# Source: NBA official injury report 12/31/26 12:30 PM ET (read automatically). Not yet submitted: NO, NY, PHX.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
+SA,Maliq Brown,OUT,0,Official: Out (G League - Two-Way)
 SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 SA,Keldon Johnson,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
+SA,David Jones Garcia,OUT,0,Official: Out (G League - Two-Way)
 SA,Jayden Quaintance,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 CHA,Michael Ajayi,OUT,0,Official: Out (G League - Two-Way)
 CHA,PJ Hall,OUT,0,Official: Out (G League - Two-Way)
 CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 CHA,Coby White,OUT,0,Official: Out (Injury/Illness - Left Groin Strain)
+CHA,Grant Williams,OUT,0,Official: Out (Personal Reasons)
 LAC,Bradley Beal,OUT,0,Official: Out
 LAC,Darius Garland,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
 LAC,Nick Martinelli,OUT,0,Official: Out (G League - Two-Way)
 LAC,Baba Miller,Q,0.5,Official: Questionable
 LAC,Jordan Miller,OUT,0,Official: Out
-LAC,Keaton Wagler,Q,0.5,Official: Questionable
+LAC,Keaton Wagler,Q,0.5,Official: Questionable (Injury/Illness - Left Shoulder)
 CLE,Zack Austin,OUT,0,Official: Out (G League - Two-Way)
 CLE,Norchad Omier,OUT,0,Official: Out (G League - Two-Way)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
@@ -61,7 +64,7 @@ SAC,De'Andre Hunter,Q,0.5,Official: Questionable
 SAC,Jonathan Mogbo,OUT,0,Official: Out (G League - Two-Way)
 SAC,Keegan Murray,Q,0.5,Official: Questionable
 SAC,Sean Pedulla,OUT,0,Official: Out (G League - Two-Way)
-SAC,Ben Simmons,OUT,0,Official: Out
+SAC,Ben Simmons,OUT,0,Official: Out (Injury/Illness - Right Achilles Tendon)
 SAC,Gabe Vincent,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
 LAL,Cameron Carr,Q,0.9,Official: Probable (Injury/Illness - Right Hip Contusion)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
