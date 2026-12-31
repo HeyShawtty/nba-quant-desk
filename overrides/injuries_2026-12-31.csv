@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/31/26 2:30 PM ET (read automatically). Not yet submitted: NY, PHX.
+# Source: NBA official injury report 12/31/26 3:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 SA,Maliq Brown,OUT,0,Official: Out (G League - Two-Way)
 SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
@@ -12,7 +12,7 @@ CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 CHA,Coby White,OUT,0,Official: Out (Injury/Illness - Left Groin Strain)
 CHA,Grant Williams,OUT,0,Official: Out (Personal Reasons)
 LAC,Bradley Beal,OUT,0,Official: Out
-LAC,Darius Garland,Q,0.5,Official: Questionable (Injury/Illness - Left Ankle Sprain)
+LAC,Darius Garland,AVAIL,1,Official: Available (Injury/Illness - Left Ankle Sprain)
 LAC,Nick Martinelli,OUT,0,Official: Out (G League - Two-Way)
 LAC,Baba Miller,OUT,0,Official: Out
 LAC,Jordan Miller,OUT,0,Official: Out
@@ -87,3 +87,11 @@ OKC,Ajay Mitchell,OUT,0,Official: Out
 OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 OKC,Cason Wallace,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 OKC,Jalen Williams,OUT,0,Official: Out (Injury/Illness - Left Ankle Surgery)
+NY,OG Anunoby,OUT,0,Official: Out (Injury/Illness - Left Toe Sprain)
+NY,Jalen Brunson,Q,0.5,Official: Questionable
+NY,Mohamed Diawara,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
+NY,Miles McBride,OUT,0,Official: Out (Injury/Illness - Left Athletic Pubalgia)
+NY,Landry Shamet,OUT,0,Official: Out
+PHX,Dillon Brooks,OUT,0,Official: Out
+PHX,Koa Peat,OUT,0,Official: Out
+PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
