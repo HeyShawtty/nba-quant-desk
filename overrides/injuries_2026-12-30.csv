@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/30/26 7:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/30/26 8:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 NO,Saddiq Bey,OUT,0,Official: Out (Injury/Illness - Illness)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
@@ -38,7 +38,7 @@ NY,Miles McBride,OUT,0,Official: Out (Injury/Illness - Left Athletic Pubalgia)
 NY,Landry Shamet,AVAIL,1,Official: Available (Injury/Illness - Right Calf Strain)
 UTAH,Jonas Aidoo,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Josh Green,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
-UTAH,Jaxson Hayes,Q,0.5,Official: Questionable (Injury/Illness - Left Knee Tendinitis)
+UTAH,Jaxson Hayes,OUT,0,Official: Out (Injury/Illness - Left Knee Tendinitis)
 UTAH,Chucky Hepburn,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Harrison Ingram,OUT,0,Official: Out (G League - Two-Way)
 UTAH,Jusuf Nurkic,OUT,0,Official: Out
@@ -48,6 +48,7 @@ PHI,Ariel Hukporti,OUT,0,Official: Out
 PHI,LeBron James,OUT,0,Official: Out
 PHX,Dillon Brooks,OUT,0,Official: Out
 PHX,Koa Peat,OUT,0,Official: Out
+PHX,Duop Reath,OUT,0,Official: Out (G League - Two-Way)
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 HOU,Kevin Durant,OUT,0,Official: Out (Rest)
 HOU,Tari Eason,Q,0.5,Official: Questionable (Injury/Illness - Left IT Band Tightness)
@@ -61,4 +62,4 @@ GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Moses Moody,OUT,0,Official: Out (Not With Team)
 GS,Gary Payton II,OUT,0,Official: Out
 GS,Kristaps Porzingis,OUT,0,Official: Out (Not With Team)
-GS,Will Richard,Q,0.5,Official: Questionable
+GS,Will Richard,AVAIL,1,Official: Available
