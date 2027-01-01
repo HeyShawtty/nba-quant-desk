@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 12/31/26 5:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 12/31/26 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 SA,Maliq Brown,OUT,0,Official: Out (G League - Two-Way)
 SA,De'Aaron Fox,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
@@ -69,29 +69,30 @@ SAC,Ben Simmons,OUT,0,Official: Out
 SAC,Gabe Vincent,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
 LAL,Cameron Carr,AVAIL,1,Official: Available (Injury/Illness - Right Hip Contusion)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
-LAL,Walker Kessler,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+LAL,Walker Kessler,OUT,0,Official: Out (Injury/Illness - Illness)
 LAL,Adou Thiero,AVAIL,1,Official: Available (Injury/Illness - Face Mask)
 NO,Saddiq Bey,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
-NO,Herbert Jones,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Soreness)
+NO,Herbert Jones,OUT,0,Official: Out (Injury/Illness - Right Ankle Soreness)
 NO,Jaron Pierre Jr.,Q,0.9,Official: Probable (G League - Two-Way)
-NO,Michael Porter Jr.,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+NO,Michael Porter Jr.,OUT,0,Official: Out (Injury/Illness - Illness)
 NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
 NO,Zion Williamson,OUT,0,Official: Out (Injury/Illness - Lower Back Pain)
 MIA,Tre Donaldson,OUT,0,Official: Out (G League - Two-Way)
 MIA,Vladislav Goldin,OUT,0,Official: Out (G League - Two-Way)
-MIA,Tim Hardaway Jr.,Q,0.5,Official: Questionable (Injury/Illness - Head illness)
+MIA,Tim Hardaway Jr.,OUT,0,Official: Out (Injury/Illness - Head illness)
 OKC,Chet Holmgren,OUT,0,Official: Out
 OKC,Ajay Mitchell,OUT,0,Official: Out
 OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
 OKC,Cason Wallace,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
 OKC,Jalen Williams,OUT,0,Official: Out (Injury/Illness - Left Ankle Surgery)
 NY,OG Anunoby,OUT,0,Official: Out (Injury/Illness - Left Toe Sprain)
-NY,Jalen Brunson,Q,0.5,Official: Questionable
+NY,Jalen Brunson,AVAIL,1,Official: Available
 NY,Mohamed Diawara,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
 NY,Miles McBride,OUT,0,Official: Out (Injury/Illness - Left Athletic Pubalgia)
 NY,Landry Shamet,OUT,0,Official: Out
 PHX,Dillon Brooks,OUT,0,Official: Out
+PHX,Dejounte Murray,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 PHX,Koa Peat,OUT,0,Official: Out
 PHX,Mark Williams,OUT,0,Official: Out (Injury/Illness - Left Shoulder Surgery)
