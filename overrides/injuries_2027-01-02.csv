@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 01/02/27 12:30 AM ET (read automatically). Not yet submitted: DAL, UTAH, BOS.
+# Source: NBA official injury report 01/02/27 3:15 AM ET (read automatically). Not yet submitted: DAL, UTAH, BOS.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 CLE,Jarrett Allen,Q,0.5,Official: Questionable
 CLE,Zack Austin,OUT,0,Official: Out (G League - Two-Way)
