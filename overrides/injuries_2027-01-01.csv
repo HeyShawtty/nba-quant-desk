@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 01/01/27 7:00 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 01/01/27 7:30 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 SA,Stephon Castle,OUT,0,Official: Out (Rest)
 SA,Julian Champagnie,OUT,0,Official: Out (Rest)
@@ -46,18 +46,18 @@ MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
 MIL,Kyle Kuzma,OUT,0,Official: Out
 MIL,Ryan Rollins,OUT,0,Official: Out (Injury/Illness - Lumbar Spine Spasm)
 MIL,Myles Turner,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
-DAL,Cooper Flagg,Q,0.25,Official: Doubtful (Injury/Illness - Right Arm Contusion)
-DAL,Daniel Gafford,Q,0.25,Official: Doubtful (Injury/Illness - Left Knee Sprain)
+DAL,Cooper Flagg,OUT,0,Official: Out (Injury/Illness - Right Arm Contusion)
+DAL,Daniel Gafford,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
 DAL,Jett Howard,OUT,0,Official: Out (Injury/Illness - Right Knee Sprain)
 DAL,Kyrie Irving,OUT,0,Official: Out
 DAL,Tobi Lawal,OUT,0,Official: Out
 DAL,Dereck Lively II,OUT,0,Official: Out (Injury/Illness - Right Foot Surgery)
-DAL,Caleb Martin,Q,0.25,Official: Doubtful (Injury/Illness - Left Ankle Contusion)
+DAL,Caleb Martin,OUT,0,Official: Out (Injury/Illness - Left Ankle Contusion)
 DAL,P.J. Washington,OUT,0,Official: Out
 HOU,Quadir Copeland,OUT,0,Official: Out (G League - Two-Way)
-HOU,Tari Eason,Q,0.5,Official: Questionable (Injury/Illness - Left IT Band Strain)
+HOU,Tari Eason,AVAIL,1,Official: Available (Injury/Illness - Left IT Band Strain)
 HOU,Julian Phillips,OUT,0,Official: Out (G League - Two-Way)
-HOU,Marcus Smart,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+HOU,Marcus Smart,OUT,0,Official: Out (Injury/Illness - Illness)
 BOS,Devin Carter,OUT,0,Official: Out (Injury/Illness - Right Wrist Sprain)
 BOS,Mitchell Robinson,OUT,0,Official: Out (Rest)
 BOS,Jayson Tatum,OUT,0,Official: Out (Rest)
