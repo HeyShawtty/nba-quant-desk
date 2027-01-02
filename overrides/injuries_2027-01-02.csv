@@ -1,14 +1,16 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 01/02/27 3:15 AM ET (read automatically). Not yet submitted: DAL, UTAH, BOS.
+# Source: NBA official injury report 01/02/27 12:30 PM ET (read automatically). Not yet submitted: DAL, UTAH, BOS.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
-CLE,Jarrett Allen,Q,0.5,Official: Questionable
+CLE,Jarrett Allen,OUT,0,Official: Out
 CLE,Zack Austin,OUT,0,Official: Out (G League - Two-Way)
 CLE,Norchad Omier,OUT,0,Official: Out (G League - Two-Way)
+CLE,Craig Porter Jr.,OUT,0,Official: Out (Injury/Illness - Illness)
 CLE,Nae'Qwan Tomlin,OUT,0,Official: Out
-CLE,Jaylon Tyson,Q,0.5,Official: Questionable
+CLE,Jaylon Tyson,AVAIL,1,Official: Available
 CLE,Ernest Udeh Jr.,OUT,0,Official: Out (G League - Two-Way)
 CHA,Michael Ajayi,OUT,0,Official: Out (G League - Two-Way)
 CHA,PJ Hall,OUT,0,Official: Out (G League - Two-Way)
+CHA,Ryan Kalkbrenner,OUT,0,Official: Out (Injury/Illness - Left Thigh Soreness)
 CHA,Kon Knueppel,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strain)
 CHA,Coby White,OUT,0,Official: Out (Injury/Illness - Left Groin Strain)
 NY,OG Anunoby,Q,0.5,Official: Questionable (Injury/Illness - Left Toe Sprain)
@@ -24,14 +26,14 @@ MIA,Tre Donaldson,OUT,0,Official: Out (G League - Two-Way)
 MIA,Vladislav Goldin,OUT,0,Official: Out (G League - Two-Way)
 MIA,Tim Hardaway Jr.,Q,0.5,Official: Questionable (Injury/Illness - Head Illness)
 MIA,Pelle Larsson,Q,0.9,Official: Probable (Injury/Illness - Left Ankle Soreness)
-NO,Saddiq Bey,Q,0.9,Official: Probable (Injury/Illness - Illness)
+NO,Saddiq Bey,AVAIL,1,Official: Available (Injury/Illness - Illness)
 NO,Malik Dia,OUT,0,Official: Out (G League - Two-Way)
 NO,AJ Johnson,OUT,0,Official: Out (G League - On Assignment)
-NO,Herbert Jones,Q,0.5,Official: Questionable (Injury/Illness - Right Ankle Sprain)
-NO,Jaron Pierre Jr.,Q,0.5,Official: Questionable (G League - Two-Way)
-NO,Michael Porter Jr.,Q,0.5,Official: Questionable (Injury/Illness - Illness)
+NO,Herbert Jones,AVAIL,1,Official: Available (Injury/Illness - Right Ankle Sprain)
+NO,Jaron Pierre Jr.,OUT,0,Official: Out (G League - Two-Way)
+NO,Michael Porter Jr.,AVAIL,1,Official: Available (Injury/Illness - Illness)
 NO,Julian Reese,OUT,0,Official: Out (G League - Two-Way)
-NO,Zion Williamson,Q,0.9,Official: Probable (Injury/Illness - Lower Back Pain)
+NO,Zion Williamson,AVAIL,1,Official: Available (Injury/Illness - Lower Back Pain)
 MIN,Joan Beringer,OUT,0,Official: Out (Injury/Illness - Left Knee Sprain)
 MIN,Jaylen Clark,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
 MIN,Anthony Edwards,OUT,0,Official: Out
@@ -42,22 +44,23 @@ IND,Tyrese Haliburton,OUT,0,Official: Out (Injury/Illness - Left Hamstring Strai
 IND,Quenton Jackson,OUT,0,Official: Out
 IND,Ben Sheppard,OUT,0,Official: Out (Injury/Illness - Left Meniscus Surgery)
 ATL,Rafael Castro,Q,0.5,Official: Questionable (G League - Two-Way)
-ATL,RayJ Dennis,Q,0.5,Official: Questionable (G League - Two-Way)
+ATL,RayJ Dennis,Q,0.25,Official: Doubtful (G League - Two-Way)
 ATL,Mouhamed Gueye,OUT,0,Official: Out (Injury/Illness - Left Foot Fracture)
 ATL,Jalen Johnson,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
+ATL,Corey Kispert,OUT,0,Official: Out (Personal Reasons)
 ATL,Jock Landale,OUT,0,Official: Out
 ATL,Asa Newell,OUT,0,Official: Out (Injury/Illness - Left Great Toe Surgery)
 ATL,Henri Veesaar,OUT,0,Official: Out
-ATL,Aaron Wiggins,OUT,0,Official: Out
+ATL,Aaron Wiggins,OUT,0,Official: Out (Injury/Illness - Left Achilles Tendinitis)
 ATL,Jalen Wilson,Q,0.5,Official: Questionable (G League - Two-Way)
 LAL,Quentin Grimes,AVAIL,1,Official: Available (Injury/Illness - Right Finger Splint)
 LAL,Walker Kessler,Q,0.5,Official: Questionable (Injury/Illness - Illness)
 LAL,Adou Thiero,AVAIL,1,Official: Available (Injury/Illness - Face Mask)
 CHI,Tobe Awaka,OUT,0,Official: Out (G League - Two-Way)
-CHI,Josh Giddey,Q,0.5,Official: Questionable
-CHI,Jaylin Sellers,OUT,0,Official: Out (G League - Two-Way)
+CHI,Josh Giddey,Q,0.25,Official: Doubtful
+CHI,Jaylin Sellers,AVAIL,1,Official: Available (-)
 CHI,Jalen Smith,OUT,0,Official: Out (Injury/Illness - Left Calf Strain)
-CHI,Dailyn Swain,OUT,0,Official: Out (G League - On Assignment)
+CHI,Dailyn Swain,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 OKC,Chet Holmgren,OUT,0,Official: Out
 OKC,Ajay Mitchell,OUT,0,Official: Out
 OKC,Thomas Sorber,OUT,0,Official: Out (Injury/Illness - Right Knee Surgery)
@@ -67,7 +70,7 @@ BKN,Chaney Johnson,OUT,0,Official: Out (G League - Two-Way)
 BKN,Drake Powell,OUT,0,Official: Out (G League - On Assignment)
 BKN,Ben Saraf,OUT,0,Official: Out (G League - On Assignment)
 BKN,Nolan Traore,OUT,0,Official: Out (Injury/Illness - Right Hamstring Strain)
-GS,Jimmy Butler III,OUT,0,Official: Out (Injury/Illness - Right ACL Repair /)
+GS,Jimmy Butler III,OUT,0,Official: Out
 GS,Stephen Curry,Q,0.9,Official: Probable
 GS,De'Anthony Melton,OUT,0,Official: Out
 GS,Gary Payton II,OUT,0,Official: Out
