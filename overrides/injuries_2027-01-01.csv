@@ -1,5 +1,5 @@
 team,name,status,p_play,note
-# Source: NBA official injury report 01/01/27 4:30 PM ET (read automatically). All listed teams submitted.
+# Source: NBA official injury report 01/01/27 7:00 PM ET (read automatically). All listed teams submitted.
 # status: OUT, Q (p_play: Doubtful 0.25, Questionable 0.5, Probable 0.9) or AVAIL.
 SA,Stephon Castle,OUT,0,Official: Out (Rest)
 SA,Julian Champagnie,OUT,0,Official: Out (Rest)
@@ -25,8 +25,8 @@ TOR,Scottie Barnes,OUT,0,Official: Out (Injury/Illness - Right Knee Strain)
 TOR,Trayce Jackson-Davis,OUT,0,Official: Out (Injury/Illness - Left Ankle Sprain)
 TOR,Tyreke Key,OUT,0,Official: Out (G League - Two-Way)
 TOR,Kawhi Leonard,OUT,0,Official: Out (Injury/Illness - Left Knee Surgery)
-TOR,Jakob Poeltl,Q,0.5,Official: Questionable (Injury/Illness - Right Rib Contusion)
-TOR,Immanuel Quickley,Q,0.5,Official: Questionable (Injury/Illness - Right Finger Sprain)
+TOR,Jakob Poeltl,OUT,0,Official: Out (Injury/Illness - Right Rib Contusion)
+TOR,Immanuel Quickley,AVAIL,1,Official: Available (Injury/Illness - Right Finger Sprain)
 ORL,Paolo Banchero,OUT,0,Official: Out
 ORL,Goga Bitadze,OUT,0,Official: Out
 ORL,Jonathan Isaac,OUT,0,Official: Out
@@ -38,13 +38,13 @@ DET,Cade Cunningham,OUT,0,Official: Out
 DET,Elijah Harkless,OUT,0,Official: Out (G League - Two-Way)
 DET,Ugonna Onyenso,OUT,0,Official: Out (G League - Two-Way)
 DET,Taurean Prince,OUT,0,Official: Out
-PHI,Kentavious Caldwell-Pope,Q,0.5,Official: Questionable (Injury/Illness - Left Toe Sprain)
-PHI,VJ Edgecombe,Q,0.5,Official: Questionable
+PHI,Kentavious Caldwell-Pope,OUT,0,Official: Out (Injury/Illness - Left Toe Sprain)
+PHI,VJ Edgecombe,OUT,0,Official: Out
 PHI,Ariel Hukporti,OUT,0,Official: Out
 MIL,Jaime Jaquez Jr.,OUT,0,Official: Out (Injury/Illness - Left Ankle Synovitis)
 MIL,Kam Jones,OUT,0,Official: Out (G League - Two-Way)
 MIL,Kyle Kuzma,OUT,0,Official: Out
-MIL,Ryan Rollins,Q,0.5,Official: Questionable (Injury/Illness - Lumbar Spine Spasm)
+MIL,Ryan Rollins,OUT,0,Official: Out (Injury/Illness - Lumbar Spine Spasm)
 MIL,Myles Turner,OUT,0,Official: Out (Injury/Illness - Right MCL Sprain)
 DAL,Cooper Flagg,Q,0.25,Official: Doubtful (Injury/Illness - Right Arm Contusion)
 DAL,Daniel Gafford,Q,0.25,Official: Doubtful (Injury/Illness - Left Knee Sprain)
@@ -66,6 +66,6 @@ UTAH,Ace Bailey,OUT,0,Official: Out
 UTAH,Josh Green,OUT,0,Official: Out (Injury/Illness - Right Ankle Sprain)
 UTAH,Jaxson Hayes,OUT,0,Official: Out (Injury/Illness - Left Knee Tendinitis)
 UTAH,Chucky Hepburn,AVAIL,1,Official: Available (G League - Two-Way)
-UTAH,Harrison Ingram,Q,0.5,Official: Questionable (G League - Two-Way)
+UTAH,Harrison Ingram,AVAIL,1,Official: Available (G League - Two-Way)
 UTAH,Jusuf Nurkic,OUT,0,Official: Out
 UTAH,Darryn Peterson,OUT,0,Official: Out (Injury/Illness - Right Adductor Strain)
