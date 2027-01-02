@@ -1,0 +1,136 @@
+SLATE 2027-01-01: 6 games | model favorite won 5/6 | 4 overs, 2 unders vs DK | total MAE model 7.4 vs DK 6.7 | margin MAE model 10.8 vs DK 11.8 | headline picks & parlays 41/161 | players projected 15+ min: 94 | pts MAE 4.9, within 5 pts 58.5% | causes: on track 52, minutes short 19, minutes surplus 9, hot shooting 8, cold shooting 6
+=== BOS @ UTAH: BOS 121-107 UTAH | fav BOS 76.6% RIGHT | margin model -10.6 DK -8.5 actual -14 | total model 227.5 DK 224.5 actual 228 | Q1-3 97/88 | picks 8/44
+  RIGHT: BOS won as the model's favorite (76.6%); total within 1 pts; margin within 5; 8 of 44 picks/parlays hit
+  WRONG: 1 of 11 main players within 4 pts of projection; Derrick White 28 pts vs 17.4 (hot shooting (9-20 FG, 3-9 3PT)); Neemias Queta 4 pts vs 14.0 (minutes short (19 vs 27): fouls, injury or rotation); Payton Pritchard 10 pts vs 19.5 (cold shooting (4-11 FG, 2-7 3PT))
+  [best_sgp] Lauri Markkanen 20+ pts + Lauri Markkanen 8+ reb + Lauri Markkanen 3+ threes (23.5%) MISS 1/3 legs; missed: Lauri Markkanen 20+ pts, Lauri Markkanen 8+ reb
+  [sgp4_bigger_payout] Brice Sensabaugh 2+ ast + Brice Sensabaugh 2+ threes + Cam Thomas 20+ PRA + Over 224.5 (14.0%) MISS 3/4 legs; missed: Brice Sensabaugh 2+ threes
+  [sgp4_bigger_payout] Baylor Scheierman 15+ PRA + Cam Thomas 20+ PRA + Over 224.5 + BOS -8.5 (14.0%) MISS 3/4 legs; missed: Baylor Scheierman 15+ PRA
+  [sgp4_bigger_payout] Svi Mykhailiuk 2+ threes + Derrick White 25+ PRA + Cam Thomas 20+ PRA + Over 224.5 (14.0%) HIT 4/4 legs
+  [sgp4_boost_range] Paul George 3+ threes + Paul George 20+ pts + Neemias Queta 8+ reb + Lauri Markkanen 25+ PRA (25.9%) MISS 2/4 legs; missed: Neemias Queta 8+ reb, Lauri Markkanen 25+ PRA
+  [sgp4_boost_range] Paul George 3+ threes + Paul George 20+ pts + Keyonte George 15+ pts + Payton Pritchard 25+ PRA (25.6%) MISS 2/4 legs; missed: Keyonte George 15+ pts, Payton Pritchard 25+ PRA
+  [sgp4_boost_range] Paul George 3+ threes + Paul George 20+ pts + Sam Hauser 2+ threes + Baylor Scheierman 15+ PRA (25.9%) MISS 2/4 legs; missed: Sam Hauser 2+ threes, Baylor Scheierman 15+ PRA
+  [sgp4_safest] Paul George 4+ reb + Jaren Jackson Jr. 15+ PRA + Paul George 3+ threes + Paul George 20+ pts (46.3%) MISS 3/4 legs; missed: Jaren Jackson Jr. 15+ PRA
+  [sgp4_safest] Payton Pritchard 2+ threes + Lauri Markkanen 2+ threes + Payton Pritchard 15+ pts + Lauri Markkanen 15+ pts (42.9%) MISS 2/4 legs; missed: Payton Pritchard 15+ pts, Lauri Markkanen 15+ pts
+  [sgp4_safest] Payton Pritchard 2+ threes + Cam Thomas 1+ threes + Cam Thomas 10+ pts + Payton Pritchard 15+ pts (44.4%) MISS 3/4 legs; missed: Payton Pritchard 15+ pts
+  [top3_q3] UTAH 100+ thru Q3 (5.3%) MISS 
+  [top3_q3] BOS 100+ thru Q3 (20.6%) MISS 
+  [top5_25pts] Keyonte George PTS 25+ (19.5%) MISS actual 14
+  [top5_25pts] Lauri Markkanen PTS 25+ (24.4%) MISS actual 12
+  [top5_25pts] Paul George PTS 25+ (46.2%) HIT actual 33
+  [top5_25pts] Payton Pritchard PTS 25+ (25.6%) MISS actual 10
+  [top5_25pts] Derrick White PTS 25+ (17.2%) HIT actual 28
+  [top5_3pm] Lauri Markkanen 3PM 3+ (52.8%) HIT actual 3
+  [top5_3pm] Paul George 3PM 3+ (73.0%) HIT actual 4
+  [top5_3pm] Payton Pritchard 3PM 3+ (61.2%) MISS actual 2
+  [top5_3pm] Derrick White 3PM 3+ (50.2%) HIT actual 3
+  [top5_3pm] Sam Hauser 3PM 3+ (44.0%) MISS actual 0
+  [top5_dd] Keyonte George DD (28.4%) MISS actual 1
+  [top5_dd] Lauri Markkanen DD (27.3%) MISS actual 1
+  [top5_dd] Jaren Jackson Jr. DD (14.3%) MISS actual 1
+  [top5_dd] Paul George DD (14.4%) MISS actual 1
+  [top5_dd] Neemias Queta DD (38.1%) MISS actual 0
+  [top5_ffg] Lauri Markkanen FFG (8.6%) MISS actual 0
+  [top5_ffg] Paul George FFG (12.1%) HIT actual 1
+  [top5_ffg] Payton Pritchard FFG (10.1%) MISS actual 0
+  [top5_ffg] Derrick White FFG (8.8%) MISS actual 0
+  [top5_ffg] Neemias Queta FFG (8.2%) MISS actual 0
+  [top5_q3all] Keyonte George Q3ALL (21.8%) MISS actual 0
+  [top5_q3all] Lauri Markkanen Q3ALL (25.5%) MISS actual 0
+  [top5_q3all] Paul George Q3ALL (38.7%) MISS actual 2
+  [top5_q3all] Payton Pritchard Q3ALL (25.3%) MISS actual 0
+  [top5_q3all] Derrick White Q3ALL (19.4%) MISS actual 2
+=== DAL @ HOU: DAL 114-104 HOU | fav HOU 83.4% WRONG | margin model +13.4 DK +13.5 actual -10 | total model 219.3 DK 219.5 actual 218 | Q1-3 90/78 | picks 1/24
+  RIGHT: total within 1 pts; 6 of 11 main players within 4 pts of projection; 1 of 24 picks/parlays hit
+  WRONG: HOU lost at 83.4%; margin -10 vs +13.4 projected; Marcus Sasser 20 pts vs 5.3 (minutes surplus (28 vs 14)); Fred VanVleet 2 pts vs 10.1 (minutes surplus (34 vs 26))
+  [sgp4_bigger_payout] Amen Thompson 6+ reb + Naji Marshall 4+ reb + Naji Marshall 15+ pts + Amen Thompson 15+ pts (13.6%) MISS 2/4 legs; missed: Naji Marshall 4+ reb, Naji Marshall 15+ pts
+  [sgp4_bigger_payout] Alperen Sengun 20+ pts + Alperen Sengun 1+ threes + Zaccharie Risacher 6+ reb + Zaccharie Risacher 2+ threes (13.8%) MISS 2/4 legs; missed: Alperen Sengun 1+ threes, Zaccharie Risacher 2+ threes
+  [sgp4_bigger_payout] Naji Marshall 1+ threes + Naji Marshall 15+ pts + Morez Johnson Jr. 25+ PRA + Amen Thompson 15+ pts (13.9%) MISS 1/4 legs; missed: Naji Marshall 1+ threes, Naji Marshall 15+ pts, Morez Johnson Jr. 25+ PRA
+  [sgp4_boost_range] Max Christie 2+ threes + Kevin Durant 4+ reb + Max Christie 10+ pts + Alperen Sengun 35+ PRA (25.9%) MISS 1/4 legs; missed: Max Christie 2+ threes, Max Christie 10+ pts, Alperen Sengun 35+ PRA
+  [sgp4_boost_range] Kevin Durant 15+ pts + Morez Johnson Jr. 2+ ast + Kevin Durant 4+ reb + Max Christie 10+ pts (25.9%) MISS 3/4 legs; missed: Max Christie 10+ pts
+  [sgp4_boost_range] Morez Johnson Jr. 10+ pts + Kevin Durant 15+ pts + Kevin Durant 4+ reb + Max Christie 15+ PRA (25.7%) MISS 2/4 legs; missed: Morez Johnson Jr. 10+ pts, Max Christie 15+ PRA
+  [sgp4_safest] Zaccharie Risacher 1+ threes + Zaccharie Risacher 10+ pts + Max Christie 2+ threes + Max Christie 10+ pts (43.9%) MISS 1/4 legs; missed: Zaccharie Risacher 1+ threes, Max Christie 2+ threes, Max Christie 10+ pts
+  [sgp4_safest] Alperen Sengun 15+ pts + Alperen Sengun 6+ reb + Max Christie 2+ threes + Max Christie 10+ pts (44.8%) MISS 2/4 legs; missed: Max Christie 2+ threes, Max Christie 10+ pts
+  [sgp4_safest] Naji Marshall 2+ ast + Zaccharie Risacher 1+ threes + Zaccharie Risacher 4+ reb + Zaccharie Risacher 10+ pts (52.2%) MISS 3/4 legs; missed: Zaccharie Risacher 1+ threes
+  [top3_ml] HOU ML (83.4%) MISS 
+  [top3_q3] HOU 100+ thru Q3 (15.3%) MISS 
+  [top5_25pts] Alperen Sengun PTS 25+ (40.7%) MISS actual 21
+  [top5_dd] Alperen Sengun DD (50.2%) MISS actual 1
+  [top5_dd] Morez Johnson Jr. DD (36.8%) MISS actual 0
+  [top5_ffg] Alperen Sengun FFG (12.5%) MISS actual 0
+  [top5_q3all] Alperen Sengun Q3ALL (35.9%) MISS actual 1
+=== PHI @ MIL: PHI 113-101 MIL | fav PHI 81.5% RIGHT | margin model -12.7 DK -11.5 actual -12 | total model 230.6 DK 229.5 actual 214 | Q1-3 83/80 | picks 16/32
+  RIGHT: PHI won as the model's favorite (81.5%); margin within 5; 16 of 32 picks/parlays hit
+  WRONG: total 214 vs 231 projected (-17); 4 of 9 main players within 4 pts of projection; Tyler Herro 35 pts vs 22.8 (hot shooting (13-19 FG, 6-9 3PT)); Anfernee Simons 0 pts vs 10.8 (cold shooting (0-2 FG, 0-2 3PT)); Brayden Burries 8 pts vs 18.4 (cold shooting (2-10 FG, 0-5 3PT))
+  [best_sgp] AJ Green 10+ pts + AJ Green 3+ threes + Jaylen Brown 30+ PRA (23.5%) HIT 3/3 legs
+  [sgp4_bigger_payout] AJ Green 3+ threes + Kasparas Jakucionis 15+ PRA + AJ Green 10+ pts + Joel Embiid 1+ threes (13.8%) MISS 2/4 legs; missed: Kasparas Jakucionis 15+ PRA, Joel Embiid 1+ threes
+  [sgp4_bigger_payout] Tyler Herro 20+ pts + Tyler Herro 3+ threes + Kasparas Jakucionis 15+ PRA + Joel Embiid 1+ threes (13.8%) MISS 2/4 legs; missed: Kasparas Jakucionis 15+ PRA, Joel Embiid 1+ threes
+  [sgp4_bigger_payout] Tyler Herro 20+ pts + Joel Embiid 4+ ast + Joel Embiid 8+ reb + Joel Embiid 1+ threes (13.9%) MISS 2/4 legs; missed: Joel Embiid 4+ ast, Joel Embiid 1+ threes
+  [sgp4_boost_range] Kel'el Ware 10+ reb + Tyrese Maxey 20+ pts + Tyrese Maxey 2+ threes + Kel'el Ware 15+ pts (25.6%) HIT 4/4 legs
+  [sgp4_boost_range] Brayden Burries 15+ pts + Tyrese Maxey 20+ pts + Tyrese Maxey 2+ threes + Brayden Burries 6+ reb (24.7%) MISS 3/4 legs; missed: Brayden Burries 15+ pts
+  [sgp4_boost_range] Tyler Herro 2+ threes + Brayden Burries 6+ reb + Tyler Herro 20+ pts + Tyler Herro 4+ reb (25.6%) HIT 4/4 legs
+  [sgp4_safest] LeBron James 10+ pts + Tyler Herro 15+ pts + Tyler Herro 2+ threes + LeBron James 1+ threes (52.0%) HIT 4/4 legs
+  [sgp4_safest] Tyler Herro 15+ pts + Tyler Herro 2+ threes + Jaylen Brown 1+ threes + Jaylen Brown 15+ pts (46.6%) HIT 4/4 legs
+  [sgp4_safest] LeBron James 10+ pts + PHI moneyline + LeBron James 4+ reb + LeBron James 1+ threes (50.1%) HIT 4/4 legs
+  [top3_ml] PHI ML (81.5%) HIT 
+  [top3_q3] PHI 100+ thru Q3 (25.6%) MISS 
+  [top5_25pts] Tyler Herro PTS 25+ (40.3%) HIT actual 35
+  [top5_25pts] Tyrese Maxey PTS 25+ (43.3%) HIT actual 28
+  [top5_25pts] Jaylen Brown PTS 25+ (28.8%) HIT actual 30
+  [top5_3pm] Tyler Herro 3PM 3+ (58.9%) HIT actual 6
+  [top5_3pm] AJ Green 3PM 3+ (57.9%) HIT actual 3
+  [top5_dd] Kel'el Ware DD (60.8%) HIT actual 2
+  [top5_dd] Joel Embiid DD (33.4%) MISS actual 1
+  [top5_ffg] Tyler Herro FFG (10.5%) MISS actual 0
+  [top5_ffg] Tyrese Maxey FFG (11.1%) MISS actual 0
+  [top5_ffg] Jaylen Brown FFG (10.5%) MISS actual 0
+  [top5_q3all] Tyler Herro Q3ALL (35.9%) MISS actual 2
+  [top5_q3all] Tyrese Maxey Q3ALL (36.3%) HIT actual 5
+  [top5_q3all] Jaylen Brown Q3ALL (27.6%) HIT actual 4
+=== LAC @ TOR: LAC 95-130 TOR | fav TOR 73.8% RIGHT | margin model +8.9 DK +9.5 actual +35 | total model 215.1 DK 219.5 actual 225 | Q1-3 72/88 | picks 4/19
+  RIGHT: TOR won as the model's favorite (73.8%); 4 of 19 picks/parlays hit
+  WRONG: margin +35 vs +8.9 projected (blowout); 5 of 12 main players within 4 pts of projection; Brook Lopez 0 pts vs 13.7 (minutes short (20 vs 26): blowout); Collin Murray-Boyles 28 pts vs 14.8 (hot shooting (11-15 FG, 2-2 3PT)); Keaton Wagler 27 pts vs 15.1 (hot shooting (8-18 FG, 6-11 3PT))
+  [sgp4_bigger_payout] Jamison Battle 2+ threes + Alijah Martin 1+ threes + Jamison Battle 10+ pts + Collin Murray-Boyles 8+ reb (13.9%) MISS 1/4 legs; missed: Jamison Battle 2+ threes, Jamison Battle 10+ pts, Collin Murray-Boyles 8+ reb
+  [sgp4_bigger_payout] Jamison Battle 2+ threes + Immanuel Quickley 30+ PRA + Jamison Battle 10+ pts + RJ Barrett 2+ threes (14.0%) MISS 1/4 legs; missed: Jamison Battle 2+ threes, Jamison Battle 10+ pts, RJ Barrett 2+ threes
+  [sgp4_bigger_payout] Aaron Gordon 1+ threes + Ja'Kobe Walter 2+ ast + Aaron Gordon 10+ pts + Jamison Battle 10+ pts (13.8%) MISS 0/4 legs; missed: Aaron Gordon 1+ threes, Ja'Kobe Walter 2+ ast, Aaron Gordon 10+ pts, Jamison Battle 10+ pts
+  [sgp4_boost_range] RJ Barrett 6+ reb + Aaron Gordon 2+ ast + RJ Barrett 20+ pts + RJ Barrett 4+ ast (25.8%) MISS 3/4 legs; missed: RJ Barrett 6+ reb
+  [sgp4_boost_range] Immanuel Quickley 2+ threes + Immanuel Quickley 15+ pts + RJ Barrett 4+ ast + Jamison Battle 2+ threes (25.9%) MISS 3/4 legs; missed: Jamison Battle 2+ threes
+  [sgp4_boost_range] Brandon Ingram 1+ threes + Aaron Gordon 2+ ast + Ja'Kobe Walter 15+ PRA + Brandon Ingram 15+ pts (25.4%) MISS 2/4 legs; missed: Brandon Ingram 1+ threes, Brandon Ingram 15+ pts
+  [sgp4_safest] RJ Barrett 15+ pts + RJ Barrett 1+ threes + Keaton Wagler 1+ threes + Keaton Wagler 10+ pts (52.6%) HIT 4/4 legs
+  [sgp4_safest] RJ Barrett 15+ pts + Brook Lopez 1+ threes + RJ Barrett 1+ threes + Brook Lopez 10+ pts (49.4%) MISS 2/4 legs; missed: Brook Lopez 1+ threes, Brook Lopez 10+ pts
+  [sgp4_safest] Keaton Wagler 1+ threes + Keaton Wagler 10+ pts + Immanuel Quickley 2+ threes + Immanuel Quickley 15+ pts (45.5%) HIT 4/4 legs
+  [top5_25pts] RJ Barrett PTS 25+ (41.8%) HIT actual 25
+  [top5_ffg] RJ Barrett FFG (12.4%) MISS actual 0
+  [top5_q3all] RJ Barrett Q3ALL (37.5%) MISS actual 0
+=== ORL @ DET: ORL 104-119 DET | fav DET 70.3% RIGHT | margin model +7.4 DK +6.5 actual +15 | total model 210.3 DK 213.5 actual 223 | Q1-3 86/97 | picks 5/17
+  RIGHT: DET won as the model's favorite (70.3%); 6 of 11 main players within 4 pts of projection; 5 of 17 picks/parlays hit
+  WRONG: total 223 vs 210 projected (+13); Daniss Jenkins 25 pts vs 14.0 (hot shooting (10-16 FG, 5-9 3PT)); Wendell Carter Jr. 20 pts vs 10.3 (hot shooting (7-12 FG, 4-6 3PT))
+  [sgp4_bigger_payout] Desmond Bane 15+ pts + Daniss Jenkins 20+ PRA + Under 213.5 + Desmond Bane 3+ threes (14.0%) MISS 2/4 legs; missed: Under 213.5, Desmond Bane 3+ threes
+  [sgp4_bigger_payout] Daniss Jenkins 4+ ast + Duncan Robinson 2+ ast + Daniss Jenkins 2+ threes + Desmond Bane 3+ threes (13.8%) MISS 2/4 legs; missed: Daniss Jenkins 4+ ast, Desmond Bane 3+ threes
+  [sgp4_bigger_payout] Anthony Black 20+ PRA + Daniss Jenkins 4+ ast + Daniss Jenkins 2+ threes + Isaiah Joe 3+ threes (13.9%) MISS 1/4 legs; missed: Anthony Black 20+ PRA, Daniss Jenkins 4+ ast, Isaiah Joe 3+ threes
+  [sgp4_boost_range] Kevin Porter Jr. 10+ pts + Jalen Duren 10+ pts + Jalen Suggs 20+ PRA + Kevin Porter Jr. 1+ threes (25.9%) HIT 4/4 legs
+  [sgp4_boost_range] Kevin Porter Jr. 10+ pts + Duncan Robinson 10+ pts + Jalen Suggs 10+ pts + Kevin Porter Jr. 1+ threes (25.8%) HIT 4/4 legs
+  [sgp4_boost_range] Anthony Black 4+ ast + Kevin Porter Jr. 10+ pts + Desmond Bane 20+ PRA + Kevin Porter Jr. 1+ threes (25.6%) HIT 4/4 legs
+  [sgp4_safest] Desmond Bane 10+ pts + Isaiah Joe 2+ threes + Desmond Bane 2+ threes + Isaiah Joe 10+ pts (53.3%) MISS 2/4 legs; missed: Isaiah Joe 2+ threes, Desmond Bane 2+ threes
+  [sgp4_safest] Isaiah Joe 2+ threes + Isaiah Joe 10+ pts + Tristan da Silva 2+ threes + Tristan da Silva 10+ pts (46.4%) MISS 1/4 legs; missed: Isaiah Joe 2+ threes, Tristan da Silva 2+ threes, Tristan da Silva 10+ pts
+  [sgp4_safest] Desmond Bane 10+ pts + Desmond Bane 2+ threes + Duncan Robinson 2+ threes + Duncan Robinson 10+ pts (49.0%) MISS 3/4 legs; missed: Desmond Bane 2+ threes
+  [top5_3pm] Desmond Bane 3PM 3+ (56.9%) MISS actual 1
+=== SA @ WSH: SA 120-101 WSH | fav SA 86.8% RIGHT | margin model -15.2 DK -11.5 actual -19 | total model 217.9 DK 216.5 actual 221 | Q1-3 99/73 | picks 7/25
+  RIGHT: SA won as the model's favorite (86.8%); total within 3 pts; margin within 5; 7 of 25 picks/parlays hit
+  WRONG: 2 of 10 main players within 4 pts of projection; Alex Sarr 2 pts vs 15.6 (minutes short (26 vs 35): blowout); Victor Wembanyama 24 pts vs 36.3 (minutes short (28 vs 35): blowout); Khris Middleton projected 15 min but did not play
+  [sgp4_bigger_payout] Alex Sarr 25+ PRA + Victor Wembanyama 35+ pts + Trae Young 30+ PRA + Over 215.5 (13.9%) MISS 1/4 legs; missed: Alex Sarr 25+ PRA, Victor Wembanyama 35+ pts, Trae Young 30+ PRA
+  [sgp4_bigger_payout] Bilal Coulibaly 1+ threes + Dylan Harper 20+ pts + Trae Young 30+ PRA + Over 215.5 (14.0%) MISS 3/4 legs; missed: Trae Young 30+ PRA
+  [sgp4_bigger_payout] Victor Wembanyama 12+ reb + Devin Vassell 20+ PRA + Victor Wembanyama 35+ pts + Over 215.5 (14.0%) MISS 2/4 legs; missed: Victor Wembanyama 12+ reb, Victor Wembanyama 35+ pts
+  [sgp4_boost_range] Bilal Coulibaly 4+ reb + Tre Johnson 10+ pts + Alex Sarr 8+ reb + Tre Johnson 2+ threes (25.9%) MISS 3/4 legs; missed: Alex Sarr 8+ reb
+  [sgp4_boost_range] AJ Dybantsa 25+ PRA + Tre Johnson 10+ pts + Tre Johnson 2+ threes + Carter Bryant 4+ reb (25.8%) HIT 4/4 legs
+  [sgp4_boost_range] Devin Vassell 10+ pts + Tre Johnson 10+ pts + Ja'Kobi Gillespie 2+ ast + Tre Johnson 2+ threes (25.9%) HIT 4/4 legs
+  [sgp4_safest] Victor Wembanyama 10+ reb + Victor Wembanyama double-double + Victor Wembanyama 30+ pts + Victor Wembanyama 2+ threes (51.0%) MISS 2/4 legs; missed: Victor Wembanyama 30+ pts, Victor Wembanyama 2+ threes
+  [sgp4_safest] Alex Sarr 10+ pts + Victor Wembanyama 10+ reb + Victor Wembanyama double-double + Alex Sarr 1+ threes (53.8%) MISS 2/4 legs; missed: Alex Sarr 10+ pts, Alex Sarr 1+ threes
+  [sgp4_safest] Dylan Harper 15+ pts + Victor Wembanyama 10+ reb + Victor Wembanyama double-double + Dylan Harper 1+ threes (50.4%) HIT 4/4 legs
+  [top3_ml] SA ML (86.8%) HIT 
+  [top3_q3] SA 100+ thru Q3 (15.9%) MISS 
+  [top5_25pts] Victor Wembanyama PTS 25+ (86.3%) MISS actual 24
+  [top5_dd] Trae Young DD (41.8%) MISS actual 1
+  [top5_dd] Victor Wembanyama DD (78.2%) HIT actual 2
+  [top5_ffg] Victor Wembanyama FFG (20.0%) MISS actual 0
+  [top5_ffg] Dylan Harper FFG (12.9%) MISS actual 0
+  [top5_q3all] Victor Wembanyama Q3ALL (69.8%) MISS actual 2
